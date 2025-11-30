@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NPCCharacters>
+  <!--
+    LOTR Starter Kit - Gondorian Troop Tree
+    
+    This demonstrates how to create a custom troop progression.
+    Each troop has upgrade paths defined by upgrade_targets.
+    
+    Troop Tree Structure:
+    
+    Gondor Recruit
+        ├── Gondor Footman ──────────────┬── Gondor Swordsman ── Gondor Veteran Swordsman ── Tower Guard
+        │                                └── Gondor Spearman ── Gondor Pikeman ── Guard of the Citadel
+        └── Gondor Archer ── Gondor Marksman ── Ithilien Ranger
+    
+    (Mounted branch - requires owning a horse)
+        └── Gondor Squire ── Gondor Knight ── Swan Knight of Dol Amroth
+  -->
+
+  <!-- ========== TIER 1: RECRUIT ========== -->
+  <NPCCharacter 
+    id="lotr_gondor_recruit"
+    name="{=lotr_troop_gondor_recruit}Gondor Recruit"
+    occupation="Soldier"
+    culture="Culture.lotr_gondor"
+    default_group="Infantry"
+    level="6"
+    is_basic_troop="true">
+    <face>
+      <face_key_template value="BodyProperty.fighter_male"/>
+    </face>
+    <skills>
+      <skill id="OneHanded" value="30"/>
+      <skill id="TwoHanded" value="15"/>
+      <skill id="Polearm" value="20"/>
+      <skill id="Athletics" value="40"/>
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.lotr_gondor_footman"/>
+      <upgrade_target id="NPCCharacter.lotr_gondor_archer"/>
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.short_sword"/>
+        <equipment slot="Body" id="Item.padded_cloth"/>
+        <equipment slot="Leg" id="Item.ragged_boots"/>
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <!-- ========== TIER 2: FOOTMAN / ARCHER ========== -->
+  <NPCCharacter 
+    id="lotr_gondor_footman"
+    name="{=lotr_troop_gondor_footman}Gondor Footman"
+    occupation="Soldier"
+    culture="Culture.lotr_gondor"
+    default_group="Infantry"
+    level="11">
+    <face>
+      <face_key_template value="BodyProperty.fighter_male"/>
+    </face>
+    <skills>
+      <skill id="OneHanded" value="60"/>
+      <skill id="TwoHanded" value="30"/>
+      <skill id="Polearm" value="50"/>
+      <skill id="Athletics" value="60"/>
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.lotr_gondor_swordsman"/>
+      <upgrade_target id="NPCCharacter.lotr_gondor_spearman"/>
+      <upgrade_target id="NPCCharacter.lotr_gondor_squire"/>
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.iron_sword"/>
+        <equipment slot="Item1" id="Item.simple_shield"/>
+        <equipment slot="Head" id="Item.open_sallet"/>
+        <equipment slot="Body" id="Item.mail_shirt"/>
+        <equipment slot="Leg" id="Item.leather_boots"/>
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter 
+    id="lotr_gondor_archer"
+    name="{=lotr_troop_gondor_archer}Gondor Archer"
+    occupation="Soldier"
+    culture="Culture.lotr_gondor"
+    default_group="Ranged"
+    level="11">
+    <face>
+      <face_key_template value="BodyProperty.fighter_male"/>
+    </face>
+    <skills>
+      <skill id="Bow" value="80"/>
+      <skill id="OneHanded" value="40"/>
+      <skill id="Athletics" value="50"/>
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.lotr_gondor_marksman"/>
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.hunting_bow"/>
+        <equipment slot="Item1" id="Item.default_arrows"/>
+        <equipment slot="Item2" id="Item.short_sword"/>
+        <equipment slot="Body" id="Item.padded_leather"/>
+        <equipment slot="Leg" id="Item.leather_boots"/>
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <!-- ========== TIER 3: SWORDSMAN / SPEARMAN / MARKSMAN ========== -->
+  <NPCCharacter 
+    id="lotr_gondor_swordsman"
+    name="{=lotr_troop_gondor_swordsman}Gondor Swordsman"
+    occupation="Soldier"
+    culture="Culture.lotr_gondor"
+    default_group="Infantry"
+    level="16">
+    <face>
+      <face_key_template value="BodyProperty.fighter_male"/>
+    </face>
+    <skills>
+      <skill id="OneHanded" value="100"/>
+      <skill id="TwoHanded" value="60"/>
+      <skill id="Polearm" value="40"/>
+      <skill id="Athletics" value="80"/>
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.lotr_gondor_veteran_swordsman"/>
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.steel_sword"/>
+        <equipment slot="Item1" id="Item.bound_shield"/>
+        <equipment slot="Head" id="Item.mail_coif"/>
+        <equipment slot="Body" id="Item.mail_hauberk"/>
+        <equipment slot="Leg" id="Item.plated_boots"/>
+        <equipment slot="Gloves" id="Item.leather_gloves"/>
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter 
+    id="lotr_gondor_spearman"
+    name="{=lotr_troop_gondor_spearman}Gondor Spearman"
+    occupation="Soldier"
+    culture="Culture.lotr_gondor"
+    default_group="Infantry"
+    level="16">
+    <face>
+      <face_key_template value="BodyProperty.fighter_male"/>
+    </face>
+    <skills>
+      <skill id="Polearm" value="100"/>
+      <skill id="OneHanded" value="50"/>
+      <skill id="Athletics" value="70"/>
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.lotr_gondor_pikeman"/>
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.simple_spear"/>
+        <equipment slot="Item1" id="Item.bound_shield"/>
+        <equipment slot="Item2" id="Item.short_sword"/>
+        <equipment slot="Head" id="Item.mail_coif"/>
+        <equipment slot="Body" id="Item.mail_hauberk"/>
+        <equipment slot="Leg" id="Item.plated_boots"/>
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter 
+    id="lotr_gondor_marksman"
+    name="{=lotr_troop_gondor_marksman}Gondor Marksman"
+    occupation="Soldier"
+    culture="Culture.lotr_gondor"
+    default_group="Ranged"
+    level="16">
+    <face>
+      <face_key_template value="BodyProperty.fighter_male"/>
+    </face>
+    <skills>
+      <skill id="Bow" value="120"/>
+      <skill id="OneHanded" value="60"/>
+      <skill id="Athletics" value="70"/>
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.lotr_ithilien_ranger"/>
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.long_bow"/>
+        <equipment slot="Item1" id="Item.default_arrows"/>
+        <equipment slot="Item2" id="Item.default_arrows"/>
+        <equipment slot="Item3" id="Item.iron_sword"/>
+        <equipment slot="Body" id="Item.leather_vest"/>
+        <equipment slot="Leg" id="Item.leather_boots"/>
+        <equipment slot="Cape" id="Item.wrapped_scarf"/>
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <!-- ========== TIER 4: VETERAN / PIKEMAN / SQUIRE ========== -->
+  <NPCCharacter 
+    id="lotr_gondor_veteran_swordsman"
+    name="{=lotr_troop_gondor_vet_swordsman}Gondor Veteran Swordsman"
+    occupation="Soldier"
+    culture="Culture.lotr_gondor"
+    default_group="Infantry"
+    level="21">
+    <face>
+      <face_key_template value="BodyProperty.fighter_male"/>
+    </face>
+    <skills>
+      <skill id="OneHanded" value="130"/>
+      <skill id="TwoHanded" value="80"/>
+      <skill id="Polearm" value="60"/>
+      <skill id="Athletics" value="100"/>
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.lotr_tower_guard"/>
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.lordly_sword"/>
+        <equipment slot="Item1" id="Item.reinforced_shield"/>
+        <equipment slot="Head" id="Item.closed_sallet"/>
+        <equipment slot="Body" id="Item.coat_of_plates"/>
+        <equipment slot="Leg" id="Item.plated_boots"/>
+        <equipment slot="Gloves" id="Item.mail_mitten"/>
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter 
+    id="lotr_gondor_pikeman"
+    name="{=lotr_troop_gondor_pikeman}Gondor Pikeman"
+    occupation="Soldier"
+    culture="Culture.lotr_gondor"
+    default_group="Infantry"
+    level="21">
+    <face>
+      <face_key_template value="BodyProperty.fighter_male"/>
+    </face>
+    <skills>
+      <skill id="Polearm" value="130"/>
+      <skill id="OneHanded" value="70"/>
+      <skill id="Athletics" value="90"/>
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.lotr_citadel_guard"/>
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.long_pike"/>
+        <equipment slot="Item1" id="Item.reinforced_shield"/>
+        <equipment slot="Item2" id="Item.iron_sword"/>
+        <equipment slot="Head" id="Item.closed_sallet"/>
+        <equipment slot="Body" id="Item.coat_of_plates"/>
+        <equipment slot="Leg" id="Item.plated_boots"/>
+        <equipment slot="Gloves" id="Item.mail_mitten"/>
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter 
+    id="lotr_gondor_squire"
+    name="{=lotr_troop_gondor_squire}Gondor Squire"
+    occupation="Soldier"
+    culture="Culture.lotr_gondor"
+    default_group="Cavalry"
+    level="16">
+    <face>
+      <face_key_template value="BodyProperty.fighter_male"/>
+    </face>
+    <skills>
+      <skill id="OneHanded" value="80"/>
+      <skill id="Polearm" value="60"/>
+      <skill id="Riding" value="100"/>
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.lotr_gondor_knight"/>
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.iron_sword"/>
+        <equipment slot="Item1" id="Item.simple_lance"/>
+        <equipment slot="Item2" id="Item.bound_shield"/>
+        <equipment slot="Head" id="Item.open_sallet"/>
+        <equipment slot="Body" id="Item.mail_hauberk"/>
+        <equipment slot="Leg" id="Item.plated_boots"/>
+        <equipment slot="Horse" id="Item.saddle_horse"/>
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <!-- ========== TIER 5: ELITE TROOPS ========== -->
+  <NPCCharacter 
+    id="lotr_tower_guard"
+    name="{=lotr_troop_tower_guard}Tower Guard of Gondor"
+    occupation="Soldier"
+    culture="Culture.lotr_gondor"
+    default_group="Infantry"
+    level="26"
+    is_elite="true">
+    <face>
+      <face_key_template value="BodyProperty.fighter_male"/>
+    </face>
+    <skills>
+      <skill id="OneHanded" value="160"/>
+      <skill id="TwoHanded" value="100"/>
+      <skill id="Polearm" value="80"/>
+      <skill id="Athletics" value="120"/>
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.lordly_sword"/>
+        <equipment slot="Item1" id="Item.lordly_shield"/>
+        <equipment slot="Head" id="Item.closed_helmet"/>
+        <equipment slot="Body" id="Item.plate_armor"/>
+        <equipment slot="Leg" id="Item.plated_boots"/>
+        <equipment slot="Gloves" id="Item.plate_gloves"/>
+        <equipment slot="Cape" id="Item.fur_cloak"/>
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter 
+    id="lotr_citadel_guard"
+    name="{=lotr_troop_citadel_guard}Guard of the Citadel"
+    occupation="Soldier"
+    culture="Culture.lotr_gondor"
+    default_group="Infantry"
+    level="26"
+    is_elite="true">
+    <face>
+      <face_key_template value="BodyProperty.fighter_male"/>
+    </face>
+    <skills>
+      <skill id="Polearm" value="160"/>
+      <skill id="OneHanded" value="100"/>
+      <skill id="Athletics" value="110"/>
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.lordly_polearm"/>
+        <equipment slot="Item1" id="Item.lordly_shield"/>
+        <equipment slot="Item2" id="Item.steel_sword"/>
+        <equipment slot="Head" id="Item.closed_helmet"/>
+        <equipment slot="Body" id="Item.plate_armor"/>
+        <equipment slot="Leg" id="Item.plated_boots"/>
+        <equipment slot="Gloves" id="Item.plate_gloves"/>
+        <equipment slot="Cape" id="Item.fur_cloak"/>
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter 
+    id="lotr_ithilien_ranger"
+    name="{=lotr_troop_ithilien_ranger}Ithilien Ranger"
+    occupation="Soldier"
+    culture="Culture.lotr_gondor"
+    default_group="Ranged"
+    level="26"
+    is_elite="true">
+    <face>
+      <face_key_template value="BodyProperty.fighter_male"/>
+    </face>
+    <skills>
+      <skill id="Bow" value="180"/>
+      <skill id="OneHanded" value="100"/>
+      <skill id="Athletics" value="130"/>
+      <skill id="Scouting" value="100"/>
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.noble_bow"/>
+        <equipment slot="Item1" id="Item.default_arrows"/>
+        <equipment slot="Item2" id="Item.default_arrows"/>
+        <equipment slot="Item3" id="Item.steel_sword"/>
+        <equipment slot="Head" id="Item.hood"/>
+        <equipment slot="Body" id="Item.leather_vest"/>
+        <equipment slot="Leg" id="Item.leather_boots"/>
+        <equipment slot="Cape" id="Item.wrapped_scarf"/>
+        <equipment slot="Gloves" id="Item.leather_gloves"/>
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter 
+    id="lotr_gondor_knight"
+    name="{=lotr_troop_gondor_knight}Knight of Gondor"
+    occupation="Soldier"
+    culture="Culture.lotr_gondor"
+    default_group="Cavalry"
+    level="21">
+    <face>
+      <face_key_template value="BodyProperty.fighter_male"/>
+    </face>
+    <skills>
+      <skill id="OneHanded" value="120"/>
+      <skill id="Polearm" value="100"/>
+      <skill id="Riding" value="140"/>
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.lotr_swan_knight"/>
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.steel_sword"/>
+        <equipment slot="Item1" id="Item.heavy_lance"/>
+        <equipment slot="Item2" id="Item.reinforced_shield"/>
+        <equipment slot="Head" id="Item.closed_helmet"/>
+        <equipment slot="Body" id="Item.coat_of_plates"/>
+        <equipment slot="Leg" id="Item.plated_boots"/>
+        <equipment slot="Gloves" id="Item.mail_mitten"/>
+        <equipment slot="Horse" id="Item.war_horse"/>
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter 
+    id="lotr_swan_knight"
+    name="{=lotr_troop_swan_knight}Swan Knight of Dol Amroth"
+    occupation="Soldier"
+    culture="Culture.lotr_gondor"
+    default_group="Cavalry"
+    level="26"
+    is_elite="true">
+    <face>
+      <face_key_template value="BodyProperty.fighter_male"/>
+    </face>
+    <skills>
+      <skill id="OneHanded" value="150"/>
+      <skill id="Polearm" value="130"/>
+      <skill id="Riding" value="180"/>
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.lordly_sword"/>
+        <equipment slot="Item1" id="Item.lordly_lance"/>
+        <equipment slot="Item2" id="Item.lordly_shield"/>
+        <equipment slot="Head" id="Item.great_helmet"/>
+        <equipment slot="Body" id="Item.plate_armor"/>
+        <equipment slot="Leg" id="Item.plate_boots"/>
+        <equipment slot="Gloves" id="Item.plate_gloves"/>
+        <equipment slot="Cape" id="Item.fur_cloak"/>
+        <equipment slot="Horse" id="Item.war_horse"/>
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+</NPCCharacters>
+

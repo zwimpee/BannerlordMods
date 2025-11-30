@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="LOTR Starter Kit"/>
+  <Id value="LOTRStarterKit"/>
+  <Version value="v0.1.0"/>
+  <SingleplayerModule value="true"/>
+  <MultiplayerModule value="false"/>
+  <Official value="false"/>
+  <DependedModules>
+    <DependedModule Id="Native" DependentVersion="v1.0.0" Optional="false"/>
+    <DependedModule Id="SandBoxCore" DependentVersion="v1.0.0" Optional="false"/>
+    <DependedModule Id="Sandbox" DependentVersion="v1.0.0" Optional="false"/>
+    <DependedModule Id="StoryMode" DependentVersion="v1.0.0" Optional="true"/>
+    <DependedModule Id="CustomBattle" DependentVersion="v1.0.0" Optional="true"/>
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="LOTRStarterKit"/>
+      <DLLName value="LOTRStarterKit.dll"/>
+      <SubModuleClassType value="LOTRStarterKit.LOTRSubModule"/>
+      <Tags/>
+    </SubModule>
+  </SubModules>
+  <!--
+    XMLs temporarily disabled to test C# code first.
+    We'll add these back once the base mod loads correctly.
+    
+    The culture/troop/item XMLs reference objects that need
+    to be fully defined or will cause crashes.
+  -->
+  <!--
+  <Xmls>
+    <XmlNode>
+      <XmlName id="SPCultures" path="spcultures"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="npccharacters"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="Items" path="items"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+  </Xmls>
+  -->
+</Module>
+

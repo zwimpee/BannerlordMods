@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SPCultures>
+  <!--
+    LOTR Starter Kit - Custom Cultures
+    
+    Cultures define the visual style, naming conventions, and default behaviors
+    for factions and their people. Each faction in Bannerlord has a culture.
+    
+    For a full LOTR mod, you'd create cultures for:
+    - Gondorians (Men of the West)
+    - Rohirrim (Horse Lords)
+    - Elves (Sindarin/Noldor)
+    - Dwarves (Khazad)
+    - Orcs/Uruks (Mordor, Isengard)
+    - Haradrim (Men of the South)
+    - etc.
+  -->
+  
+  <!-- GONDOR CULTURE -->
+  <Culture 
+    id="lotr_gondor"
+    name="{=lotr_gondor_name}Gondorian"
+    is_main_culture="true"
+    default_face_key="000fa92e90004202aced5d976886573d5d679585a376fdd605877a7b456b789a00000000000000000000000000000000"
+    color="0xFF4169E1"
+    color2="0xFFFFFFFF"
+    cloth_alternative_color1="0xFF1E3A5F"
+    cloth_alternative_color2="0xFFC0C0C0"
+    banner_background_color1="0xFF000080"
+    banner_background_color2="0xFFFFFFFF"
+    banner_foreground_color1="0xFFFFFFFF"
+    banner_foreground_color2="0xFF000000"
+    faction_banner_key="11.8.8.1536.1536.768.768.1.0.0.510.116.116.454.454.764.764.1.0.0"
+    text="{=lotr_gondor_desc}The Men of Gondor are the proud descendants of the Númenóreans, guardians of the West against the Shadow. Their realm has stood for millennia as a bulwark against Mordor."
+    can_have_settlement="true"
+    town_edge_number="0"
+    village_edge_number="2"
+    prosperity_bonus="0"
+    encounter_background_mesh="gui_bg_encounter_1"
+    board_game_type="Seega"
+    is_bandit="false"
+    basic_troop="lotr_gondor_recruit"
+    elite_basic_troop="lotr_gondor_man_at_arms"
+    melee_militia_troop="lotr_gondor_militia"
+    ranged_militia_troop="lotr_gondor_militia_archer"
+    melee_elite_militia_troop="lotr_gondor_veteran_militia"
+    ranged_elite_militia_troop="lotr_gondor_veteran_militia_archer"
+    villager_party_template="villager_gondor_template"
+    default_party_template="kingdom_hero_party_gondor_template"
+    caravan_party_template="caravan_template_gondor"
+    elite_caravan_party_template="elite_caravan_template_gondor"
+    militia_party_template="militia_gondor_template"
+    rebels_party_template="rebels_gondor_template"
+    tournament_master="lotr_tournament_master_gondor"
+    villager="lotr_gondor_villager"
+    caravan_master="lotr_gondor_caravan_master"
+    armed_trader="lotr_gondor_armed_trader"
+    caravan_guard="lotr_gondor_caravan_guard"
+    veteran_caravan_guard="lotr_gondor_veteran_caravan_guard"
+    duel_preset="duel_preset_default"
+    prison_guard="lotr_gondor_prison_guard"
+    guard="lotr_gondor_guard"
+    steward="lotr_gondor_steward"
+    blacksmith="lotr_gondor_blacksmith"
+    weaponsmith="lotr_gondor_weaponsmith"
+    townswoman="lotr_gondor_townswoman"
+    townswoman_infant="lotr_gondor_townswoman_infant"
+    townswoman_child="lotr_gondor_townswoman_child"
+    townswoman_teenager="lotr_gondor_townswoman_teenager"
+    townsman="lotr_gondor_townsman"
+    townsman_infant="lotr_gondor_townsman_infant"
+    townsman_child="lotr_gondor_townsman_child"
+    townsman_teenager="lotr_gondor_townsman_teenager"
+    villager_male_child="lotr_gondor_village_child_male"
+    villager_male_teenager="lotr_gondor_village_teenager_male"
+    villager_female_child="lotr_gondor_village_child_female"
+    villager_female_teenager="lotr_gondor_village_teenager_female"
+    ransom_broker="lotr_gondor_ransom_broker"
+    gangleader_bodyguard="lotr_gondor_gangleader_bodyguard"
+    merchant_notary="lotr_gondor_merchant_notary"
+    artisan_notary="lotr_gondor_artisan_notary"
+    preacher_notary="lotr_gondor_preacher_notary"
+    rural_notable_notary="lotr_gondor_rural_notable_notary"
+    shop_worker="lotr_gondor_shop_worker"
+    tavernkeeper="lotr_gondor_tavernkeeper"
+    taverngamehost="lotr_gondor_taverngamehost"
+    musician="lotr_gondor_musician"
+    tavern_wench="lotr_gondor_tavern_wench"
+    armorer="lotr_gondor_armorer"
+    horseMerchant="lotr_gondor_horse_merchant"
+    barber="lotr_gondor_barber"
+    merchant="lotr_gondor_merchant">
+    
+    <!-- Cultural Feats - bonuses for this culture -->
+    <cultural_feats>
+      <!-- Gondorians are disciplined defenders -->
+      <feat id="empire_decreased_garrison_wage" value="0.25" />
+      <!-- Strong fortifications -->
+      <feat id="empire_army_influence" value="0.25" />
+    </cultural_feats>
+    
+    <!-- Name lists for procedural generation -->
+    <male_names>
+      <name name="{=lotr_name_boromir}Boromir" />
+      <name name="{=lotr_name_faramir}Faramir" />
+      <name name="{=lotr_name_denethor}Denethor" />
+      <name name="{=lotr_name_imrahil}Imrahil" />
+      <name name="{=lotr_name_beregond}Beregond" />
+      <name name="{=lotr_name_hurin}Húrin" />
+      <name name="{=lotr_name_forlong}Forlong" />
+      <name name="{=lotr_name_hirluin}Hirluin" />
+      <name name="{=lotr_name_golasgil}Golasgil" />
+      <name name="{=lotr_name_dervorin}Dervorin" />
+      <name name="{=lotr_name_duinhir}Duinhir" />
+      <name name="{=lotr_name_angbor}Angbor" />
+      <name name="{=lotr_name_mardil}Mardil" />
+      <name name="{=lotr_name_cirion}Cirion" />
+      <name name="{=lotr_name_ecthelion}Ecthelion" />
+    </male_names>
+    
+    <female_names>
+      <name name="{=lotr_name_finduilas}Finduilas" />
+      <name name="{=lotr_name_gilraen}Gilraen" />
+      <name name="{=lotr_name_morwen}Morwen" />
+      <name name="{=lotr_name_ioreth}Ioreth" />
+      <name name="{=lotr_name_lothiriel}Lothíriel" />
+      <name name="{=lotr_name_ivriniel}Ivriniel" />
+      <name name="{=lotr_name_beruthiel}Berúthiel" />
+      <name name="{=lotr_name_firiel}Fíriel" />
+    </female_names>
+    
+    <clan_names>
+      <name name="{=lotr_clan_hurin}House of Húrin" />
+      <name name="{=lotr_clan_dol_amroth}Princes of Dol Amroth" />
+      <name name="{=lotr_clan_lossarnach}Lords of Lossarnach" />
+      <name name="{=lotr_clan_lebennin}Lords of Lebennin" />
+      <name name="{=lotr_clan_pelargir}Lords of Pelargir" />
+      <name name="{=lotr_clan_ringlo}Lords of Ringló Vale" />
+      <name name="{=lotr_clan_blackroot}Lords of Blackroot Vale" />
+      <name name="{=lotr_clan_lamedon}Lords of Lamedon" />
+    </clan_names>
+  </Culture>
+  
+  <!-- 
+    TODO: Add more cultures:
+    - lotr_rohan (Rohirrim)
+    - lotr_mordor (Orcs of Mordor)
+    - lotr_isengard (Uruk-hai)
+    - lotr_lorien (Galadhrim Elves)
+    - lotr_erebor (Dwarves)
+    - lotr_harad (Haradrim)
+  -->
+  
+</SPCultures>
+
