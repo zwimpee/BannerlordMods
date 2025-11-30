@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="My First Mod"/>
+  <Id value="MyFirstMod"/>
+  <Version value="v1.0.0"/>
+  <SingleplayerModule value="true"/>
+  <MultiplayerModule value="false"/>
+  <DependedModules>
+    <DependedModule Id="Native" DependentVersion="e1.0.0"/>
+    <DependedModule Id="SandBoxCore" DependentVersion="e1.0.0"/>
+    <DependedModule Id="Sandbox" DependentVersion="e1.0.0"/>
+    <DependedModule Id="StoryMode" DependentVersion="e1.0.0"/>
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="MyFirstMod"/>
+      <DLLName value="MyFirstMod.dll"/>
+      <SubModuleClassType value="MyFirstMod.SubModule"/>
+      <Tags/>
+    </SubModule>
+  </SubModules>
+</Module>
+
