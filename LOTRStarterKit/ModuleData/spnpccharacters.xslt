@@ -231,32 +231,32 @@
 	<xsl:template match="NPCCharacter[@id='veteran_caravan_guard_aserai']"/>
 	<xsl:template match="NPCCharacter[@id='veteran_caravan_guard_empire']"/>
 
-	<xsl:template match="NPCCharacter[@id='armed_trader_vlandia']"/>
-	<xsl:template match="NPCCharacter[@id='armed_trader_sturgia']"/>
-	<xsl:template match="NPCCharacter[@id='armed_trader_khuzait']"/>
-	<xsl:template match="NPCCharacter[@id='armed_trader_battania']"/>
-	<xsl:template match="NPCCharacter[@id='armed_trader_aserai']"/>
-	<xsl:template match="NPCCharacter[@id='armed_trader_empire']"/>
+	<!-- armed_trader_vlandia: kept for Rohan culture fallback -->
+	<!-- armed_trader_sturgia: kept for Bardings culture fallback -->
+	<!-- armed_trader_khuzait: kept for Easterlings culture fallback -->
+	<!-- armed_trader_battania: kept for Variags culture fallback -->
+	<!-- armed_trader_aserai: kept for Haradrim culture fallback -->
+	<!-- armed_trader_empire: kept for Dunland culture fallback -->
 
-	<xsl:template match="NPCCharacter[@id='villager_teenager_battania']"/>
-	<xsl:template match="NPCCharacter[@id='villager_child_battania']"/>
-	<xsl:template match="NPCCharacter[@id='villager_infant_battania']"/>
+	<!-- villager_teenager_battania: kept (no replacement) -->
+	<!-- villager_child_battania: kept (no replacement) -->
+	<!-- villager_infant_battania: kept (no replacement) -->
 	<xsl:template match="NPCCharacter[@id='tournament_master_battania']"/>
 
-	<xsl:template match="NPCCharacter[@id='merchant_battania']"/>
-	<xsl:template match="NPCCharacter[@id='tavernkeeper_battania']"/>
-	<xsl:template match="NPCCharacter[@id='townsman_battania']"/>
+	<!-- merchant_battania: kept (no replacement) -->
+	<!-- tavernkeeper_battania: kept (no replacement) -->
+	<!-- townsman_battania: kept (no replacement) -->
 	<xsl:template match="NPCCharacter[@id='village_woman_battania']"/>
 	<xsl:template match="NPCCharacter[@id='village_woman_teenager_battania']"/>
 	<xsl:template match="NPCCharacter[@id='village_woman_infant_battania']"/>
 	<xsl:template match="NPCCharacter[@id='village_woman_child_battania']"/>
 
-	<xsl:template match="NPCCharacter[@id='ransom_broker_battania']"/>
+	<!-- ransom_broker_battania: kept (no replacement) -->
 	<xsl:template match="NPCCharacter[@id='artisan_notary_battania']"/>
 	<xsl:template match="NPCCharacter[@id='rural_notable_notary_battania']"/>
 	<xsl:template match="NPCCharacter[@id='preacher_notary_battania']"/>
-	<xsl:template match="NPCCharacter[@id='townsman_sturgia']"/>
-	<xsl:template match="NPCCharacter[@id='shop_worker_battania']"/>
+	<!-- townsman_sturgia: kept (no replacement) -->
+	<!-- shop_worker_battania: kept (no replacement) -->
 
 	<xsl:template match="NPCCharacter[@id='caravan_master_vlandia']"/>
 	<xsl:template match="NPCCharacter[@id='caravan_master_battania']"/>
