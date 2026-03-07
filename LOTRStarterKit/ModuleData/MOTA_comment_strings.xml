@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings>
+    <string
+        id="str_liege_title.empire"
+        text="{=aom_str_liege_title.empire_text}rightful chieftain of the Dunlendings">
+        <tags>
+            <tag
+                tag_name="EmpireTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.empire"
+        text="{=aom_str_liege_title_female.empire_text}rightful chieftainess of the Dunlendings">
+        <tags>
+            <tag
+                tag_name="EmpireTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title.sturgia"
+        text="{=aom_str_liege_title.sturgia_text}king of Dale">
+        <tags>
+            <tag
+                tag_name="SturgianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.sturgia"
+        text="{=aom_str_liege_title_female.sturgia_text}queen of Dale">
+        <tags>
+            <tag
+                tag_name="SturgianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title.aserai"
+        text="{=aom_str_liege_title.aserai_text}chieftain of the Haradrim">
+        <tags>
+            <tag
+                tag_name="AseraiTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.aserai"
+        text="{=aom_str_liege_title_female.aserai_text}chieftainess of the Haradrim">
+        <tags>
+            <tag
+                tag_name="AseraiTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title.battania"
+        text="{=aom_str_liege_title.battania_text}high chief of the Variags">
+        <tags>
+            <tag
+                tag_name="BattanianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.battania"
+        text="{=aom_str_liege_title_female.battania_text}high chieftainess of the Variags">
+        <tags>
+            <tag
+                tag_name="BattanianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title.vlandia"
+        text="{=aom_str_liege_title.vlandia_text}king of Rohan">
+        <tags>
+            <tag
+                tag_name="VlandianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.vlandia"
+        text="{=aom_str_liege_title_female.vlandia_text}queen of Rohan">
+        <tags>
+            <tag
+                tag_name="VlandianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title.khuzait"
+        text="{=aom_str_liege_title.khuzait_text}khan of Rhûn">
+        <tags>
+            <tag
+                tag_name="KhuzaitTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.khuzait"
+        text="{=aom_str_liege_title_female.khuzait_text}khatun of Rhûn">
+        <tags>
+            <tag
+                tag_name="KhuzaitTag" />
+        </tags>
+    </string>
+    <!-- DALE CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.dale"
+        text="{=aom_str_liege_title.dale_text}King of Dale">
+        <tags>
+            <tag
+                tag_name="SturgianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.dale"
+        text="{=aom_str_liege_title_female.dale_text}Queen of Dale">
+        <tags>
+            <tag
+                tag_name="SturgianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.dale"
+        text="{=aom_str_comment_noble_introduces_self.dale_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.dale"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.dale_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.dale"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.dale_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <!-- DOLGULDUR CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.dolguldur"
+        text="{=aom_str_liege_title.dolguldur_text}Necromancer of Dol Guldur">
+        <tags>
+            <tag
+                tag_name="SturgianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.dolguldur"
+        text="{=aom_str_liege_title_female.dolguldur_text}Necromancer of Dol Guldur">
+        <tags>
+            <tag
+                tag_name="SturgianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.dolguldur"
+        text="{=aom_str_comment_noble_introduces_self.dolguldur_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.dolguldur"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.dolguldur_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.dolguldur"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.dolguldur_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <!-- DUNLAND CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.dunland"
+        text="{=aom_str_liege_title.dunland_text}Chieftain of Dunland">
+        <tags>
+            <tag
+                tag_name="EmpireTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.dunland"
+        text="{=aom_str_liege_title_female.dunland_text}Chieftain of Dunland">
+        <tags>
+            <tag
+                tag_name="EmpireTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.dunland"
+        text="{=aom_str_comment_noble_introduces_self.dunland_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.dunland"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.dunland_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.dunland"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.dunland_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <!-- EREBOR CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.erebor"
+        text="{=aom_str_liege_title.erebor_text}King under the Mountain">
+        <tags>
+            <tag
+                tag_name="SturgianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.erebor"
+        text="{=aom_str_liege_title_female.erebor_text}Queen under the Mountain">
+        <tags>
+            <tag
+                tag_name="SturgianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.erebor"
+        text="{=aom_str_comment_noble_introduces_self.erebor_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.erebor"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.erebor_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.erebor"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.erebor_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <!-- GONDOR CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.gondor"
+        text="{=aom_str_liege_title.gondor_text}Steward of Gondor">
+        <tags>
+            <tag
+                tag_name="EmpireTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.gondor"
+        text="{=aom_str_liege_title_female.gondor_text}Stewardess of Gondor">
+        <tags>
+            <tag
+                tag_name="EmpireTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.gondor"
+        text="{=aom_str_comment_noble_introduces_self.gondor_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.gondor"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.gondor_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.gondor"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.gondor_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <!-- GUNDABAD CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.gundabad"
+        text="{=aom_str_liege_title.gundabad_text}Chieftain of Gundabad">
+        <tags>
+            <tag
+                tag_name="SturgianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.gundabad"
+        text="{=aom_str_liege_title_female.gundabad_text}Chieftain of Gundabad">
+        <tags>
+            <tag
+                tag_name="SturgianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.gundabad"
+        text="{=aom_str_comment_noble_introduces_self.gundabad_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.gundabad"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.gundabad_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.gundabad"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.gundabad_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <!-- HARAD CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.harad"
+        text="{=aom_str_liege_title.harad_text}Sultan of Harad">
+        <tags>
+            <tag
+                tag_name="AseraiTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.harad"
+        text="{=aom_str_liege_title_female.harad_text}Sultana of Harad">
+        <tags>
+            <tag
+                tag_name="AseraiTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.harad"
+        text="{=aom_str_comment_noble_introduces_self.harad_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.harad"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.harad_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.harad"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.harad_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <!-- ISENGARD CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.isengard"
+        text="{=aom_str_liege_title.isengard_text}Lord of Isengard">
+        <tags>
+            <tag
+                tag_name="SturgianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.isengard"
+        text="{=aom_str_liege_title_female.isengard_text}Lady of Isengard">
+        <tags>
+            <tag
+                tag_name="SturgianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.isengard"
+        text="{=aom_str_comment_noble_introduces_self.isengard_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.isengard"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.isengard_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.isengard"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.isengard_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <!-- KHAND CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.khand"
+        text="{=aom_str_liege_title.khand_text}Warlord of Khand">
+        <tags>
+            <tag
+                tag_name="BattanianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.khand"
+        text="{=aom_str_liege_title_female.khand_text}Warlord of Khand">
+        <tags>
+            <tag
+                tag_name="BattanianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.khand"
+        text="{=aom_str_comment_noble_introduces_self.khand_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.khand"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.khand_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.khand"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.khand_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <!-- LOTHLORIEN CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.lothlorien"
+        text="{=aom_str_liege_title.lothlorien_text}Lord of the Golden Wood">
+        <tags>
+            <tag
+                tag_name="EmpireTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.lothlorien"
+        text="{=aom_str_liege_title_female.lothlorien_text}Lady of the Golden Wood">
+        <tags>
+            <tag
+                tag_name="EmpireTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.lothlorien"
+        text="{=aom_str_comment_noble_introduces_self.lothlorien_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.lothlorien"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.lothlorien_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.lothlorien"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.lothlorien_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <!-- MIRKWOOD CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.mirkwood"
+        text="{=aom_str_liege_title.mirkwood_text}Elvenking of Mirkwood">
+        <tags>
+            <tag
+                tag_name="EmpireTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.mirkwood"
+        text="{=aom_str_liege_title_female.mirkwood_text}Elvenqueen of Mirkwood">
+        <tags>
+            <tag
+                tag_name="EmpireTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.mirkwood"
+        text="{=aom_str_comment_noble_introduces_self.mirkwood_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.mirkwood"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.mirkwood_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.mirkwood"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.mirkwood_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <!-- MORDOR CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.mordor"
+        text="{=aom_str_liege_title.mordor_text}Dark Lord of Mordor">
+        <tags>
+            <tag
+                tag_name="EmpireTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.mordor"
+        text="{=aom_str_liege_title_female.mordor_text}Dark Lady of Mordor">
+        <tags>
+            <tag
+                tag_name="EmpireTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.mordor"
+        text="{=aom_str_comment_noble_introduces_self.mordor_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.mordor"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.mordor_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.mordor"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.mordor_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <!-- RHUN CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.rhun"
+        text="{=aom_str_liege_title.rhun_text}Khan of Rhûn">
+        <tags>
+            <tag
+                tag_name="KhuzaitTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.rhun"
+        text="{=aom_str_liege_title_female.rhun_text}Khan of Rhûn">
+        <tags>
+            <tag
+                tag_name="KhuzaitTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.rhun"
+        text="{=aom_str_comment_noble_introduces_self.rhun_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.rhun"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.rhun_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.rhun"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.rhun_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <!-- RIVENDELL CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.rivendell"
+        text="{=aom_str_liege_title.rivendell_text}Lord of Rivendell">
+        <tags>
+            <tag
+                tag_name="EmpireTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.rivendell"
+        text="{=aom_str_liege_title_female.rivendell_text}Lady of Rivendell">
+        <tags>
+            <tag
+                tag_name="EmpireTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.rivendell"
+        text="{=aom_str_comment_noble_introduces_self.rivendell_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.rivendell"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.rivendell_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.rivendell"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.rivendell_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <!-- ROHAN CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.rohan"
+        text="{=aom_str_liege_title.rohan_text}King of Rohan">
+        <tags>
+            <tag
+                tag_name="VlandianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.rohan"
+        text="{=aom_str_liege_title_female.rohan_text}Queen of Rohan">
+        <tags>
+            <tag
+                tag_name="VlandianTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.rohan"
+        text="{=aom_str_comment_noble_introduces_self.rohan_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.rohan"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.rohan_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.rohan"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.rohan_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <!-- UMBAR CULTURE COMMENT STRINGS -->
+    <string
+        id="str_liege_title.umbar"
+        text="{=aom_str_liege_title.umbar_text}Corsair King of Umbar">
+        <tags>
+            <tag
+                tag_name="KhuzaitTag" />
+        </tags>
+    </string>
+    <string
+        id="str_liege_title_female.umbar"
+        text="{=aom_str_liege_title_female.umbar_text}Corsair Queen of Umbar">
+        <tags>
+            <tag
+                tag_name="KhuzaitTag" />
+        </tags>
+    </string>
+    <string
+        id="str_comment_noble_introduces_self.umbar"
+        text="{=aom_str_comment_noble_introduces_self.umbar_text}I am {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} under {CONVERSATION_HERO.FACTION_RULER} {CONVERSATION_HERO.FACTION_RULER_NAME_WITH_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_and_clan.umbar"
+        text="{=aom_str_comment_noble_introduces_self_and_clan.umbar_text}I am {CONVERSATION_HERO.NAME} of {CONVERSATION_HERO.CLAN_NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} in service to {CONVERSATION_HERO.LIEGE_TITLE}." />
+    <string
+        id="str_comment_noble_introduces_self_obscure_ironic.umbar"
+        text="{=aom_str_comment_noble_introduces_self_obscure_ironic.umbar_text}You do not know me? I am {CONVERSATION_HERO.NAME}, {?PLAYER.GENDER}{CONVERSATION_HERO.FACTION_OFFICIAL_ALTERNATE}{?}{CONVERSATION_HERO.FACTION_OFFICIAL}{\?} of {CONVERSATION_HERO.FACTION_NAME}, sworn to {CONVERSATION_HERO.LIEGE_TITLE}." />
+</strings>

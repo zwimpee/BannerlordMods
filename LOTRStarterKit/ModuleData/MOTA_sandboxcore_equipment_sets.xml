@@ -1,0 +1,6507 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EquipmentRosters>
+	<!--gondor-->
+	<!--generic lord fighter battle Equipment-->
+	<EquipmentRoster
+		id="gondor_bat_template_medium"
+		culture="Culture.gondor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gondor_spear" />
+			<Equipment
+				slot="Item1"
+				id="Item.anduril" />
+			<Equipment
+				slot="Item2"
+				id="Item.gond_shield_one_black" />
+			<Equipment
+				slot="Head"
+				id="Item.fountain_helm20" />
+			<Equipment
+				slot="Cape"
+				id="Item.fountain_shoulders3" />
+			<Equipment
+				slot="Body"
+				id="Item.fountain_armor2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.citidel_guard_bracers" />
+			<Equipment
+				slot="Leg"
+				id="Item.citidel_guard_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.northern_ring_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="gondor_civ_template_default"
+		culture="Culture.gondor">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.imperial_robes" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic non-fighter lady civillian Equipment-->
+	<EquipmentRoster
+	id="gondor_civ_template_lady"
+	culture="Culture.gondor">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_dress" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsFemaleTemplate="true"
+			IsNobleTemplate="true"
+			IsNoncombatantTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="gond_noble_template_boromir_a"
+		culture="Culture.gondor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gondor_spear" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_gondor_boromir_sword" />
+			<Equipment
+				slot="Item2"
+				id="Item.gond_shield_one_black" />
+			<Equipment
+				slot="Head"
+				id="Item.fountain_helm20" />
+			<Equipment
+				slot="Cape"
+				id="Item.fountain_shoulders3" />
+			<Equipment
+				slot="Body"
+				id="Item.fountain_armor2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.citidel_guard_bracers" />
+			<Equipment
+				slot="Leg"
+				id="Item.citidel_guard_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.northern_ring_barding" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<!--rohan-->
+	<!--generic lord fighter battle Equipment-->
+	<EquipmentRoster
+		id="rohan_bat_template_medium"
+		culture="Culture.vlandia">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.eomer_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_rohan_spear_d" />
+			<Equipment
+				slot="Item2"
+				id="Item.western_javelin_3_t4" />
+			<Equipment
+				slot="Item3"
+				id="Item.cts_rohan_shield" />
+			<Equipment
+				slot="Head"
+				id="Item.whiterun_helm" />
+			<Equipment
+				slot="Cape"
+				id="Item.whiterun_cloak" />
+			<Equipment
+				slot="Body"
+				id="Item.whiterun_armor" />
+			<Equipment
+				slot="Gloves"
+				id="Item.whiterun_bracers" />
+			<Equipment
+				slot="Leg"
+				id="Item.whiterun_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_southern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.chain_barding" />
+		</EquipmentSet>
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.eowyn_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_rohan_spear_d" />
+			<Equipment
+				slot="Item2"
+				id="Item.western_javelin_3_t4" />
+			<Equipment
+				slot="Item3"
+				id="Item.cts_rohan_shield1" />
+			<Equipment
+				slot="Head"
+				id="Item.cts_rohan_helmet_captain" />
+			<Equipment
+				slot="Cape"
+				id="Item.cts_rohan_captain_shoulder" />
+			<Equipment
+				slot="Body"
+				id="Item.cts_rohan_armor_captain" />
+			<Equipment
+				slot="Gloves"
+				id="Item.cts_rohan_captain_bracer" />
+			<Equipment
+				slot="Leg"
+				id="Item.cts_rohan_captain_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_southern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.chain_barding" />
+		</EquipmentSet>
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_noble_sword_3_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_rohan_spear_d" />
+			<Equipment
+				slot="Item2"
+				id="Item.western_javelin_3_t4" />
+			<Equipment
+				slot="Item3"
+				id="Item.cts_rohan_shield1" />
+			<Equipment
+				slot="Head"
+				id="Item.cts_rohan_helmet_captain1" />
+			<Equipment
+				slot="Cape"
+				id="Item.cts_rohan_shoulder_captain1" />
+			<Equipment
+				slot="Body"
+				id="Item.cts_rohan_armor_captain1" />
+			<Equipment
+				slot="Gloves"
+				id="Item.cts_rohan_captain_bracers1" />
+			<Equipment
+				slot="Leg"
+				id="Item.cts_rohan_captain_boots1" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_southern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.chain_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="vlandia_bat_template_medium_theoden"
+		culture="Culture.vlandia">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item1"
+				id="Item.wm_rohan_spear_a" />
+			<Equipment
+				slot="Item0"
+				id="Item.theoden_sword" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_theoden_shield" />
+			<Equipment
+				slot="Head"
+				id="Item.theoden_helmet" />
+			<Equipment
+				slot="Cape"
+				id="Item.theoden_shoulder" />
+			<Equipment
+				slot="Body"
+				id="Item.theoden_torso" />
+			<Equipment
+				slot="Gloves"
+				id="Item.theoden_glove" />
+			<Equipment
+				slot="Leg"
+				id="Item.theoden_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.rohan_horse_armor_theoden" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="vlandia_civ_template_default_theoden"
+		culture="Culture.vlandia">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item1"
+				id="Item.wm_rohan_spear_a" />
+			<Equipment
+				slot="Item0"
+				id="Item.theoden_sword" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_theoden_shield" />
+			<Equipment
+				slot="Head"
+				id="Item.theoden_helmet" />
+			<Equipment
+				slot="Cape"
+				id="Item.theoden_shoulder" />
+			<Equipment
+				slot="Body"
+				id="Item.theoden_torso" />
+			<Equipment
+				slot="Gloves"
+				id="Item.theoden_glove" />
+			<Equipment
+				slot="Leg"
+				id="Item.theoden_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.rohan_horse_armor_theoden" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="vlandia_bat_template_medium_eomer"
+		culture="Culture.vlandia">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item1"
+				id="Item.wm_rohan_spear_a" />
+			<Equipment
+				slot="Item0"
+				id="Item.eomer_sword" />
+			<Equipment
+				slot="Item2"
+				id="Item.cts_rohan_shield1" />
+			<Equipment
+				slot="Head"
+				id="Item.theoden_helmet" />
+			<Equipment
+				slot="Cape"
+				id="Item.theoden_shoulder" />
+			<Equipment
+				slot="Body"
+				id="Item.theoden_torso" />
+			<Equipment
+				slot="Gloves"
+				id="Item.theoden_glove" />
+			<Equipment
+				slot="Leg"
+				id="Item.theoden_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.rohan_horse_armor_theoden" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="vlandia_civ_template_default_eomer"
+		culture="Culture.vlandia">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item1"
+				id="Item..wm_rohan_spear_a" />
+			<Equipment
+				slot="Item0"
+				id="Item.eomer_sword" />
+			<Equipment
+				slot="Item2"
+				id="Item.cts_rohan_shield1" />
+			<Equipment
+				slot="Head"
+				id="Item.theoden_helmet" />
+			<Equipment
+				slot="Cape"
+				id="Item.theoden_shoulder" />
+			<Equipment
+				slot="Body"
+				id="Item.theoden_torso" />
+			<Equipment
+				slot="Gloves"
+				id="Item.theoden_glove" />
+			<Equipment
+				slot="Leg"
+				id="Item.theoden_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.rohan_horse_armor_theoden" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="vlandia_bat_template_medium_eowyn"
+		culture="Culture.vlandia">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item1"
+				id="Item..wm_rohan_spear_a" />
+			<Equipment
+				slot="Item0"
+				id="Item.eowyn_sword" />
+			<Equipment
+				slot="Item2"
+				id="Item.cts_rohan_shield1" />
+			<Equipment
+				slot="Head"
+				id="Item.theoden_helmet" />
+			<Equipment
+				slot="Cape"
+				id="Item.theoden_shoulder" />
+			<Equipment
+				slot="Body"
+				id="Item.theoden_torso" />
+			<Equipment
+				slot="Gloves"
+				id="Item.theoden_glove" />
+			<Equipment
+				slot="Leg"
+				id="Item.theoden_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.rohan_horse_armor_theoden" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="vlandia_civ_template_default_eowyn"
+		culture="Culture.vlandia">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item1"
+				id="Item..wm_rohan_spear_a" />
+			<Equipment
+				slot="Item0"
+				id="Item.eowyn_sword" />
+			<Equipment
+				slot="Item2"
+				id="Item.cts_rohan_shield1" />
+			<Equipment
+				slot="Head"
+				id="Item.theoden_helmet" />
+			<Equipment
+				slot="Cape"
+				id="Item.theoden_shoulder" />
+			<Equipment
+				slot="Body"
+				id="Item.theoden_torso" />
+			<Equipment
+				slot="Gloves"
+				id="Item.theoden_glove" />
+			<Equipment
+				slot="Leg"
+				id="Item.theoden_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.rohan_horse_armor_theoden" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+	
+	<!--mordor-->
+	<!--generic lord fighter battle Equipment-->
+	<EquipmentRoster
+	id="mordor_bat_template_medium"
+	culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_polearm_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.shield_khuzait_infantry_b" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_mordor_helmet_heavy_a1" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_mordor_pauldron_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_mordor_chainmail_captain_a1" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_mordor_bracer_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_mordor_greaves_heavy_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="mordor_civ_template_default"
+		culture="Culture.mordor">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.imperial_robes" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic non-fighter lady civillian Equipment-->
+	<EquipmentRoster
+	id="mordor_civ_template_lady"
+	culture="Culture.mordor">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_dress" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsFemaleTemplate="true"
+			IsNobleTemplate="true"
+			IsNoncombatantTemplate="true" />
+	</EquipmentRoster>
+	
+	<EquipmentRoster
+			id="witch_king_template"
+			culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item1"
+				id="Item.witchking_sword" />
+			<Equipment
+				slot="Head"
+				id="Item.witch_king_helmet" />
+			<Equipment
+				slot="Cape"
+				id="Item.witch_king_pauldrons" />
+			<Equipment
+				slot="Body"
+				id="Item.witch_king" />
+			<Equipment
+				slot="Gloves"
+				id="Item.witch_king_gloves" />
+			<Equipment
+				slot="Leg"
+				id="Item.witch_king_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.northern_ring_barding" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+			id="nazgul_template"
+			culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item1"
+				id="Item.nazgul_sword" />
+			<Equipment
+				slot="Head"
+				id="Item.nazgul_helmet" />
+			<Equipment
+				slot="Cape"
+				id="Item.nazgul_pauldrons" />
+			<Equipment
+				slot="Body"
+				id="Item.nazgul_armor" />
+			<Equipment
+				slot="Gloves"
+				id="Item.nazgul_gloves" />
+			<Equipment
+				slot="Leg"
+				id="Item.nazgul_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.northern_ring_barding" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+
+	<EquipmentRoster
+		id="nazgul_template_civ"
+		culture="Culture.mordor">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item1"
+				id="Item.nazgul_sword" />
+			<Equipment
+				slot="Head"
+				id="Item.nazgul_helmet" />
+			<Equipment
+				slot="Cape"
+				id="Item.nazgul_pauldrons" />
+			<Equipment
+				slot="Body"
+				id="Item.nazgul_armor" />
+			<Equipment
+				slot="Gloves"
+				id="Item.nazgul_gloves" />
+			<Equipment
+				slot="Leg"
+				id="Item.nazgul_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.northern_ring_barding" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+			id="khamul_template"
+			culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item1"
+				id="Item.nazgul_sword" />
+			<Equipment
+				slot="Head"
+				id="Item.khamul_helmet" />
+			<Equipment
+				slot="Body"
+				id="Item.khamul_body" />
+			<Equipment
+				slot="Gloves"
+				id="Item.khamul_gloves" />
+			<Equipment
+				slot="Leg"
+				id="Item.khamul_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.northern_ring_barding" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+			id="khamul_template_civ"
+			culture="Culture.mordor">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item1"
+				id="Item.nazgul_sword" />
+			<Equipment
+				slot="Head"
+				id="Item.khamul_helmet" />
+			<Equipment
+				slot="Body"
+				id="Item.khamul_body" />
+			<Equipment
+				slot="Gloves"
+				id="Item.khamul_gloves" />
+			<Equipment
+				slot="Leg"
+				id="Item.khamul_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.northern_ring_barding" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+			id="mordor_captain_template_a1"
+			culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_polearm_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.shield_khuzait_infantry_b" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_mordor_helmet_heavy_a1" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_mordor_pauldron_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_mordor_chainmail_captain_a1" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_mordor_bracer_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_mordor_greaves_heavy_a" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+
+	<EquipmentRoster
+		id="mordor_captain_template_a2"
+		culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+		<Equipment
+			slot="Item0"
+			id="Item.vlandia_polearm_1_t5" />
+		<Equipment
+			slot="Item1"
+			id="Item.shield_khuzait_infantry_b" />
+		<Equipment
+			slot="Head"
+			id="Item.sk_uruk_mordor_helmet_heavy_a2" />
+		<Equipment
+			slot="Cape"
+			id="Item.sk_uruk_mordor_pauldron_heavy_b" />
+		<Equipment
+			slot="Body"
+			id="Item.sk_uruk_mordor_chainmail_captain_a2" />
+		<Equipment
+			slot="Gloves"
+			id="Item.sk_uruk_mordor_bracer_heavy_b" />
+		<Equipment
+			slot="Leg"
+			id="Item.sk_uruk_mordor_greaves_heavy_b" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+
+	<EquipmentRoster
+		id="mordor_captain_template_b1"
+		culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_polearm_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.shield_khuzait_infantry_b" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_mordor_helmet_heavy_b1" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_mordor_pauldron_heavy_c" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_mordor_chainmail_captain_b1" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_mordor_bracer_heavy_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_mordor_greaves_heavy_c" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="mordor_captain_template_c1"
+		culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_polearm_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.shield_khuzait_infantry_b" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_mordor_helmet_heavy_b1" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_mordor_pauldron_heavy_c" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_mordor_chainmail_captain_c1" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_mordor_bracer_heavy_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_mordor_greaves_heavy_c" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="mordor_captain_template_d1"
+		culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+			slot="Item0"
+			id="Item.vlandia_polearm_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.shield_khuzait_infantry_b" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_mordor_helmet_heavy_b2" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_mordor_pauldron_heavy_d" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_mordor_chainmail_captain_d1" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_mordor_bracer_heavy_d" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_mordor_greaves_heavy_d" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="mordor_captain_template_b2"
+		culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+			slot="Item0"
+			id="Item.vlandia_polearm_1_t5" />
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_polearm_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.shield_khuzait_infantry_b" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_mordor_helmet_heavy_b2" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_mordor_pauldron_heavy_d" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_mordor_chainmail_captain_b2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_mordor_bracer_heavy_d" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_mordor_greaves_heavy_d" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="mordor_captain_template_c2"
+		culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_polearm_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.shield_khuzait_infantry_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_mordor_pauldron_heavy_e" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_mordor_helmet_heavy_c1" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_mordor_chainmail_captain_c2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_mordor_bracer_heavy_e" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_mordor_greaves_heavy_e" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+
+	<EquipmentRoster
+			id="mordor_captain_template_f2"
+			culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_polearm_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.shield_khuzait_infantry_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_mordor_pauldron_heavy_e" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_mordor_helmet_heavy_c1" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_mordor_chainmail_captain_c2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_mordor_bracer_heavy_e" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_mordor_greaves_heavy_e" />
+		</EquipmentSet>
+		<Flags
+		IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+	
+	<EquipmentRoster
+			id="mordor_captain_template_e1"
+			culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.fine_pike_t4" />
+			<Equipment
+				slot="Item1"
+				id="Item.shield_khuzait_infantry_b" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_mordor_helmet_heavy_c2" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_mordor_pauldron_heavy_f" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_mordor_chainmail_captain_d2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_mordor_bracer_heavy_f" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_mordor_greaves_heavy_f" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+			id="mordor_captain_template_e2"
+			culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+			slot="Item0"
+			id="Item.vlandia_polearm_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.shield_khuzait_infantry_b" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_mordor_helmet_heavy_d1" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_mordor_pauldron_heavy_g" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_mordor_chainmail_captain_d1" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_mordor_bracer_heavy_f" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_mordor_greaves_heavy_f" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+			id="mordor_captain_template_f1"
+			culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.fine_pike_t4" />
+			<Equipment
+				slot="Item1"
+				id="Item.shield_khuzait_infantry_b" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_mordor_helmet_heavy_d2" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_mordor_pauldron_heavy_h" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_mordor_chainmail_captain_a2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_mordor_bracer_heavy_f" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_mordor_greaves_heavy_f" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="isengard_captain_template_a"
+		culture="Culture.isengard">
+		<EquipmentSet
+			civilian="false">
+				<Equipment
+					slot="Item0"
+					id="Item.isengard_berserker_sword" />
+				<Equipment
+					slot="Item1"
+					id="Item.wm_isengard_shield_c02" />
+				<Equipment
+					slot="Item2"
+					id="Item.isengard_2h_axe_a" />
+				<Equipment
+					slot="Head"
+					id="Item.sk_uruk_hai_helmet_officer_a1" />
+				<Equipment
+					slot="Cape"
+					id="Item.sk_uruk_hai_pauldron_heavy_b3" />
+				<Equipment
+					slot="Body"
+					id="Item.sk_uruk_hai_plate_elite_b2" />
+				<Equipment
+					slot="Gloves"
+					id="Item.sk_uruk_hai_bracer_elite_b2" />
+				<Equipment
+					slot="Leg"
+					id="Item.sk_uruk_hai_greaves_heavy_a2" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	
+
+
+	<EquipmentRoster
+		id="isengard_captain_template_aa"
+		culture="Culture.isengard">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_berserker_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_shield_c02" />
+			<Equipment
+				slot="Item2"
+				id="Item.isengard_2h_axe_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_hai_helmet_officer_a1" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_hai_pauldron_heavy_b3" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_plate_elite_b2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_hai_bracer_elite_b2" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_greaves_heavy_a2" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="isengard_captain_template_b"
+		culture="Culture.isengard">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_berserker_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_shield_c02" />
+			<Equipment
+				slot="Item2"
+				id="Item.isengard_2h_axe_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_hai_helmet_officer_a2" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_hai_pauldron_heavy_b3" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_plate_elite_b2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_hai_bracer_elite_b2" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_greaves_heavy_a2" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="isengard_captain_template_bb"
+		culture="Culture.isengard">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_berserker_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_shield_c02" />
+			<Equipment
+				slot="Item2"
+				id="Item.isengard_2h_axe_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_hai_helmet_officer_a2" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_hai_pauldron_heavy_b3" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_plate_elite_b2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_hai_bracer_elite_b2" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_greaves_heavy_a2" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="isengard_captain_template_c"
+		culture="Culture.isengard">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_berserker_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_shield_c02" />
+			<Equipment
+				slot="Item2"
+				id="Item.isengard_2h_axe_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_hai_helmet_officer_a3" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_hai_pauldron_heavy_b3" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_plate_elite_b2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_hai_bracer_elite_b2" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_greaves_heavy_a2" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="isengard_captain_template_cc"
+		culture="Culture.isengard">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_berserker_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_shield_c02" />
+			<Equipment
+				slot="Item2"
+				id="Item.isengard_2h_axe_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_hai_helmet_officer_a3" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_hai_pauldron_heavy_b3" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_plate_elite_b2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_hai_bracer_elite_b2" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_greaves_heavy_a2" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+	
+	
+	<EquipmentRoster
+		id="isengard_captain_template_d"
+		culture="Culture.isengard">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_berserker_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_shield_c02" />
+			<Equipment
+				slot="Item2"
+				id="Item.isengard_2h_axe_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_hai_helmet_officer_a4" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_hai_pauldron_heavy_b3" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_plate_elite_b2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_hai_bracer_elite_b2" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_greaves_heavy_a2" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+	<EquipmentRoster
+			id="isengard_captain_template_dd"
+			culture="Culture.isengard">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_berserker_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_shield_c02" />
+			<Equipment
+				slot="Item2"
+				id="Item.isengard_2h_axe_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_hai_helmet_officer_a4" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_hai_pauldron_heavy_b3" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_plate_elite_b2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_hai_bracer_elite_b2" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_greaves_heavy_a2" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="isengard_captain_template_e"
+		culture="Culture.isengard">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_berserker_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_shield_c02" />
+			<Equipment
+				slot="Item2"
+				id="Item.isengard_2h_axe_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_hai_helmet_officer_a4" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_hai_pauldron_heavy_b3" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_plate_elite_b2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_hai_bracer_elite_b2" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_greaves_heavy_a2" />
+			<Equipment
+				slot="Horse"
+				id="Item.warg_albino" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.warg_saddle" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+	<EquipmentRoster
+			id="isengard_captain_template_ee"
+			culture="Culture.isengard">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_berserker_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_shield_c02" />
+			<Equipment
+				slot="Item2"
+				id="Item.isengard_2h_axe_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_hai_helmet_officer_a4" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_hai_pauldron_heavy_b3" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_plate_elite_b2" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_hai_bracer_elite_b2" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_greaves_heavy_a2" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+			/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+	id="isengard_bat_template_captain_m"
+	culture="Culture.isengard">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_berserker_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_shield_c02" />
+			<Equipment
+				slot="Item2"
+				id="Item.isengard_2h_axe_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_hai_helmet_bers_ar1" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_hai_pauldron_heavy_br3" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_plate_elite_a3" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_hai_bracer_elite_ar2" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_greaves_heavy_ar2" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+		/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="isengard_bat_template_captain_n"
+		culture="Culture.isengard">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_berserker_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_shield_c02" />
+			<Equipment
+				slot="Item2"
+				id="Item.isengard_2h_axe_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_hai_helmet_captain_ar1" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_hai_pauldron_heavy_br3" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_plate_elite_b3" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_hai_bracer_elite_br2" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_greaves_heavy_ar3" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+		/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="isengard_bat_template_captain_o"
+		culture="Culture.isengard">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_berserker_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_shield_c02" />
+			<Equipment
+				slot="Item2"
+				id="Item.isengard_2h_axe_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_hai_helmet_command_ar1" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_hai_pauldron_heavy_br3" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_plate_elite_a3" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_hai_bracer_elite_ar2" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_greaves_heavy_ar2" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+		/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="isengard_bat_template_captain_p"
+		culture="Culture.isengard">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_berserker_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_shield_c02" />
+			<Equipment
+				slot="Item2"
+				id="Item.isengard_2h_axe_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_hai_helmet_command_br1" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_hai_pauldron_heavy_br3" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_plate_elite_b3" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_hai_bracer_elite_br2" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_greaves_heavy_ar3" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+		/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="isengard_bat_template_captain_q"
+		culture="Culture.isengard">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_berserker_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_shield_c02" />
+			<Equipment
+				slot="Item2"
+				id="Item.isengard_2h_axe_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_hai_helmet_command_br2" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_hai_pauldron_heavy_br3" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_plate_elite_a3" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_hai_bracer_elite_ar2" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_greaves_heavy_ar2" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+		/>
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="isengard_bat_template_captain_r"
+		culture="Culture.isengard">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_berserker_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_shield_c02" />
+			<Equipment
+				slot="Item2"
+				id="Item.isengard_2h_axe_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_uruk_hai_helmet_nazg_ar1" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_uruk_hai_pauldron_heavy_br3" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_plate_elite_b3" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_uruk_hai_bracer_elite_br2" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_greaves_heavy_ar3" />
+		</EquipmentSet>
+		<Flags
+			IsCombatantTemplate="true"
+			IsNobleTemplate="true"
+			IsCivilianTemplate="true"
+		/>
+	</EquipmentRoster>
+	
+
+	<EquipmentRoster
+		id="dunland_bat_template_mounted_a"
+		culture="Culture.empire">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.dunland_caerdh_axe_2h_d" />
+			<Equipment
+				slot="Item1"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item2"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item3"
+				id="Item.dunland_caerdh_shield_lord_d" />
+			<Equipment
+				slot="Head"
+				id="Item.dunland_cardh_helmet_lord_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.dunland_caerdh_pauldron_elite_cape_a" />
+			<Equipment
+				slot="Body"
+				id="Item.dunland_caerdh_chainmail_lord_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.dunland_caerdh_bracer_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.dunland_caerdh_boots_heavy_a" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.mail_and_plate_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--Dunland-->
+	<EquipmentRoster
+		id="dunland_civ_template_mounted_a"
+		culture="Culture.empire">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.dunland_caerdh_axe_2h_d" />
+			<Equipment
+				slot="Item1"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item2"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item3"
+				id="Item.dunland_caerdh_shield_lord_d" />
+			<Equipment
+				slot="Head"
+				id="Item.dunland_cardh_helmet_lord_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.dunland_caerdh_pauldron_elite_cape_a" />
+			<Equipment
+				slot="Body"
+				id="Item.dunland_caerdh_chainmail_lord_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.dunland_caerdh_bracer_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.dunland_caerdh_boots_heavy_a" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.mail_and_plate_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+	
+	<EquipmentRoster
+		id="dunland_bat_template_mounted_b"
+		culture="Culture.empire">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.dunland_caerdh_axe_2h_c" />
+			<Equipment
+				slot="Item1"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item2"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item3"
+				id="Item.dunland_caerdh_shield_lord_c" />
+			<Equipment
+				slot="Head"
+				id="Item.dunland_cardh_helmet_lord_f" />
+			<Equipment
+				slot="Cape"
+				id="Item.dunland_caerdh_pauldron_elite_cape_a" />
+			<Equipment
+				slot="Body"
+				id="Item.dunland_caerdh_chainmail_lord_d" />
+			<Equipment
+				slot="Gloves"
+				id="Item.dunland_caerdh_bracer_heavy_b" />
+			<Equipment
+				slot="Leg"
+				id="Item.dunland_caerdh_boots_heavy_b" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.mail_and_plate_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+
+	<EquipmentRoster
+		id="dunland_civ_template_mounted_b"
+		culture="Culture.empire">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.dunland_caerdh_axe_2h_c" />
+			<Equipment
+				slot="Item1"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item2"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item3"
+				id="Item.dunland_caerdh_shield_lord_c" />
+			<Equipment
+				slot="Head"
+				id="Item.dunland_cardh_helmet_lord_f" />
+			<Equipment
+				slot="Cape"
+				id="Item.dunland_caerdh_pauldron_elite_cape_a" />
+			<Equipment
+				slot="Body"
+				id="Item.dunland_caerdh_chainmail_lord_d" />
+			<Equipment
+				slot="Gloves"
+				id="Item.dunland_caerdh_bracer_heavy_b" />
+			<Equipment
+				slot="Leg"
+				id="Item.dunland_caerdh_boots_heavy_b" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.mail_and_plate_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+
+	<EquipmentRoster
+		id="dunland_bat_template_mounted_archer_a"
+		culture="Culture.empire">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.composite_steppe_bow" />
+			<Equipment
+				slot="Item1"
+				id="Item.piercing_arrows" />
+			<Equipment
+				slot="Item2"
+				id="Item.piercing_arrows" />
+			<Equipment
+				slot="Item3"
+				id="Item.dunland_caerdh_axe_2h_c" />
+			<Equipment
+				slot="Head"
+				id="Item.dunland_cardh_helmet_lord_f" />
+			<Equipment
+				slot="Cape"
+				id="Item.dunland_caerdh_pauldron_elite_cape_a" />
+			<Equipment
+				slot="Body"
+				id="Item.dunland_caerdh_chainmail_lord_d" />
+			<Equipment
+				slot="Gloves"
+				id="Item.dunland_caerdh_bracer_heavy_b" />
+			<Equipment
+				slot="Leg"
+				id="Item.dunland_caerdh_boots_heavy_b" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.mail_and_plate_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="dunland_civ_template_mounted_archer_a"
+		culture="Culture.empire">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.composite_steppe_bow" />
+			<Equipment
+				slot="Item1"
+				id="Item.piercing_arrows" />
+			<Equipment
+				slot="Item2"
+				id="Item.piercing_arrows" />
+			<Equipment
+				slot="Item3"
+				id="Item.dunland_caerdh_axe_2h_c" />
+			<Equipment
+				slot="Head"
+				id="Item.dunland_cardh_helmet_lord_f" />
+			<Equipment
+				slot="Cape"
+				id="Item.dunland_caerdh_pauldron_elite_cape_a" />
+			<Equipment
+				slot="Body"
+				id="Item.dunland_caerdh_chainmail_lord_d" />
+			<Equipment
+				slot="Gloves"
+				id="Item.dunland_caerdh_bracer_heavy_b" />
+			<Equipment
+				slot="Leg"
+				id="Item.dunland_caerdh_boots_heavy_b" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.mail_and_plate_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="dunland_bat_template_inf_a"
+		culture="Culture.empire">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.dunland_caerdh_axe_1h_c" />
+			<Equipment
+				slot="Item3"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item2"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item1"
+				id="Item.dunland_caerdh_shield_lord_c" />
+			<Equipment
+				slot="Head"
+				id="Item.dunland_cardh_helmet_lord_f" />
+			<Equipment
+				slot="Cape"
+				id="Item.dunland_caerdh_pauldron_elite_cape_a" />
+			<Equipment
+				slot="Body"
+				id="Item.dunland_caerdh_chainmail_lord_d" />
+			<Equipment
+				slot="Gloves"
+				id="Item.dunland_caerdh_bracer_heavy_b" />
+			<Equipment
+				slot="Leg"
+				id="Item.dunland_caerdh_boots_heavy_b" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="dunland_civ_template_inf_a"
+		culture="Culture.empire">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.dunland_caerdh_axe_1h_c" />
+			<Equipment
+				slot="Item3"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item2"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item1"
+				id="Item.dunland_caerdh_shield_lord_c" />
+			<Equipment
+				slot="Head"
+				id="Item.dunland_cardh_helmet_lord_f" />
+			<Equipment
+				slot="Cape"
+				id="Item.dunland_caerdh_pauldron_elite_cape_a" />
+			<Equipment
+				slot="Body"
+				id="Item.dunland_caerdh_chainmail_lord_d" />
+			<Equipment
+				slot="Gloves"
+				id="Item.dunland_caerdh_bracer_heavy_b" />
+			<Equipment
+				slot="Leg"
+				id="Item.dunland_caerdh_boots_heavy_b" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="dunland_bat_template_inf_b"
+		culture="Culture.empire">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.dunland_caerdh_axe_1h_d" />
+			<Equipment
+				slot="Item3"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item2"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item1"
+				id="Item.dunland_caerdh_shield_lord_b" />
+			<Equipment
+				slot="Head"
+				id="Item.dunland_cardh_helmet_lord_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.dunland_caerdh_pauldron_elite_cape_a" />
+			<Equipment
+				slot="Body"
+				id="Item.dunland_caerdh_chainmail_lord_c" />
+			<Equipment
+				slot="Gloves"
+				id="Item.dunland_caerdh_bracer_heavy_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.dunland_caerdh_boots_heavy_c" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="dunland_civ_template_inf_b"
+		culture="Culture.empire">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.dunland_caerdh_axe_1h_d" />
+			<Equipment
+				slot="Item3"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item2"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item1"
+				id="Item.dunland_caerdh_shield_lord_b" />
+			<Equipment
+				slot="Head"
+				id="Item.dunland_cardh_helmet_lord_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.dunland_caerdh_pauldron_elite_cape_a" />
+			<Equipment
+				slot="Body"
+				id="Item.dunland_caerdh_chainmail_lord_c" />
+			<Equipment
+				slot="Gloves"
+				id="Item.dunland_caerdh_bracer_heavy_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.dunland_caerdh_boots_heavy_c" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+	id="dunland_bat_template_ranged_a"
+	culture="Culture.empire">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.woodland_longbow" />
+			<Equipment
+				slot="Item1"
+				id="Item.bodkin_arrows_a" />
+			<Equipment
+				slot="Item3"
+				id="Item.dunland_caerdh_axe_1h_b" />
+			<Equipment
+				slot="Item1"
+				id="Item.dunland_caerdh_shield_lord_c" />
+			<Equipment
+				slot="Head"
+				id="Item.dunland_cardh_helmet_lord_g" />
+			<Equipment
+				slot="Cape"
+				id="Item.dunland_caerdh_pauldron_elite_cape_a" />
+			<Equipment
+				slot="Body"
+				id="Item.dunland_caerdh_chainmail_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.dunland_caerdh_bracer_heavy_d" />
+			<Equipment
+				slot="Leg"
+				id="Item.dunland_caerdh_boots_heavy_d" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+
+	<EquipmentRoster
+		id="dunland_civ_template_ranged_a"
+		culture="Culture.empire">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.woodland_longbow" />
+			<Equipment
+				slot="Item1"
+				id="Item.bodkin_arrows_a" />
+			<Equipment
+				slot="Item3"
+				id="Item.dunland_caerdh_axe_1h_b" />
+			<Equipment
+				slot="Item1"
+				id="Item.dunland_caerdh_shield_lord_c" />
+			<Equipment
+				slot="Head"
+				id="Item.dunland_cardh_helmet_lord_g" />
+			<Equipment
+				slot="Cape"
+				id="Item.dunland_caerdh_pauldron_elite_cape_a" />
+			<Equipment
+				slot="Body"
+				id="Item.dunland_caerdh_chainmail_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.dunland_caerdh_bracer_heavy_d" />
+			<Equipment
+				slot="Leg"
+				id="Item.dunland_caerdh_boots_heavy_d" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="dunland_bat_template_lancer_a"
+		culture="Culture.empire">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_lance_2_t4" />
+			<Equipment
+				slot="Item1"
+				id="Item.dunland_caerdh_axe_1h_c" />
+			<Equipment
+				slot="Item2"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item3"
+				id="Item.dunland_caerdh_shield_lord_a" />
+			<Equipment
+				slot="Head"
+				id="Item.dunland_cardh_helmet_lord_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.dunland_caerdh_pauldron_elite_cape_a" />
+			<Equipment
+				slot="Body"
+				id="Item.dunland_caerdh_chainmail_lord_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.dunland_caerdh_bracer_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.dunland_caerdh_boots_heavy_a" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.mail_and_plate_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="dunland_civ_template_lancer_a"
+		culture="Culture.empire">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_lance_2_t4" />
+			<Equipment
+				slot="Item1"
+				id="Item.dunland_caerdh_axe_1h_c" />
+			<Equipment
+				slot="Item2"
+				id="Item.northern_javelin_3_t4" />
+			<Equipment
+				slot="Item3"
+				id="Item.dunland_caerdh_shield_lord_a" />
+			<Equipment
+				slot="Head"
+				id="Item.dunland_cardh_helmet_lord_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.dunland_caerdh_pauldron_elite_cape_a" />
+			<Equipment
+				slot="Body"
+				id="Item.dunland_caerdh_chainmail_lord_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.dunland_caerdh_bracer_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.dunland_caerdh_boots_heavy_a" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_northern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.mail_and_plate_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!--rivendell-->
+
+	<EquipmentRoster
+		id="rivendell_bat_template_medium"
+		culture="Culture.rivendell">
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.reinforced_kite_shield" />
+			<Equipment
+				slot="Head"
+				id="Item.empire_battle_crown_north" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_plate_vest_armor" />
+			<Equipment
+				slot="Cape"
+				id="Item.varangian_bra_royal" />
+			<Equipment
+				slot="Leg"
+				id="Item.decorated_imperial_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="rivendell_civ_template_default"
+		culture="Culture.rivendell">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.imperial_robes" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic non-fighter lady civillian Equipment-->
+	<EquipmentRoster
+	id="rivendell_civ_template_lady"
+	culture="Culture.rivendell">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_dress" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsFemaleTemplate="true"
+			IsNobleTemplate="true"
+			IsNoncombatantTemplate="true" />
+	</EquipmentRoster>
+	
+	
+	
+	<!--Mirkwood-->
+
+	<EquipmentRoster
+		id="mirkwood_bat_template_medium"
+		culture="Culture.mirkwood">
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.reinforced_kite_shield" />
+			<Equipment
+				slot="Head"
+				id="Item.empire_battle_crown_north" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_plate_vest_armor" />
+			<Equipment
+				slot="Cape"
+				id="Item.varangian_bra_royal" />
+			<Equipment
+				slot="Leg"
+				id="Item.decorated_imperial_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="mirkwood_thranduil_bat"
+		culture="Culture.mirkwood">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.mirkwood_spear_a02" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_mirkwood_shield_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.mirkwood_sword_a01" />
+			<Equipment
+				slot="Head"
+				id="Item.thranduil_helmet" />
+			<Equipment
+				slot="Cape"
+				id="Item.thranduil_shoulder" />
+			<Equipment
+				slot="Body"
+				id="Item.thranduil_body" />
+			<Equipment
+				slot="Gloves"
+				id="Item.thranduil_gloves" />
+			<Equipment
+				slot="Leg"
+				id="Item.thranduil_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="mirkwood_thranduil_civ"
+		culture="Culture.mirkwood">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.mirkwood_spear_a02" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_mirkwood_shield_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.mirkwood_sword_a01" />
+			<Equipment
+				slot="Head"
+				id="Item.thranduil_helmet" />
+			<Equipment
+				slot="Cape"
+				id="Item.thranduil_shoulder" />
+			<Equipment
+				slot="Body"
+				id="Item.thranduil_body" />
+			<Equipment
+				slot="Gloves"
+				id="Item.thranduil_gloves" />
+			<Equipment
+				slot="Leg"
+				id="Item.thranduil_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+
+
+	<EquipmentRoster
+	id="mirkwood_legolas_bat"
+	culture="Culture.mirkwood">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_mirkwood_bow_a01" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_mirkwood_arrow_a03" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_mirkwood_arrow_a01" />
+			<Equipment
+				slot="Item3"
+				id="Item.mirkwood_sword_a01" />
+			<Equipment
+				slot="Cape"
+				id="Item.legolas_shoulder" />
+			<Equipment
+				slot="Body"
+				id="Item.legolas_body" />
+			<Equipment
+				slot="Gloves"
+				id="Item.legolas_gloves" />
+			<Equipment
+				slot="Leg"
+				id="Item.legolas_boots" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="mirkwood_legolas_civ"
+		culture="Culture.mirkwood">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_mirkwood_bow_a01" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_mirkwood_arrow_a02" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_mirkwood_arrow_a01" />
+			<Equipment
+				slot="Item3"
+				id="Item.mirkwood_sword_a01" />
+			<Equipment
+				slot="Cape"
+				id="Item.legolas_shoulder" />
+			<Equipment
+				slot="Body"
+				id="Item.legolas_body" />
+			<Equipment
+				slot="Gloves"
+				id="Item.legolas_gloves" />
+			<Equipment
+				slot="Leg"
+				id="Item.legolas_boots" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+	
+	
+	
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="mirkwood_civ_template_default"
+		culture="Culture.mirkwood">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.imperial_robes" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic non-fighter lady civillian Equipment-->
+	<EquipmentRoster
+	id="mirkwood_civ_template_lady"
+	culture="Culture.mirkwood">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_dress" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsFemaleTemplate="true"
+			IsNobleTemplate="true"
+			IsNoncombatantTemplate="true" />
+	</EquipmentRoster>
+	<!--lothlorien-->
+	<!--generic lord fighter battle Equipment-->
+	<EquipmentRoster
+		id="lothlorien_bat_template_medium_hero"
+		culture="Culture.lothlorien">
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.reinforced_kite_shield" />
+			<Equipment
+				slot="Head"
+				id="Item.empire_battle_crown_north" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_plate_vest_armor" />
+			<Equipment
+				slot="Cape"
+				id="Item.varangian_bra_royal" />
+			<Equipment
+				slot="Leg"
+				id="Item.decorated_imperial_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="lothlorien_civ_template_default_hero"
+		culture="Culture.lothlorien">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.imperial_robes" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic non-fighter lady civillian Equipment-->
+	<EquipmentRoster
+	id="lothlorien_civ_template_lady_hero"
+	culture="Culture.lothlorien">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_dress" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsFemaleTemplate="true"
+			IsNobleTemplate="true"
+			IsNoncombatantTemplate="true" />
+	</EquipmentRoster>
+	<!--erebor-->
+	<!--generic lord fighter battle Equipment-->
+	<EquipmentRoster
+		id="erebor_bat_template_medium"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.reinforced_kite_shield" />
+			<Equipment
+				slot="Head"
+				id="Item.empire_battle_crown_north" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_plate_vest_armor" />
+			<Equipment
+				slot="Cape"
+				id="Item.varangian_bra_royal" />
+			<Equipment
+				slot="Leg"
+				id="Item.decorated_imperial_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="erebor_civ_template_default"
+		culture="Culture.erebor">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.imperial_robes" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic non-fighter lady civillian Equipment-->
+	<EquipmentRoster
+	id="erebor_civ_template_lady"
+	culture="Culture.erebor">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_dress" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsFemaleTemplate="true"
+			IsNobleTemplate="true"
+			IsNoncombatantTemplate="true" />
+	</EquipmentRoster>
+	<!--Gundabad-->
+	<!--generic lord fighter battle Equipment-->
+	<EquipmentRoster
+		id="gundabad_bat_template_medium_hero"
+		culture="Culture.gundabad">
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.reinforced_kite_shield" />
+			<Equipment
+				slot="Head"
+				id="Item.empire_battle_crown_north" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_plate_vest_armor" />
+			<Equipment
+				slot="Cape"
+				id="Item.varangian_bra_royal" />
+			<Equipment
+				slot="Leg"
+				id="Item.decorated_imperial_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="gundabad_civ_template_default_hero"
+		culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.imperial_robes" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic non-fighter lady civillian Equipment-->
+	<EquipmentRoster
+	id="gundabad_civ_template_lady_hero"
+	culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_dress" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsFemaleTemplate="true"
+			IsNobleTemplate="true"
+			IsNoncombatantTemplate="true" />
+	</EquipmentRoster>
+
+
+	<EquipmentRoster
+		id="gundabad_bat_template_medium_a"
+		culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gundabad_spear_a01" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_gundabad_mace_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_gb_uruk_helmet_elite_g" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_gb_uruk_pauldron_cape_elite_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_gb_uruk_chest_lord_c" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_gb_uruk_bracer_elite_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_gb_uruk_boots_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="gundabad_civ_template_default_a"
+		culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gundabad_spear_a01" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_gundabad_mace_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_gb_uruk_helmet_elite_g" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_gb_uruk_pauldron_cape_elite_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_gb_uruk_chest_lord_c" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_gb_uruk_bracer_elite_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_gb_uruk_boots_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="gundabad_bat_template_medium_b"
+		culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gundabad_spear_a01" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_gundabad_mace_a02" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_gb_uruk_helmet_elite_e" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_gb_uruk_pauldron_cape_elite_b" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_gb_uruk_chest_lord_d" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_gb_uruk_bracer_elite_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_gb_uruk_boots_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="gundabad_civ_template_default_b"
+		culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gundabad_spear_a01" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_gundabad_mace_a02" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_gb_uruk_helmet_elite_e" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_gb_uruk_pauldron_cape_elite_b" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_gb_uruk_chest_lord_d" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_gb_uruk_bracer_elite_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_gb_uruk_boots_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="gundabad_bat_template_medium_c"
+		culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gundabad_mace_b01" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_gb_uruk_helmet_elite_d" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_gb_uruk_pauldron_cape_elite_c" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_gb_uruk_chest_lord_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_gb_uruk_bracer_elite_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_gb_uruk_boots_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="gundabad_civ_template_default_c"
+		culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gundabad_mace_b01" />
+			<Equipment
+				slot="Item1"
+				id="Item.anduril" />
+			<Equipment
+				slot="Item2"
+				id="Item.gond_shield_one_black" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_gb_uruk_helmet_elite_d" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_gb_uruk_pauldron_cape_elite_c" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_gb_uruk_chest_lord_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_gb_uruk_bracer_elite_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_gb_uruk_boots_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="gundabad_bat_template_medium_d"
+		culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gundabad_mace_b02" />
+			<Equipment
+				slot="Item1"
+				id="Item.anduril" />
+			<Equipment
+				slot="Item2"
+				id="Item.gond_shield_one_black" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_gb_uruk_helmet_elite_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_gb_uruk_pauldron_cape_elite_c" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_gb_uruk_chest_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_gb_uruk_bracer_elite_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_gb_uruk_boots_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="gundabad_civ_template_default_d"
+		culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gundabad_mace_b02" />
+			<Equipment
+				slot="Item1"
+				id="Item.anduril" />
+			<Equipment
+				slot="Item2"
+				id="Item.gond_shield_one_black" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_gb_uruk_helmet_elite_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_gb_uruk_pauldron_cape_elite_d" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_gb_uruk_chest_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_gb_uruk_bracer_elite_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_gb_uruk_boots_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	
+	<EquipmentRoster
+		id="gundabad_bat_template_medium_e"
+		culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gundabad_spear_a02" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_gundabad_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_gb_uruk_helmet_elite_c" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_gb_uruk_pauldron_cape_elite_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_gb_uruk_chest_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_gb_uruk_bracer_elite_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_gb_uruk_boots_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="gundabad_civ_template_default_e"
+		culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gundabad_spear_a02" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_gundabad_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_gb_uruk_helmet_elite_c" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_gb_uruk_pauldron_cape_elite_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_gb_uruk_chest_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_gb_uruk_bracer_elite_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_gb_uruk_boots_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+	
+	<!--Gundabad Wanderer-->
+	<EquipmentRoster
+		id="npc_companion_equipment_template_gundabad"
+		culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_sword_1_t2" />
+			<Equipment
+				slot="Body"
+				id="Item.padded_leather_shirt" />
+			<Equipment
+				slot="Leg"
+				id="Item.wrapped_leather_boots" />
+			<Equipment
+				slot="Gloves"
+				id="Item.leather_gloves" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_sword_1_t2" />
+			<Equipment
+				slot="Body"
+				id="Item.gambeson_b" />
+			<Equipment
+				slot="Leg"
+				id="Item.strapped_shoes" />
+		</EquipmentSet>
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_sword_1_t2" />
+			<Equipment
+				slot="Body"
+				id="Item.long_hemp_tunic" />
+			<Equipment
+				slot="Leg"
+				id="Item.wrapped_leather_boots" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_sword_1_t2" />
+			<Equipment
+				slot="Body"
+				id="Item.layered_leather_tunic" />
+			<Equipment
+				slot="Leg"
+				id="Item.wrapped_leather_boots" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_sword_1_t2" />
+			<Equipment
+				slot="Body"
+				id="Item.sackcloth_tunic" />
+			<Equipment
+				slot="Leg"
+				id="Item.wrapped_leather_boots" />
+			<Equipment
+				slot="Gloves"
+				id="Item.leather_gloves" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_sword_1_t2" />
+			<Equipment
+				slot="Body"
+				id="Item.bandit_leather_water_flask" />
+			<Equipment
+				slot="Leg"
+				id="Item.wrapped_leather_boots" />
+			<Equipment
+				slot="Gloves"
+				id="Item.leather_gloves" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_sword_1_t2" />
+			<Equipment
+				slot="Body"
+				id="Item.padded_leather_shirt" />
+			<Equipment
+				slot="Leg"
+				id="Item.wrapped_leather_boots" />
+			<Equipment
+				slot="Gloves"
+				id="Item.leather_gloves" />
+			<Equipment
+				slot="Cape"
+				id="Item.hood" />
+			<Equipment
+				slot="Leg"
+				id="Item.strapped_shoes" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.gambeson_b" />
+			<Equipment
+				slot="Leg"
+				id="Item.wrapped_leather_boots" />
+			<Equipment
+				slot="Cape"
+				id="Item.hood" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_sword_1_t2" />
+			<Equipment
+				slot="Body"
+				id="Item.long_hemp_tunic" />
+			<Equipment
+				slot="Leg"
+				id="Item.wrapped_leather_boots" />
+			<Equipment
+				slot="Cape"
+				id="Item.hood" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_sword_1_t2" />
+			<Equipment
+				slot="Body"
+				id="Item.layered_leather_tunic" />
+			<Equipment
+				slot="Leg"
+				id="Item.wrapped_leather_boots" />
+			<Equipment
+				slot="Cape"
+				id="Item.hood" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_sword_1_t2" />
+			<Equipment
+				slot="Body"
+				id="Item.sackcloth_tunic" />
+			<Equipment
+				slot="Leg"
+				id="Item.wrapped_leather_boots" />
+			<Equipment
+				slot="Gloves"
+				id="Item.leather_gloves" />
+			<Equipment
+				slot="Cape"
+				id="Item.hood" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_sword_1_t2" />
+			<Equipment
+				slot="Body"
+				id="Item.bandit_leather_water_flask" />
+			<Equipment
+				slot="Leg"
+				id="Item.wrapped_leather_boots" />
+			<Equipment
+				slot="Gloves"
+				id="Item.leather_gloves" />
+			<Equipment
+				slot="Cape"
+				id="Item.hood" />
+		</EquipmentSet>
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_sword_1_t2" />
+			<Equipment
+				slot="Body"
+				id="Item.bandit_leather_water_flask" />
+			<Equipment
+				slot="Leg"
+				id="Item.wrapped_leather_boots" />
+			<Equipment
+				slot="Gloves"
+				id="Item.leather_gloves" />
+			<Equipment
+				slot="Cape"
+				id="Item.hood" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.sleeveless_padded_short_coat" />
+			<Equipment
+				slot="Item0"
+				id="Item.vlandia_sword_1_t2" />
+			<Equipment
+				slot="Body"
+				id="Item.long_hemp_tunic" />
+			<Equipment
+				slot="Leg"
+				id="Item.wrapped_leather_boots" />
+			<Equipment
+				slot="Cape"
+				id="Item.hood" />
+		</EquipmentSet>
+		<Flags
+			IsWandererEquipment="true"
+			IsCivilianTemplate="true"
+			IsCombatantTemplate="true" />
+	</EquipmentRoster>
+	
+	<!--dolguldur-->
+	<!--generic lord fighter battle Equipment-->
+	<EquipmentRoster
+		id="dolguldur_bat_template_medium_hero"
+		culture="Culture.dolguldur">
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.reinforced_kite_shield" />
+			<Equipment
+				slot="Head"
+				id="Item.empire_battle_crown_north" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_plate_vest_armor" />
+			<Equipment
+				slot="Cape"
+				id="Item.varangian_bra_royal" />
+			<Equipment
+				slot="Leg"
+				id="Item.decorated_imperial_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="dolguldur_civ_template_default_hero"
+		culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.imperial_robes" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic non-fighter lady civillian Equipment-->
+	<EquipmentRoster
+	id="dolguldur_civ_template_lady_hero"
+	culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_dress" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsFemaleTemplate="true"
+			IsNobleTemplate="true"
+			IsNoncombatantTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+	id="dolguldur_bat_template_medium_a"
+	culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_dol_goldur_axe_a02" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_dol_goldur_1h_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_uruk_helmet_lord_f" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_uruk_pauldron_elite_cape_f" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_elite_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_uruk_bracer_elite_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_lord_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="dolguldur_civ_template_default_a"
+		culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+		slot="Item0"
+		id="Item.wm_dol_goldur_axe_a02" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_dol_goldur_1h_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_uruk_helmet_lord_f" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_uruk_pauldron_elite_cape_f" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_elite_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_uruk_bracer_elite_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_lord_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="dolguldur_bat_template_medium_b"
+		culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_dol_goldur_2h_mace_a02" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_dol_goldur_1h_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_uruk_helmet_lord_h" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_uruk_pauldron_elite_cape_e" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_elite_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_uruk_bracer_elite_b" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_lord_b" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="dolguldur_civ_template_default_b"
+		culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_dol_goldur_2h_mace_a02" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_dol_goldur_1h_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_uruk_helmet_lord_h" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_uruk_pauldron_elite_cape_e" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_elite_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_uruk_bracer_elite_b" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_lord_b" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="dolguldur_bat_template_medium_c"
+		culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_dol_goldur_halberd_a04" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_dol_goldur_1h_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_uruk_helmet_lord_d" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_uruk_pauldron_elite_cape_d" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_elite_c" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_uruk_bracer_elite_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_lord_c" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="dolguldur_civ_template_default_c"
+		culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_dol_goldur_halberd_a04" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_dol_goldur_1h_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_uruk_helmet_lord_d" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_uruk_pauldron_elite_cape_d" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_elite_c" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_uruk_bracer_elite_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_lord_c" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="dolguldur_bat_template_medium_d"
+		culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_dol_goldur_halberd_a02" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_dol_goldur_1h_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_uruk_helmet_lord_c" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_uruk_pauldron_elite_cape_d" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_elite_d" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_uruk_bracer_elite_d" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_lord_d" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="dolguldur_civ_template_default_d"
+		culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_dol_goldur_halberd_a02" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_dol_goldur_1h_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_uruk_helmet_lord_c" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_uruk_pauldron_elite_cape_d" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_elite_d" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_uruk_bracer_elite_d" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_lord_d" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="dolguldur_bat_template_medium_d"
+		culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_dol_goldur_halberd_a01" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_dol_goldur_1h_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_uruk_helmet_lord_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_uruk_pauldron_elite_cape_e" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_elite_e" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_uruk_bracer_elite_e" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_lord_e" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="dolguldur_civ_template_default_d"
+		culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_dol_goldur_halberd_a01" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_dol_goldur_1h_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_uruk_helmet_lord_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_uruk_pauldron_elite_cape_e" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_elite_e" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_uruk_bracer_elite_e" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_lord_e" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="dolguldur_bat_template_medium_e"
+		culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_dol_goldur_2h_mace_a03" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_dol_goldur_1h_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_uruk_helmet_lord_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_uruk_pauldron_elite_cape_f" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_elite_f" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_uruk_bracer_elite_f" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_lord_f" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="dolguldur_civ_template_default_e"
+		culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_dol_goldur_2h_mace_a03" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_dol_goldur_1h_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_uruk_helmet_lord_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_uruk_pauldron_elite_cape_f" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_elite_f" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_uruk_bracer_elite_f" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_lord_f" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="dolguldur_bat_template_medium_f"
+		culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_dol_goldur_axe_a04" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_dol_goldur_1h_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_uruk_helmet_lord_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_uruk_pauldron_elite_cape_f" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_elite_f" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_uruk_bracer_elite_f" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_lord_f" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="dolguldur_civ_template_default_f"
+		culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_dol_goldur_axe_a04" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_dol_goldur_1h_sword_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gundabad_shield_a03" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_uruk_helmet_lord_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_uruk_pauldron_elite_cape_f" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_elite_f" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_uruk_bracer_elite_f" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_lord_f" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+
+
+
+
+
+
+	<!--umbar-->
+	<!--generic lord fighter battle Equipment-->
+	<EquipmentRoster
+		id="umbar_bat_template_medium_hero"
+		culture="Culture.umbar">
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.reinforced_kite_shield" />
+			<Equipment
+				slot="Head"
+				id="Item.empire_battle_crown_north" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_plate_vest_armor" />
+			<Equipment
+				slot="Cape"
+				id="Item.varangian_bra_royal" />
+			<Equipment
+				slot="Leg"
+				id="Item.decorated_imperial_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="umbar_civ_template_default_hero"
+		culture="Culture.umbar">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.imperial_robes" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic non-fighter lady civillian Equipment-->
+	<EquipmentRoster
+	id="umbar_civ_template_lady_hero"
+	culture="Culture.umbar">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_dress" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsFemaleTemplate="true"
+			IsNobleTemplate="true"
+			IsNoncombatantTemplate="true" />
+	</EquipmentRoster>
+	<!--isengard-->
+	<!--generic lord fighter battle Equipment-->
+	<EquipmentRoster
+		id="isengard_bat_template_medium"
+		culture="Culture.isengard">
+		<EquipmentSet>
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Item1"
+				id="Item.reinforced_kite_shield" />
+			<Equipment
+				slot="Head"
+				id="Item.empire_battle_crown_north" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_plate_vest_armor" />
+			<Equipment
+				slot="Cape"
+				id="Item.varangian_bra_royal" />
+			<Equipment
+				slot="Leg"
+				id="Item.decorated_imperial_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="isengard_civ_template_default"
+		culture="Culture.isengard">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.imperial_robes" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic non-fighter lady civillian Equipment-->
+	<EquipmentRoster
+	id="isengard_civ_template_lady"
+	culture="Culture.isengard">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.empire_noble_sword_1_t5" />
+			<Equipment
+				slot="Body"
+				id="Item.empire_dress" />
+			<Equipment
+				slot="Leg"
+				id="Item.fine_town_boots" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_imperial" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.light_harness" />
+		</EquipmentSet>
+		<Flags
+			IsFemaleTemplate="true"
+			IsNobleTemplate="true"
+			IsNoncombatantTemplate="true" />
+	</EquipmentRoster>
+	<!--Culture:Erebor -->
+	<!--Retainer -->
+	<EquipmentRoster
+		id="player_char_creation_childhood_age_erebor_1_m"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.fine_town_tunic" />
+			<Equipment
+				slot="Leg"
+				id="Item.leather_cavalier_boots" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_education_age_erebor_1_m"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.fine_town_tunic" />
+			<Equipment
+				slot="Leg"
+				id="Item.leather_cavalier_boots" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_childhood_age_erebor_1_f"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.fine_town_tunic" />
+			<Equipment
+				slot="Leg"
+				id="Item.ladys_shoe" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_education_age_erebor_1_f"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.fine_town_tunic" />
+			<Equipment
+				slot="Leg"
+				id="Item.ladys_shoe" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<!--Merchant -->
+	<EquipmentRoster
+		id="player_char_creation_childhood_age_erebor_2_m"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.footmans_tunic" />
+			<Equipment
+				slot="Leg"
+				id="Item.leather_cavalier_boots" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_education_age_erebor_2_m"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.footmans_tunic" />
+			<Equipment
+				slot="Leg"
+				id="Item.leather_cavalier_boots" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_childhood_age_erebor_2_f"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.footmans_tunic" />
+			<Equipment
+				slot="Leg"
+				id="Item.ladys_shoe" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_education_age_erebor_2_f"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.footmans_tunic" />
+			<Equipment
+				slot="Leg"
+				id="Item.ladys_shoe" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<!--Freeholder -->
+	<EquipmentRoster
+		id="player_char_creation_childhood_age_erebor_3_m"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.bandit_leather_water_flask" />
+			<Equipment
+				slot="Leg"
+				id="Item.leather_cavalier_boots" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_education_age_erebor_3_m"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.bandit_leather_water_flask" />
+			<Equipment
+				slot="Leg"
+				id="Item.leather_cavalier_boots" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_childhood_age_erebor_3_f"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.plain_dress" />
+			<Equipment
+				slot="Leg"
+				id="Item.ladys_shoe" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_education_age_erebor_3_f"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.plain_dress" />
+			<Equipment
+				slot="Leg"
+				id="Item.ladys_shoe" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<!--Artisan -->
+	<EquipmentRoster
+		id="player_char_creation_childhood_age_erebor_4_m"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.cloth_apron" />
+			<Equipment
+				slot="Leg"
+				id="Item.leather_cavalier_boots" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_education_age_erebor_4_m"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.cloth_apron" />
+			<Equipment
+				slot="Leg"
+				id="Item.leather_cavalier_boots" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_childhood_age_erebor_4_f"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.cloth_apron" />
+			<Equipment
+				slot="Leg"
+				id="Item.ladys_shoe" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_education_age_erebor_4_f"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.cloth_apron" />
+			<Equipment
+				slot="Leg"
+				id="Item.ladys_shoe" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<!--Forester -->
+	<EquipmentRoster
+		id="player_char_creation_childhood_age_erebor_5_m"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.battania_civil_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.ladys_shoe" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_education_age_erebor_5_m"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.battania_civil_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.ladys_shoe" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_childhood_age_erebor_5_f"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.battania_civil_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.ladys_shoe" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_education_age_erebor_5_f"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.battania_civil_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.ladys_shoe" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<!--Vagabond -->
+	<EquipmentRoster
+		id="player_char_creation_childhood_age_erebor_6_m"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.torn_bandit_clothes" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_education_age_erebor_6_m"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.torn_bandit_clothes" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_childhood_age_erebor_6_f"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.torn_bandit_clothes" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster
+		id="player_char_creation_education_age_erebor_6_f"
+		culture="Culture.erebor">
+		<EquipmentSet>
+			<Equipment
+				slot="Body"
+				id="Item.torn_bandit_clothes" />
+		</EquipmentSet>
+	</EquipmentRoster>
+
+
+	<!--Sauron-->
+	<EquipmentRoster
+		id="mordor_bat_template_medium_sauron"
+		culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_sauron_mace" />
+			<Equipment
+				slot="Head"
+				id="Item.sauron_helmet_player" />
+			<Equipment
+				slot="Cape"
+				id="Item.sauron_pauldrons" />
+			<Equipment
+				slot="Body"
+				id="Item.sauron_torso" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sauron_vambraces" />
+			<Equipment
+				slot="Leg"
+				id="Item.sauron_greaves" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="mordor_civ_template_default_sauron"
+		culture="Culture.mordor">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_sauron_mace" />
+			<Equipment
+				slot="Head"
+				id="Item.sauron_helmet_player" />
+			<Equipment
+				slot="Cape"
+				id="Item.sauron_pauldrons" />
+			<Equipment
+				slot="Body"
+				id="Item.sauron_torso" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sauron_vambraces" />
+			<Equipment
+				slot="Leg"
+				id="Item.sauron_greaves" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+	
+	<!--Rivendell Lords-->
+	<EquipmentRoster
+		id="rivendell_bat_lord_a"
+		culture="Culture.rivendell">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_aranruth_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_rivendell_shield_a02" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_rivendell_spear_a01" />
+			<Equipment
+				slot="Head"
+				id="Item.rivendell_helmet_lord_circlet" />
+			<Equipment
+				slot="Body"
+				id="Item.rivendell_torso_lord1" />
+			<Equipment
+				slot="Cape"
+				id="Item.rivendell_pauldron_tier2_cape" />
+			<Equipment
+				slot="Gloves"
+				id="Item.rivendell_vambraces_1" />
+			<Equipment
+				slot="Leg"
+				id="Item.rivendell_boots_greaves4" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="rivendell_civ_lord_a"
+		culture="Culture.rivendell">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_rivendell_sword_a01" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_rivendell_shield_a02" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_rivendell_spear_a01" />
+			<Equipment
+				slot="Item3"
+				id="Item.wm_aranruth_sword" />
+			<Equipment
+				slot="Head"
+				id="Item.rivendell_helmet_lord_circlet" />
+			<Equipment
+				slot="Body"
+				id="Item.rivendell_torso_lord1" />
+			<Equipment
+				slot="Cape"
+				id="Item.rivendell_pauldron_tier2_cape" />
+			<Equipment
+				slot="Gloves"
+				id="Item.rivendell_vambraces_1" />
+			<Equipment
+				slot="Leg"
+				id="Item.rivendell_boots_greaves4" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!--Rivendell Lords-->
+	<EquipmentRoster
+		id="rivendell_bat_glorfindel_a"
+		culture="Culture.rivendell">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item1"
+				id="Item.wm_gf_knight_shield_cloth" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gf_knight_spear" />
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gf_knight_broadsword" />
+			<Equipment
+				slot="Head"
+				id="Item.glorfindel_helmet" />
+			<Equipment
+				slot="Body"
+				id="Item.glorfindel_body" />
+			<Equipment
+				slot="Cape"
+				id="Item.glorfindel_pauldrons" />
+			<Equipment
+				slot="Gloves"
+				id="Item.glorfindel_gauntlets" />
+			<Equipment
+				slot="Leg"
+				id="Item.glorfindel_boots" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+	
+	<EquipmentRoster
+		id="rivendell_civ_glorfindel_a"
+		culture="Culture.rivendell">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item1"
+				id="Item.wm_gf_knight_shield_cloth" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_gf_knight_spear" />
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gf_knight_broadsword" />
+			<Equipment
+				slot="Head"
+				id="Item.glorfindel_helmet" />
+			<Equipment
+				slot="Body"
+				id="Item.glorfindel_body" />
+			<Equipment
+				slot="Cape"
+				id="Item.glorfindel_pauldrons" />
+			<Equipment
+				slot="Gloves"
+				id="Item.glorfindel_gauntlets" />
+			<Equipment
+				slot="Leg"
+				id="Item.glorfindel_boots" />
+		</EquipmentSet>
+		<Flags
+				IsNobleTemplate="true"
+				IsCombatantTemplate="true"
+				IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+			id="rivendell_bat_lord_b"
+			culture="Culture.rivendell">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_aranruth_sword_ruby" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_rivendell_shield_a02_black" />
+			<Equipment
+				slot="Item2"
+				id="Item.highelf_longbowc" />
+			<Equipment
+				slot="Item3"
+				id="Item.wm_elven_arrow_v3_a" />
+			<Equipment
+				slot="Head"
+				id="Item.rivendell_helmet_lord_circlet" />
+			<Equipment
+				slot="Body"
+				id="Item.rivendell_torso_lord2" />
+			<Equipment
+				slot="Cape"
+				id="Item.rivendell_pauldron_tier2_cape" />
+			<Equipment
+				slot="Gloves"
+				id="Item.rivendell_vambraces_3" />
+			<Equipment
+				slot="Leg"
+				id="Item.rivendell_boots_greaves4" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="rivendell_civ_lord_b"
+		culture="Culture.rivendell">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+					slot="Item0"
+					id="Item.wm_aranruth_sword_ruby" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_rivendell_shield_a02_black" />
+			<Equipment
+				slot="Item2"
+				id="Item.highelf_longbowc" />
+			<Equipment
+				slot="Item3"
+				id="Item.wm_elven_arrow_v3_a" />
+			<Equipment
+				slot="Head"
+				id="Item.rivendell_helmet_lord_circlet" />
+			<Equipment
+				slot="Body"
+				id="Item.rivendell_torso_lord2" />
+			<Equipment
+				slot="Cape"
+				id="Item.rivendell_pauldron_tier2_cape" />
+			<Equipment
+				slot="Gloves"
+				id="Item.rivendell_vambraces_3" />
+			<Equipment
+				slot="Leg"
+				id="Item.rivendell_boots_greaves4" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rivendell_bat_lord_c"
+		culture="Culture.rivendell">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_aranruth_sword_topaz" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_rivendell_shield_a02" />
+			<Equipment
+				slot="Item2"
+				id="Item.highelf_longbowc" />
+			<Equipment
+				slot="Item3"
+				id="Item.wm_elven_arrow_v3_a" />
+			<Equipment
+				slot="Head"
+				id="Item.rivendell_helmet_lord_circlet" />
+			<Equipment
+				slot="Body"
+				id="Item.rivendell_torso_lord3" />
+			<Equipment
+				slot="Cape"
+				id="Item.rivendell_pauldron_tier2_cape" />
+			<Equipment
+				slot="Gloves"
+				id="Item.rivendell_vambraces_3" />
+			<Equipment
+				slot="Leg"
+				id="Item.rivendell_boots_greaves4" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_southern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.saddle_of_aeneas" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="rivendell_civ_lord_c"
+		culture="Culture.rivendell">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_aranruth_sword_topaz" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_rivendell_shield_a02" />
+			<Equipment
+				slot="Item2"
+				id="Item.highelf_longbowc" />
+			<Equipment
+				slot="Item3"
+				id="Item.wm_elven_arrow_v3_a" />
+			<Equipment
+				slot="Head"
+				id="Item.rivendell_helmet_lord_circlet" />
+			<Equipment
+				slot="Body"
+				id="Item.rivendell_torso_lord3" />
+			<Equipment
+				slot="Cape"
+				id="Item.rivendell_pauldron_tier2_cape" />
+			<Equipment
+				slot="Gloves"
+				id="Item.rivendell_vambraces_3" />
+			<Equipment
+				slot="Leg"
+				id="Item.rivendell_boots_greaves4" />
+			<Equipment
+				slot="Horse"
+				id="Item.noble_horse_southern" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.saddle_of_aeneas" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+
+
+
+	<!--Character Creation Templates-->
+	<EquipmentRoster
+	id="erebor_cc_template_default"
+	culture="Culture.erebor">
+			<EquipmentSet
+				civilian="false">
+				<Equipment
+					slot="Item0"
+					id="Item.sm_dwarf_erebor_1h_axe_a" />
+				<Equipment
+					slot="Body"
+					id="Item.sk_dwarf_erebor_chest_leather_light_a" />
+				<Equipment
+					slot="Gloves"
+					id="Item.sk_dwarf_erebor_gloves_a" />
+				<Equipment
+					slot="Leg"
+					id="Item.sk_dwarf_erebor_boots_light_a" />
+			</EquipmentSet>
+		<EquipmentSet
+				civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_erebor_1h_axe_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_erebor_chest_leather_light_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_erebor_gloves_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_erebor_boots_light_a" />
+		</EquipmentSet>
+			<Flags
+				IsNobleTemplate="true"
+				IsMediumTemplate="true"
+				IsCombatantTemplate="true"
+				IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+
+	<EquipmentRoster
+		id="erebor_cc_template_2h"
+		culture="Culture.erebor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_erebor_axe_2h_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_erebor_chest_leather_light_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_erebor_gloves_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_erebor_boots_light_a" />
+		</EquipmentSet>
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_erebor_axe_2h_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_erebor_chest_leather_light_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_erebor_gloves_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_erebor_boots_light_a" />
+		</EquipmentSet>
+		<Flags
+				IsNobleTemplate="true"
+				IsMediumTemplate="true"
+				IsCombatantTemplate="true"
+				IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+	id="erebor_cc_template_polearm"
+	culture="Culture.erebor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_erebor_spear_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_erebor_chest_leather_light_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_erebor_gloves_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_erebor_boots_light_a" />
+		</EquipmentSet>
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_erebor_spear_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_erebor_chest_leather_light_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_erebor_gloves_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_erebor_boots_light_a" />
+		</EquipmentSet>
+		<Flags
+				IsNobleTemplate="true"
+				IsMediumTemplate="true"
+				IsCombatantTemplate="true"
+				IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="erebor_cc_template_crossbow"
+		culture="Culture.erebor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_iron_crossbow_heavy_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_dwarf_iron_bolt_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_erebor_chest_leather_light_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_erebor_gloves_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_erebor_boots_light_a" />
+		</EquipmentSet>
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_iron_crossbow_heavy_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_dwarf_iron_bolt_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_erebor_chest_leather_light_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_erebor_gloves_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_erebor_boots_light_a" />
+		</EquipmentSet>
+		<Flags
+		IsNobleTemplate="true"
+				IsMediumTemplate="true"
+				IsCombatantTemplate="true"
+				IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+	id="erebor_cc_template_bow"
+	culture="Culture.erebor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_erebor_bow_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sk_dwarf_erebor_arrow_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_erebor_chest_leather_light_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_erebor_gloves_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_erebor_boots_light_a" />
+		</EquipmentSet>
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_erebor_bow_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sk_dwarf_erebor_arrow_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_erebor_chest_leather_light_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_erebor_gloves_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_erebor_boots_light_a" />
+		</EquipmentSet>
+		<Flags
+		IsNobleTemplate="true"
+				IsMediumTemplate="true"
+				IsCombatantTemplate="true"
+				IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+			id="erebor_cc_template_2h"
+			culture="Culture.erebor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_iron_hammer_a1" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_erebor_chest_leather_light_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_erebor_gloves_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_erebor_boots_light_a" />
+		</EquipmentSet>
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_iron_hammer_a1" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_erebor_chest_leather_light_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_erebor_gloves_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_erebor_boots_light_a" />
+		</EquipmentSet>
+		<Flags
+				IsNobleTemplate="true"
+				IsMediumTemplate="true"
+				IsCombatantTemplate="true"
+				IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+				id="isengard_cc_template_default"
+				culture="Culture.isengard">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.isengard_1h_sword_b" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_hai_tunic_a1" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_hai_shoes_a1" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+				id="dolguldur_cc_template_default"
+				culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_dol_goldur_axe_a01" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_light_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_light_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+				id="dolguldur_cc_template_default_b"
+				culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_dol_goldur_halberd_a01" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_light_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_light_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+	
+	<EquipmentRoster
+				id="dolguldur_cc_template_default_c"
+				culture="Culture.dolguldur">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_isengard_bow_starter" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_arrow_a01" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_uruk_chest_light_c" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_uruk_boots_light_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+				id="mirkwood_cc_template_default"
+				culture="Culture.mirkwood">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.mirkwood_sword_a01" />
+			<Equipment
+				slot="Item1"
+				id="Item.mirkwood_spear_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.mirkwood_glaive_a01" />
+			<Equipment
+				slot="Body"
+				id="Item.rivendell_torso_light_light_tier1" />
+			<Equipment
+				slot="Leg"
+				id="Item.rivendell_boots_leather1" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+				id="mirkwood_cc_template_default_bow"
+				culture="Culture.mirkwood">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_mirkwood_bow_a03" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_mirkwood_arrow_a01" />
+			<Equipment
+				slot="Item2"
+				id="Item.mirkwood_glaive_a01" />
+			<Equipment
+				slot="Body"
+				id="Item.rivendell_torso_light_light_tier1" />
+			<Equipment
+				slot="Leg"
+				id="Item.rivendell_boots_leather1" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+				id="rivendell_cc_template_default"
+				culture="Culture.rivendell">
+		<EquipmentSet
+				civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.he_sword" />
+			<Equipment
+				slot="Body"
+				id="Item.rivendell_torso_light_light_tier1" />
+			<Equipment
+				slot="Leg"
+				id="Item.rivendell_boots_leather1" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+				id="rivendell_cc_template_default_bow"
+				culture="Culture.rivendell">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.he_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.highelf_longbow_starter" />
+			<Equipment
+				slot="Item2"
+				id="Item.wm_elven_arrow_v1_a" />
+			<Equipment
+				slot="Body"
+				id="Item.rivendell_torso_light_light_tier1" />
+			<Equipment
+				slot="Leg"
+				id="Item.rivendell_boots_leather1" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+				id="lothlorien_cc_template_default"
+				culture="Culture.lothlorien">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.he_sword" />
+			<Equipment
+				slot="Item1"
+				id="Item.he_spear" />
+			<Equipment
+				slot="Body"
+				id="Item.rivendell_torso_light_light_tier1" />
+			<Equipment
+				slot="Leg"
+				id="Item.rivendell_boots_leather1" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+				id="mordor_cc_template_default"
+				culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_uruk_halberd_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_mordor_chainmail_light_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_mordor_boots_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+				id="mordor_cc_template_default_a"
+				culture="Culture.mordor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_isengard_bow_starter" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_arrow_a01" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_uruk_mordor_chainmail_light_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_uruk_mordor_boots_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--Gundabad-->
+	<EquipmentRoster
+			id="gundabad_cc_template_default"
+			culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gundabad_sword_a01" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_gb_uruk_chest_light_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_gb_uruk_boots_light_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+			id="gundabad_cc_template_default_e"
+			culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_isengard_bow_starter" />
+			<Equipment
+				slot="Item1"
+				id="Item.wm_isengard_arrow_a01" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_gb_uruk_chest_light_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_gb_uruk_boots_light_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+
+	<EquipmentRoster
+			id="gundabad_cc_template_default_b"
+			culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gundabad_axe_a03" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_gb_uruk_chest_light_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_gb_uruk_boots_light_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+			id="gundabad_cc_template_default_c"
+			culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gundabad_spear_a03" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_gb_uruk_chest_light_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_gb_uruk_boots_light_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="gundabad_cc_template_default_d"
+		culture="Culture.gundabad">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.wm_gundabad_mace_a02" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_gb_uruk_chest_light_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_gb_uruk_boots_light_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--Erebor-->
+	<EquipmentRoster
+			id="dain_bat_template_medium"
+			culture="Culture.erebor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_dain_axe_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_dwarf_dain_hammer_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dwarf_dain_crown_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dwarf_dain_pauldron_heavy_e" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_dain_chest_heavy_d" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_dain_bracer_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_dain_boots_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="dain_civ_template_default"
+		culture="Culture.erebor">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_dain_axe_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_dwarf_dain_hammer_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dwarf_dain_crown_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dwarf_dain_pauldron_heavy_e" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_dain_chest_heavy_d" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_dain_bracer_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_dain_boots_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+			id="erebor_bat_template_medium_a"
+			culture="Culture.erebor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_dain_axe_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_dwarf_dain_hammer_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dwarf_dain_helmet_elite_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dwarf_dain_pauldron_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_dain_chest_heavy_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_dain_bracers_heavy_d" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_dain_boots_elite_b" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="erebor_civ_template_default_a"
+		culture="Culture.erebor">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_dain_axe_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_dwarf_dain_hammer_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dwarf_dain_helmet_elite_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dwarf_dain_pauldron_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_dain_chest_heavy_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_dain_bracers_heavy_d" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_dain_boots_elite_b" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+			id="erebor_bat_template_medium_b"
+			culture="Culture.erebor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_dain_axe_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_dwarf_dain_hammer_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dwarf_dain_helmet_heavy_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dwarf_dain_pauldron_heavy_b" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_dain_chest_heavy_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_dain_bracers_heavy_e" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_dain_boots_elite_b" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="erebor_civ_template_default_b"
+		culture="Culture.erebor">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_dain_axe_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_dwarf_dain_hammer_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dwarf_dain_helmet_heavy_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dwarf_dain_pauldron_heavy_b" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_dain_chest_heavy_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_dain_bracers_heavy_e" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_dain_boots_elite_b" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="erebor_bat_template_medium_c"
+		culture="Culture.erebor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_dain_axe_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_dwarf_dain_hammer_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dwarf_dain_helmet_heavy_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dwarf_dain_pauldron_heavy_c" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_dain_chest_heavy_c" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_dain_bracers_med_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_dain_boots_heavy_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!--generic lord fighter civillian Equipment-->
+	<EquipmentRoster
+		id="erebor_civ_template_default_c"
+		culture="Culture.erebor">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_dain_axe_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_dwarf_dain_hammer_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dwarf_dain_helmet_heavy_b" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dwarf_dain_pauldron_heavy_c" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_dain_chest_heavy_c" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_dain_bracers_med_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_dain_boots_heavy_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!-- Dáin II Ironfoot's Custom Equipment -->
+	<EquipmentRoster
+		id="erebor_bat_template_medium_dain"
+		culture="Culture.erebor">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_dain_axe_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_dwarf_dain_hammer_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dwarf_dain_crown_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dwarf_dain_pauldron_heavy_e" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_dain_chest_heavy_d" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_dain_bracer_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_dain_boots_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<!-- Dáin's Civilian Equipment -->
+	<EquipmentRoster
+		id="erebor_civ_template_default_dain"
+		culture="Culture.erebor">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dwarf_dain_axe_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_dwarf_dain_hammer_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dwarf_dain_crown_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dwarf_dain_pauldron_heavy_e" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dwarf_dain_chest_heavy_d" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dwarf_dain_bracer_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dwarf_dain_boots_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!-- ==================== RHÛN LOKE-RIM LORD TEMPLATES ==================== -->
+
+	<EquipmentRoster
+		id="rhun_loke_lord_inf_bat"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_rh_loke_1h_sword_b" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_rh_loke_2h_axe_b" />
+			<Equipment
+				slot="Item2"
+				id="Item.sm_rh_loke_2h_mace_b" />
+			<Equipment
+				slot="Item3"
+				id="Item.sm_rh_loke_shield_tower_heavy_b" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_rh_loke_helmet_inf_lord_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_rh_loke_pauldron_plate_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_rh_loke_chest_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_rh_loke_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_rh_loke_grvs_plate_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rhun_loke_lord_inf_civ"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Cape"
+				id="Item.sk_rh_loke_pauldron_plate_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_rh_loke_chest_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_rh_loke_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_rh_loke_grvs_plate_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rhun_loke_lord_cav_bat"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_rh_loke_spear_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_rh_loke_1h_sword_b" />
+			<Equipment
+				slot="Item2"
+				id="Item.sm_rh_loke_1h_mace_b" />
+			<Equipment
+				slot="Item3"
+				id="Item.sm_rh_loke_shield_cav_heavy_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_rh_loke_helmet_cav_lord_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_rh_loke_pauldron_plate_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_rh_loke_chest_lord_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_rh_loke_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_rh_loke_grvs_plate_elite_a" />
+			<Equipment
+				slot="Horse"
+				id="Item.t3_aserai_horse" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.lrd_horse_armour_4" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rhun_loke_lord_cav_civ"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Cape"
+				id="Item.sk_rh_loke_pauldron_plate_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_rh_loke_chest_lord_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_rh_loke_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_rh_loke_grvs_plate_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rhun_loke_lord_arch_bat"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_rh_loke_longbow_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.bodkin_arrows_b" />
+			<Equipment
+				slot="Item2"
+				id="Item.bodkin_arrows_b" />
+			<Equipment
+				slot="Item3"
+				id="Item.sm_rh_loke_1h_sword_b" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_rh_loke_helmet_arch_lord_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_rh_loke_pauldron_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_rh_loke_scalemail_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_rh_loke_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_rh_loke_grvs_plate_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rhun_loke_lord_arch_civ"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Cape"
+				id="Item.sk_rh_loke_pauldron_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_rh_loke_scalemail_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_rh_loke_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_rh_loke_grvs_plate_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!-- ==================== RHÛN DRAGON-WRATH LORD TEMPLATES ==================== -->
+
+	<EquipmentRoster
+		id="rhun_drag_lord_inf_bat"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_rh_drag_1h_sword_b" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_rh_drag_2h_axe_b" />
+			<Equipment
+				slot="Item2"
+				id="Item.sm_rh_drag_2h_mace_b" />
+			<Equipment
+				slot="Item3"
+				id="Item.sm_rh_drag_shield_tower_heavy_b" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_rh_drag_helmet_inf_lord_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_rh_drag_pauldron_plate_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_rh_drag_chest_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_rh_drag_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_rh_drag_grvs_plate_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rhun_drag_lord_inf_civ"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Cape"
+				id="Item.sk_rh_drag_pauldron_plate_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_rh_drag_chest_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_rh_drag_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_rh_drag_grvs_plate_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rhun_drag_lord_cav_bat"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_rh_drag_spear_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_rh_drag_1h_sword_b" />
+			<Equipment
+				slot="Item2"
+				id="Item.sm_rh_drag_1h_mace_b" />
+			<Equipment
+				slot="Item3"
+				id="Item.sm_rh_drag_shield_cav_heavy_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_rh_drag_helmet_cav_lord_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_rh_drag_pauldron_plate_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_rh_drag_chest_lord_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_rh_drag_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_rh_drag_grvs_plate_elite_a" />
+			<Equipment
+				slot="Horse"
+				id="Item.t3_aserai_horse" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.lrd_horse_armour_4" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rhun_drag_lord_cav_civ"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Cape"
+				id="Item.sk_rh_drag_pauldron_plate_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_rh_drag_chest_lord_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_rh_drag_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_rh_drag_grvs_plate_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rhun_drag_lord_arch_bat"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_rh_drag_longbow_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.bodkin_arrows_b" />
+			<Equipment
+				slot="Item2"
+				id="Item.bodkin_arrows_b" />
+			<Equipment
+				slot="Item3"
+				id="Item.sm_rh_drag_1h_sword_b" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_rh_drag_helmet_arch_lord_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_rh_drag_pauldron_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_rh_drag_scalemail_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_rh_drag_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_rh_drag_grvs_plate_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rhun_drag_lord_arch_civ"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Cape"
+				id="Item.sk_rh_drag_pauldron_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_rh_drag_scalemail_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_rh_drag_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_rh_drag_grvs_plate_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<!-- ==================== RHÛN KHAMUL LORD TEMPLATES ==================== -->
+
+	<EquipmentRoster
+		id="rhun_khml_lord_inf_bat"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dg_khml_1h_sword_b" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_dg_khml_2h_axe_b" />
+			<Equipment
+				slot="Item2"
+				id="Item.sm_dg_khml_2h_mace_b" />
+			<Equipment
+				slot="Item3"
+				id="Item.sm_dg_khml_shield_tower_heavy_b" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_khml_helmet_inf_lord_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_khml_pauldron_plate_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_khml_chest_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_khml_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_khml_grvs_plate_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rhun_khml_lord_inf_civ"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_khml_pauldron_plate_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_khml_chest_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_khml_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_khml_grvs_plate_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rhun_khml_lord_cav_bat"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dg_khml_spear_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.sm_dg_khml_1h_sword_b" />
+			<Equipment
+				slot="Item2"
+				id="Item.sm_dg_khml_1h_mace_b" />
+			<Equipment
+				slot="Item3"
+				id="Item.sm_dg_khml_shield_cav_heavy_a" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_khml_helmet_cav_lord_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_khml_pauldron_plate_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_khml_chest_lord_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_khml_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_khml_grvs_plate_elite_a" />
+			<Equipment
+				slot="Horse"
+				id="Item.t3_aserai_horse" />
+			<Equipment
+				slot="HorseHarness"
+				id="Item.lrd_horse_armour_4" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rhun_khml_lord_cav_civ"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_khml_pauldron_plate_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_khml_chest_lord_b" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_khml_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_khml_grvs_plate_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rhun_khml_lord_arch_bat"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="false">
+			<Equipment
+				slot="Item0"
+				id="Item.sm_dg_khml_longbow_a" />
+			<Equipment
+				slot="Item1"
+				id="Item.bodkin_arrows_b" />
+			<Equipment
+				slot="Item2"
+				id="Item.bodkin_arrows_b" />
+			<Equipment
+				slot="Item3"
+				id="Item.sm_dg_khml_1h_sword_b" />
+			<Equipment
+				slot="Head"
+				id="Item.sk_dg_khml_helmet_arch_lord_a" />
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_khml_pauldron_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_khml_scalemail_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_khml_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_khml_grvs_plate_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsMediumTemplate="true" />
+	</EquipmentRoster>
+
+	<EquipmentRoster
+		id="rhun_khml_lord_arch_civ"
+		culture="Culture.khuzait">
+		<EquipmentSet
+			civilian="true">
+			<Equipment
+				slot="Cape"
+				id="Item.sk_dg_khml_pauldron_heavy_a" />
+			<Equipment
+				slot="Body"
+				id="Item.sk_dg_khml_scalemail_lord_a" />
+			<Equipment
+				slot="Gloves"
+				id="Item.sk_dg_khml_bracer_plate_heavy_a" />
+			<Equipment
+				slot="Leg"
+				id="Item.sk_dg_khml_grvs_plate_elite_a" />
+		</EquipmentSet>
+		<Flags
+			IsNobleTemplate="true"
+			IsCombatantTemplate="true"
+			IsCivilianTemplate="true" />
+	</EquipmentRoster>
+
+</EquipmentRosters>

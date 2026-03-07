@@ -2,7 +2,7 @@
 <Module>
   <Name value="Music of the Ainur"/>
   <Id value="LOTRStarterKit"/>
-  <Version value="v0.2.1"/>
+  <Version value="v0.3.0"/>
   <SingleplayerModule value="true"/>
   <MultiplayerModule value="false"/>
   <Official value="false"/>
@@ -25,14 +25,14 @@
 
   <Xmls>
 
-    <!-- =====================================================================
-         PATTERN: Two entries per data type (LOTRAOM proven pattern)
-         1st entry: root path -> finds root XSLT -> strips vanilla
-         2nd entry: subdir path -> finds replacement XML -> adds LOTR data
-         This prevents XSLT from stripping our own replacements.
-         ===================================================================== -->
+    <!-- =================================================================
+         FLAT PATH PATTERN (proven by LOTRAOM)
+         1st entry: "spcultures" -> finds spcultures.xslt -> strips vanilla
+         2nd entry: "MOTA_spcultures" -> finds MOTA_spcultures.xml -> adds LOTR
+         All files at ModuleData root. No subdirectory paths.
+         ================================================================= -->
 
-    <!-- CULTURES: strip vanilla, then load Middle-earth -->
+    <!-- CULTURES -->
     <XmlNode>
       <XmlName id="SPCultures" path="spcultures"/>
       <IncludedGameTypes>
@@ -42,7 +42,7 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="SPCultures" path="spcultures/spcultures"/>
+      <XmlName id="SPCultures" path="MOTA_spcultures"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -50,7 +50,7 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- KINGDOMS: strip vanilla, then load Middle-earth -->
+    <!-- KINGDOMS -->
     <XmlNode>
       <XmlName id="Kingdoms" path="spkingdoms"/>
       <IncludedGameTypes>
@@ -60,7 +60,7 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="Kingdoms" path="spkingdoms/spkingdoms"/>
+      <XmlName id="Kingdoms" path="MOTA_spkingdoms"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -68,7 +68,7 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- CLANS: strip vanilla, then load Middle-earth -->
+    <!-- CLANS -->
     <XmlNode>
       <XmlName id="Factions" path="spclans"/>
       <IncludedGameTypes>
@@ -78,7 +78,7 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="Factions" path="spclans/spclans"/>
+      <XmlName id="Factions" path="MOTA_spclans"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -86,7 +86,7 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- NPC TEMPLATES: strip vanilla, then load Middle-earth -->
+    <!-- NPC TEMPLATES -->
     <XmlNode>
       <XmlName id="NPCCharacters" path="spnpccharactertemplates"/>
       <IncludedGameTypes>
@@ -96,7 +96,7 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="NPCCharacters" path="spnpccharactertemplates/spnpccharactertemplates"/>
+      <XmlName id="NPCCharacters" path="MOTA_spnpccharactertemplates"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -104,7 +104,7 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- VANILLA TROOPS: strip vanilla combat troops -->
+    <!-- VANILLA TROOPS STRIP -->
     <XmlNode>
       <XmlName id="NPCCharacters" path="spnpccharacters"/>
       <IncludedGameTypes>
@@ -114,113 +114,9 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- REPLACEMENT TROOPS: base NPCs + per-culture troop trees -->
+    <!-- REPLACEMENT TROOPS: base NPCs -->
     <XmlNode>
-      <XmlName id="NPCCharacters" path="trooptrees/spnpccharacters"/>
-      <IncludedGameTypes>
-        <GameType value="Campaign"/>
-        <GameType value="CampaignStoryMode"/>
-        <GameType value="CustomGame"/>
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="trooptrees/troops_rohan"/>
-      <IncludedGameTypes>
-        <GameType value="Campaign"/>
-        <GameType value="CampaignStoryMode"/>
-        <GameType value="CustomGame"/>
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="trooptrees/troops_dunland"/>
-      <IncludedGameTypes>
-        <GameType value="Campaign"/>
-        <GameType value="CampaignStoryMode"/>
-        <GameType value="CustomGame"/>
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="trooptrees/troops_gondor"/>
-      <IncludedGameTypes>
-        <GameType value="Campaign"/>
-        <GameType value="CampaignStoryMode"/>
-        <GameType value="CustomGame"/>
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="trooptrees/troops_mordor"/>
-      <IncludedGameTypes>
-        <GameType value="Campaign"/>
-        <GameType value="CampaignStoryMode"/>
-        <GameType value="CustomGame"/>
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="trooptrees/troops_erebor"/>
-      <IncludedGameTypes>
-        <GameType value="Campaign"/>
-        <GameType value="CampaignStoryMode"/>
-        <GameType value="CustomGame"/>
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="trooptrees/troops_isengard"/>
-      <IncludedGameTypes>
-        <GameType value="Campaign"/>
-        <GameType value="CampaignStoryMode"/>
-        <GameType value="CustomGame"/>
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="trooptrees/troops_harad"/>
-      <IncludedGameTypes>
-        <GameType value="Campaign"/>
-        <GameType value="CampaignStoryMode"/>
-        <GameType value="CustomGame"/>
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="trooptrees/troops_rhun"/>
-      <IncludedGameTypes>
-        <GameType value="Campaign"/>
-        <GameType value="CampaignStoryMode"/>
-        <GameType value="CustomGame"/>
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="trooptrees/troops_rivendell"/>
-      <IncludedGameTypes>
-        <GameType value="Campaign"/>
-        <GameType value="CampaignStoryMode"/>
-        <GameType value="CustomGame"/>
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="trooptrees/troops_mirkwood"/>
-      <IncludedGameTypes>
-        <GameType value="Campaign"/>
-        <GameType value="CampaignStoryMode"/>
-        <GameType value="CustomGame"/>
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="trooptrees/troops_gundabad"/>
-      <IncludedGameTypes>
-        <GameType value="Campaign"/>
-        <GameType value="CampaignStoryMode"/>
-        <GameType value="CustomGame"/>
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="trooptrees/troops_dolguldur"/>
-      <IncludedGameTypes>
-        <GameType value="Campaign"/>
-        <GameType value="CampaignStoryMode"/>
-        <GameType value="CustomGame"/>
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="trooptrees/troops_umbar"/>
+      <XmlName id="NPCCharacters" path="MOTA_npccharacters"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -228,16 +124,122 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- EQUIPMENT SETS -->
+    <!-- PER-CULTURE TROOP TREES -->
     <XmlNode>
-      <XmlName id="EquipmentRosters" path="sandbox_equipment_sets/sandbox_equipment_sets"/>
+      <XmlName id="NPCCharacters" path="troops_rohan"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="troops_dunland"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="troops_gondor"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="troops_mordor"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="troops_erebor"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="troops_isengard"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="troops_harad"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="troops_rhun"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="troops_rivendell"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="troops_mirkwood"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="troops_gundabad"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="troops_dolguldur"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="troops_umbar"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+
+    <!-- EQUIPMENT -->
+    <XmlNode>
+      <XmlName id="EquipmentRosters" path="MOTA_sandbox_equipment_sets"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CustomGame"/>
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="EquipmentRosters" path="sandbox_core_equipment_sets/sandbox_core_equipment_sets"/>
+      <XmlName id="EquipmentRosters" path="MOTA_sandboxcore_equipment_sets"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CustomGame"/>
@@ -246,14 +248,14 @@
 
     <!-- BODY PROPERTIES -->
     <XmlNode>
-      <XmlName id="BodyProperties" path="sandboxcore_bodyproperties/sandboxcore_bodyproperties"/>
+      <XmlName id="BodyProperties" path="MOTA_sandboxcore_bodyproperties"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CustomGame"/>
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- PARTY TEMPLATES: strip vanilla, then load -->
+    <!-- PARTY TEMPLATES -->
     <XmlNode>
       <XmlName id="partyTemplates" path="partyTemplates"/>
       <IncludedGameTypes>
@@ -263,7 +265,7 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="partyTemplates" path="partyTemplates/partyTemplates"/>
+      <XmlName id="partyTemplates" path="MOTA_partyTemplates"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -271,7 +273,7 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- LORDS: strip vanilla, then load LOTR lords -->
+    <!-- LORDS -->
     <XmlNode>
       <XmlName id="NPCCharacters" path="lords"/>
       <IncludedGameTypes>
@@ -281,7 +283,7 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="NPCCharacters" path="lords_main/lords"/>
+      <XmlName id="NPCCharacters" path="MOTA_lords"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -289,7 +291,7 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- HEROES: strip vanilla, then load LOTR heroes -->
+    <!-- HEROES -->
     <XmlNode>
       <XmlName id="Heroes" path="heroes"/>
       <IncludedGameTypes>
@@ -299,7 +301,7 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="Heroes" path="heroes/heroes"/>
+      <XmlName id="Heroes" path="MOTA_heroes"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -317,9 +319,9 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- SPECIAL CHARACTERS / WANDERERS -->
+    <!-- SPECIAL CHARACTERS -->
     <XmlNode>
-      <XmlName id="NPCCharacters" path="spspecialcharacters/spspecialcharacters"/>
+      <XmlName id="NPCCharacters" path="MOTA_spspecialcharacters"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -337,7 +339,7 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="GameText" path="module_strings/module_strings"/>
+      <XmlName id="GameText" path="MOTA_module_strings"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -345,7 +347,7 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="GameText" path="wanderer_strings/wanderer_strings"/>
+      <XmlName id="GameText" path="MOTA_wanderer_strings"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -361,7 +363,7 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="GameText" path="comment_strings/comment_strings"/>
+      <XmlName id="GameText" path="MOTA_comment_strings"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -381,7 +383,7 @@
 
     <!-- EDUCATION -->
     <XmlNode>
-      <XmlName id="EquipmentRosters" path="education_equipment_templates/education_equipment_templates"/>
+      <XmlName id="EquipmentRosters" path="MOTA_education_equipment_templates"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -389,7 +391,7 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="NPCCharacters" path="education_character_templates/education_character_templates"/>
+      <XmlName id="NPCCharacters" path="MOTA_education_character_templates"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -397,7 +399,7 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- SETTLEMENTS (loaded last -- references cultures, clans, lords) -->
+    <!-- SETTLEMENTS (last -- references everything above) -->
     <XmlNode>
       <XmlName id="Settlements" path="settlements"/>
       <IncludedGameTypes>
@@ -417,7 +419,7 @@
 
     <!-- ITEMS -->
     <XmlNode>
-      <XmlName id="Items" path="items/items"/>
+      <XmlName id="Items" path="MOTA_items"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>

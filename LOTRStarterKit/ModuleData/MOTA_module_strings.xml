@@ -1,0 +1,1016 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings>
+    <!--Culture Description-->
+    <string
+        id="str_culture_description.vlandia"
+        text="{=aom_str_culture_description.vlandia_text}The Rohirrim, known as the Horse-lords, are the proud and noble people of Rohan, a realm of wide open plains and rolling hills. They are renowned for their skill as riders and their unmatched cavalry, which forms the backbone of their military strength. Living in a tightly-knit feudal society, the Rohirrim are led by a king and a loyal nobility who are bound by honor and tradition to protect their land and people. They are fiercely independent, valuing freedom above all, and their warriors are trained to fight with spears, swords, and bows, all while astride their powerful steeds." />
+    <string
+        id="str_culture_description.battania"
+        text="{=aom_str_culture_description.battania_text}The Variags of Khand are a ruthless and warlike people from the eastern steppes. Known for their mastery of horses and deadly chariots, they bring a unique and brutal style of warfare. Aligned with Sauron, the Variags fight for power and plunder, spreading fear across Middle-earth." />
+    <string
+        id="str_culture_description.khuzait"
+        text="{=aom_str_culture_description.khuzait_text}The Easterlings are a proud and disciplined people, hailing from the vast eastern lands beyond Mordor. Renowned for their resilience and mastery of warfare, they are both farmers and warriors, blending agrarian traditions with a fierce martial culture. Their armies are known for their fearsome cavalry, adorned in ornate armor and carrying deadly spears and bows. With a rich heritage of craftsmanship and loyalty to their kin, the Easterlings march to war under vibrant banners of gold and crimson, striking fear into the hearts of their enemies. Their allegiance to Sauron has made them a formidable force, uniting under his shadow to expand their dominion across Middle-earth." />
+    <string
+        id="str_culture_description.sturgia"
+        text="{=aom_str_culture_description.sturgia_text}The Bardings of Dale, descendants of Bard the Bowman, are a proud and industrious people living in the shadow of Erebor. Renowned for their skilled archers and disciplined warriors, they safeguard their thriving city and the trade routes of the north. United by a strong sense of community and honor, the Bardings stand firm against the darkness threatening their lands." />
+    <string
+        id="str_culture_description.empire"
+        text="{=aom_str_culture_description.empire_text}The Dunlendings, fierce hillmen of the western highlands, are a proud and ancient people. Resentful of the Rohirrim, they are known for their guerilla tactics and tenacity in battle. United under strong leaders, they fight for their survival and to reclaim the lands they believe are rightfully theirs." />
+    <string
+        id="str_culture_description.aserai"
+        text="{=aom_str_culture_description.aserai_text}The Haradrim, warriors of the southern deserts, are a fierce and resilient people allied with Sauron. Known for their exotic war beasts and skilled cavalry, they march to war under crimson banners. Proud and deeply rooted in their traditions, they bring the savagery of the desert to the battlefields of Middle-earth." />
+    <string
+        id="str_culture_description.gondor"
+        text="{=aom_str_culture_description.gondor_text}The Gondorians, descendants of the Númenórean exiles, are the proud stewards of the greatest kingdom of Men in Middle-earth. Known for their towering stone fortresses and unwavering courage, Gondor is a bastion of hope against the looming shadow of Mordor. Its disciplined armies, comprised of valiant infantry, skilled archers, and mounted knights, stand as a shield for all free peoples. Guided by noble stewards and captains, the Gondorians hold fast to their traditions, unyielding in their duty to protect the realm and its legacy." />
+    <string
+        id="str_culture_description.mordor"
+        text="{=aom_str_culture_description.mordor_text}The armies of Mordor, forged in the shadow of Mount Doom, are a relentless force of darkness commanded by Sauron, the Dark Lord. Comprised of orcs, trolls, and wicked men, they march to war under the burning Eye, sowing fear and destruction. These legions are driven by cruelty and servitude, wielding jagged blades and crude armor. Bound by Sauron’s iron will, the forces of Mordor are a deadly tide seeking to engulf all of Middle-earth in shadow." />
+    <string
+        id="str_culture_description.mirkwood"
+        text="{=aom_str_culture_description.mirkwood_text}The Wood-Elves of Mirkwood, led by King Thranduil, are guardians of the vast and mysterious forest. Known for their agility and mastery of the bow, they blend into the shadows, striking with precision and grace. Their realm is one of beauty and peril, protected by the resolve of its warriors and the timeless wisdom of their king. Fiercely independent, the Elves of Mirkwood fight to preserve their forest against encroaching darkness." />
+    <string
+        id="str_culture_description.lothlorien"
+        text="{=aom_str_culture_description.lothlorien_text}The Galadhrim of Lothlórien, dwellers of the Golden Wood, are an ethereal and noble people led by Lady Galadriel and Lord Celeborn. Masters of archery and woodland warfare, they guard their enchanted realm with unmatched skill. Their loyalty to their kin and homeland is unwavering, and their subtle magic preserves Lothlórien as a sanctuary of hope and light amidst the growing shadow." />
+    <string
+        id="str_culture_description.rivendell"
+        text="{=aom_str_culture_description.rivendell_text}Rivendell, the Last Homely House, is a refuge of wisdom and beauty led by Lord Elrond. Nestled in the Misty Mountains, its people are loremasters and guardians of Middle-earth's ancient knowledge. The Elves of Rivendell offer counsel and aid to those who stand against the darkness, preserving the light of hope and unity." />
+    <string
+        id="str_culture_description.erebor"
+        text="{=aom_str_culture_description.erebor_text}The noble Dwarves of Erebor, are renowned for their craftsmanship, resilience, and pride. From their halls in the Lonely Mountain, they forge mighty weapons and treasures of unmatched beauty. Clad in mail and armed with axes, they defend their kin with steadfast courage, seeking to reclaim their legacy and preserve their heritage against all who threaten it." />
+    <string
+        id="str_culture_description.isengard"
+        text="{=aom_str_culture_description.isengard_text}The armies of Isengard, led by Saruman the White, are a formidable force of Uruk-hai and mercenaries. Forged in the fires of industry, their weapons and armor are crafted for destruction. The forces of Isengard march to war with ruthless efficiency, bent on conquest and domination." />
+    <string
+        id="str_culture_description.dolguldur"
+        text="{=aom_str_culture_description.dolguldur_text}The minions of Dol Guldur, under the command of the Necromancer, are a dark and sinister force. Hidden within the corrupted forest of Mirkwood, they employ treachery and shadow to weaken their enemies. Orcs, wargs, and other foul creatures march forth to spread fear and decay across Middle-earth." />
+    <string
+        id="str_culture_description.gundabad"
+        text="{=aom_str_culture_description.gundabad_text}The Orcs of Gundabad, residing in the mist-shrouded mountains, are a brutal and savage force. Led by their warlords, they wage endless raids on neighboring lands. Driven by hatred and cruelty, they are relentless in their quest to dominate the north." />
+    <string
+        id="str_culture_description.umbar"
+        text="{=aom_str_culture_description.umbar_text}The Corsairs of Umbar, seafaring raiders and master sailors, are a ruthless and cunning people allied with Sauron. Known for their swift ships and relentless naval warfare, they strike fear into the coastlines of Middle-earth. Proud of their maritime heritage, they bring the chaos of the seas to the land, raiding and pillaging in the name of their dark alliances." />
+    <!--Culture Names-->
+    <string
+        id="str_culture_rich_name.vlandia"
+        text="{=aom_str_culture_rich_name.vlandia_text}Rohirrim" />
+    <string
+        id="str_culture_rich_name.battania"
+        text="{=aom_str_culture_rich_name.battania_text}Variags" />
+    <string
+        id="str_culture_rich_name.khuzait"
+        text="{=aom_str_culture_rich_name.khuzait_text}Easterling" />
+    <string
+        id="str_culture_rich_name.sturgia"
+        text="{=aom_str_culture_rich_name.sturgia_text}Bardings" />
+    <string
+        id="str_culture_rich_name.aserai"
+        text="{=aom_str_culture_rich_name.aserai_text}Haradrim" />
+    <string
+        id="str_culture_rich_name.empire"
+        text="{=aom_str_culture_rich_name.empire_text}Dunlending" />
+    <string
+        id="str_culture_rich_name.erebor"
+        text="{=aom_str_culture_rich_name.erebor_text}Dwarves" />
+    <string
+        id="str_culture_rich_name.rivendell"
+        text="{=aom_str_culture_rich_name.rivendell_text}Ñoldor" />
+    <string
+        id="str_culture_rich_name.lothlorien"
+        text="{=aom_str_culture_rich_name.lothlorien_text}Galadhrim" />
+    <string
+        id="str_culture_rich_name.mirkwood"
+        text="{=aom_str_culture_rich_name.mirkwood_text}Silvan" />
+    <string
+        id="str_culture_rich_name.mordor"
+        text="{=aom_str_culture_rich_name.mordor_text}Mordor" />
+    <string
+        id="str_culture_rich_name.gondor"
+        text="{=aom_str_culture_rich_name.gondor_text}Gondorians" />
+    <string
+        id="str_culture_rich_name.isengard"
+        text="{=aom_str_culture_rich_name.isengard_text}Uruk-hai" />
+    <string
+        id="str_culture_rich_name.dolguldur"
+        text="{=aom_str_culture_rich_name.dolguldur_text}Dol Guldur" />
+    <string
+        id="str_culture_rich_name.gundabad"
+        text="{=aom_str_culture_rich_name.gundabad_text}Gundabad Orcs" />
+    <string
+        id="str_culture_rich_name.umbar"
+        text="{=aom_str_culture_rich_name.umbar_text}Umbar" />
+    <string
+        id="str_char_creation_generic_selection"
+        text="{=aom_str_char_creation_generic_selection_text}Choose your {SELECTION}" />
+    <string
+        id="str_town_new_tournament_text"
+        text="{=aom_str_town_new_tournament_text_text}Preparations seem to be underway for a tournament" />
+    <string
+        id="str_town_empty_arena_text"
+        text="{=aom_str_town_empty_arena_text_text}There is no tournament currently in this town." />
+    <!--Dol Guldur-->
+    <string
+        id="str_faction_official.dolguldur"
+        text="{=aom_str_faction_official.dolguldur_text}a servant of Dol Guldur" />
+    <string
+        id="str_faction_official.dolguldur_f"
+        text="{=aom_str_faction_official.dolguldur_f_text}a servant of Dol Guldur" />
+    <string
+        id="str_faction_ruler.dolguldur"
+        text="{=aom_str_faction_ruler.dolguldur_text}The Overseer" />
+    <string
+        id="str_faction_ruler.dolguldur_f"
+        text="{=aom_str_faction_ruler.dolguldur_f_text}The Overseer" />
+    <string
+        id="str_faction_ruler_term_in_speech.dolguldur"
+        text="{=aom_str_faction_ruler_term_in_speech.dolguldur_text}the Overseer, {RULER.NAME}" />
+    <string
+        id="str_faction_ruler_name_with_title.dolguldur"
+        text="{=aom_str_faction_ruler_name_with_title.dolguldur_text}Overseer" />
+    <string
+        id="str_faction_noble_name_with_title.dolguldur"
+        text="{=aom_str_faction_noble_name_with_title.dolguldur_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.dolguldur"
+        text="{=aom_str_adjective_for_faction.dolguldur_text}Guldurian" />
+    <string
+        id="str_short_term_for_faction.dolguldur"
+        text="{=aom_str_short_term_for_faction.dolguldur_text}Dol Guldur" />
+    <string
+        id="str_faction_formal_name_for_culture.dolguldur"
+        text="{=aom_str_faction_formal_name_for_culture.dolguldur_text}The Forces of Dol Guldur" />
+    <string
+        id="str_faction_informal_name_for_culture.dolguldur"
+        text="{=aom_str_faction_informal_name_for_culture.dolguldur_text}Dol Guldur" />
+    <string
+        id="str_neutral_term_for_culture.dolguldur"
+        text="{=aom_str_neutral_term_for_culture.dolguldur_text}Servants of Dol Guldur" />
+    <!--Isengard-->
+    <string
+        id="str_faction_official.isengard"
+        text="{=aom_str_faction_official.isengard_text}a captain of Isengard" />
+    <string
+        id="str_faction_official.isengard_f"
+        text="{=aom_str_faction_official.isengard_f_text}a captainess of Isengard" />
+    <string
+        id="str_faction_ruler.isengard"
+        text="{=aom_str_faction_ruler.isengard_text}The White Hand" />
+    <string
+        id="str_faction_ruler.isengard_f"
+        text="{=aom_str_faction_ruler.isengard_f_text}The White Lady" />
+    <string
+        id="str_faction_ruler_term_in_speech.isengard"
+        text="{=aom_str_faction_ruler_term_in_speech.isengard_text}the White Hand, {RULER.NAME}" />
+    <string
+        id="str_faction_ruler_name_with_title.isengard"
+        text="{=aom_str_faction_ruler_name_with_title.isengard_text}The White Hand {RULER.NAME}" />
+    <string
+        id="str_faction_noble_name_with_title.isengard"
+        text="{=aom_str_faction_noble_name_with_title.isengard_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.isengard"
+        text="{=aom_str_adjective_for_faction.isengard_text}Isengard" />
+    <string
+        id="str_short_term_for_faction.isengard"
+        text="{=aom_str_short_term_for_faction.isengard_text}Isengard" />
+    <string
+        id="str_faction_formal_name_for_culture.isengard"
+        text="{=aom_str_faction_formal_name_for_culture.isengard_text}The Forces of Isengard" />
+    <string
+        id="str_faction_informal_name_for_culture.isengard"
+        text="{=aom_str_faction_informal_name_for_culture.isengard_text}Isengard" />
+    <string
+        id="str_neutral_term_for_culture.isengard"
+        text="{=aom_str_neutral_term_for_culture.isengard_text}Isengard Forces" />
+    <!--Gundabad-->
+    <string
+        id="str_faction_official.gundabad"
+        text="{=aom_str_faction_official.gundabad_text}a chieftain of Gundabad" />
+    <string
+        id="str_faction_official.gundabad_f"
+        text="{=aom_str_faction_official.gundabad_f_text}a chieftainess of Gundabad" />
+    <string
+        id="str_faction_ruler.gundabad"
+        text="{=aom_str_faction_ruler.gundabad_text}Warlord" />
+    <string
+        id="str_faction_ruler.gundabad_f"
+        text="{=aom_str_faction_ruler.gundabad_f_text}Lady Warlord" />
+    <string
+        id="str_faction_ruler_term_in_speech.gundabad"
+        text="{=aom_str_faction_ruler_term_in_speech.gundabad_text}the Warlord, {RULER.NAME}" />
+    <string
+        id="str_faction_ruler_name_with_title.gundabad"
+        text="{=aom_str_faction_ruler_name_with_title.gundabad_text}Warlord {RULER.NAME}" />
+    <string
+        id="str_faction_noble_name_with_title.gundabad"
+        text="{=aom_str_faction_noble_name_with_title.gundabad_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.gundabad"
+        text="{=aom_str_adjective_for_faction.gundabad_text}Gundabad" />
+    <string
+        id="str_short_term_for_faction.gundabad"
+        text="{=aom_str_short_term_for_faction.gundabad_text}Gundabad" />
+    <string
+        id="str_faction_formal_name_for_culture.gundabad"
+        text="{=aom_str_faction_formal_name_for_culture.gundabad_text}The Orcs of Gundabad" />
+    <string
+        id="str_faction_informal_name_for_culture.gundabad"
+        text="{=aom_str_faction_informal_name_for_culture.gundabad_text}Gundabad" />
+    <string
+        id="str_neutral_term_for_culture.gundabad"
+        text="{=aom_str_neutral_term_for_culture.gundabad_text}Gundabad Orcs" />
+    <!--Umbar-->
+    <string
+        id="str_faction_official.umbar"
+        text="{=aom_str_faction_official.umbar_text}a corsair of Umbar" />
+    <string
+        id="str_faction_official.umbar_f"
+        text="{=aom_str_faction_official.umbar_f_text}a corsair of Umbar" />
+    <string
+        id="str_faction_ruler.umbar"
+        text="{=aom_str_faction_ruler.umbar_text}Captain of the Corsairs" />
+    <string
+        id="str_faction_ruler.umbar_f"
+        text="{=aom_str_faction_ruler.umbar_f_text}Captainess of the Corsairs" />
+    <string
+        id="str_faction_ruler_term_in_speech.umbar"
+        text="{=aom_str_faction_ruler_term_in_speech.umbar_text}the Captain, {RULER.NAME}" />
+    <string
+        id="str_faction_ruler_name_with_title.umbar"
+        text="{=aom_str_faction_ruler_name_with_title.umbar_text}Captain {RULER.NAME}" />
+    <string
+        id="str_faction_noble_name_with_title.umbar"
+        text="{=aom_str_faction_noble_name_with_title.umbar_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.umbar"
+        text="{=aom_str_adjective_for_faction.umbar_text}Corsair" />
+    <string
+        id="str_short_term_for_faction.umbar"
+        text="{=aom_str_short_term_for_faction.umbar_text}Umbar" />
+    <string
+        id="str_faction_formal_name_for_culture.umbar"
+        text="{=aom_str_faction_formal_name_for_culture.umbar_text}The Corsairs of Umbar" />
+    <string
+        id="str_faction_informal_name_for_culture.umbar"
+        text="{=aom_str_faction_informal_name_for_culture.umbar_text}Umbar" />
+    <string
+        id="str_neutral_term_for_culture.umbar"
+        text="{=aom_str_neutral_term_for_culture.umbar_text}Corsairs" />
+    <!--Rhun-->
+    <string
+        id="str_faction_official.khuzait"
+        text="{=aom_str_faction_official.khuzait_text}a noble of Rhûn" />
+    <string
+        id="str_faction_official.khuzait_f"
+        text="{=aom_str_faction_official.khuzait_f_text}a lady of Rhûn" />
+    <string
+        id="str_faction_ruler.khuzait"
+        text="{=aom_str_faction_ruler.khuzait_text}Warlord" />
+    <string
+        id="str_faction_ruler.khuzait_f"
+        text="{=aom_str_faction_ruler.khuzait_f_text}Lady Warlord" />
+    <string
+        id="str_faction_ruler_term_in_speech.khuzait"
+        text="{=aom_str_faction_ruler_term_in_speech.khuzait_text}the Warlord, {RULER.NAME}" />
+    <string
+        id="str_faction_ruler_name_with_title.khuzait"
+        text="{=aom_str_faction_ruler_name_with_title.khuzait_text}Warlord {RULER.NAME}" />
+    <string
+        id="str_faction_noble_name_with_title.khuzait"
+        text="{=aom_str_faction_noble_name_with_title.khuzait_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.khuzait"
+        text="{=aom_str_adjective_for_faction.khuzait_text}Easterling" />
+    <string
+        id="str_short_term_for_faction.khuzait"
+        text="{=aom_str_short_term_for_faction.khuzait_text}Rhun" />
+    <string
+        id="str_faction_formal_name_for_culture.khuzait"
+        text="{=aom_str_faction_formal_name_for_culture.khuzait_text}The Easterlings of Rhûn" />
+    <string
+        id="str_faction_informal_name_for_culture.khuzait"
+        text="{=aom_str_faction_informal_name_for_culture.khuzait_text}Rhûn" />
+    <string
+        id="str_neutral_term_for_culture.khuzait"
+        text="{=aom_str_neutral_term_for_culture.khuzait_text}Easterlings" />
+    <!--Dunland-->
+    <string
+        id="str_faction_official.empire"
+        text="{=aom_str_faction_official.empire_text}a clansman of Dunland" />
+    <string
+        id="str_faction_official.empire_f"
+        text="{=aom_str_faction_official.empire_f_text}a clanswoman of Dunland" />
+    <string
+        id="str_faction_ruler.empire"
+        text="{=aom_str_faction_ruler.empire_text}Chieftain" />
+    <string
+        id="str_faction_ruler.empire_f"
+        text="{=aom_str_faction_ruler.empire_f_text}Chieftess" />
+    <string
+        id="str_faction_ruler_term_in_speech.empire"
+        text="{=aom_str_faction_ruler_term_in_speech.empire_text}the Chieftain, {RULER.NAME}" />
+    <string
+        id="str_faction_ruler_name_with_title.empire"
+        text="{=aom_str_faction_ruler_name_with_title.empire_text}Chieftain {RULER.NAME}" />
+    <string
+        id="str_faction_noble_name_with_title.empire"
+        text="{=aom_str_faction_noble_name_with_title.empire_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.empire"
+        text="{=aom_str_adjective_for_faction.empire_text}Dunlending" />
+    <string
+        id="str_short_term_for_faction.empire"
+        text="{=aom_str_short_term_for_faction.empire_text}Dunland" />
+    <string
+        id="str_faction_formal_name_for_culture.empire"
+        text="{=aom_str_faction_formal_name_for_culture.empire_text}The Clans of Dunland" />
+    <string
+        id="str_faction_informal_name_for_culture.empire"
+        text="{=aom_str_faction_informal_name_for_culture.empire_text}Dunland" />
+    <string
+        id="str_neutral_term_for_culture.empire"
+        text="{=aom_str_neutral_term_for_culture.empire_text}Dunlendings" />
+    <!--Khand-->
+    <string
+        id="str_faction_official.battania"
+        text="{=aom_str_faction_official.battania_text}a noble of Khand" />
+    <string
+        id="str_faction_official.battania_f"
+        text="{=aom_str_faction_official.battania_f_text}a lady of Khand" />
+    <string
+        id="str_faction_ruler.battania"
+        text="{=aom_str_faction_ruler.battania_text}Lord of Khand" />
+    <string
+        id="str_faction_ruler.battania_f"
+        text="{=aom_str_faction_ruler.battania_f_text}Lady of Khand" />
+    <string
+        id="str_faction_ruler_term_in_speech.battania"
+        text="{=aom_str_faction_ruler_term_in_speech.battania_text}the Lord, {RULER.NAME}" />
+    <string
+        id="str_faction_ruler_name_with_title.battania"
+        text="{=aom_str_faction_ruler_name_with_title.battania_text}Lord {RULER.NAME}" />
+    <string
+        id="str_faction_noble_name_with_title.battania"
+        text="{=aom_str_faction_noble_name_with_title.battania_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.battania"
+        text="{=aom_str_adjective_for_faction.battania_text}Variag" />
+    <string
+        id="str_short_term_for_faction.battania"
+        text="{=aom_str_short_term_for_faction.battania_text}Variag" />
+    <string
+        id="str_faction_formal_name_for_culture.battania"
+        text="{=aom_str_faction_formal_name_for_culture.battania_text}The Variags of Khand" />
+    <string
+        id="str_faction_informal_name_for_culture.battania"
+        text="{=aom_str_faction_informal_name_for_culture.battania_text}Khand" />
+    <string
+        id="str_neutral_term_for_culture.battania"
+        text="{=aom_str_neutral_term_for_culture.battania_text}Variags" />
+    <!--Harad-->
+    <string
+        id="str_faction_official.aserai"
+        text="{=aom_str_faction_official.aserai_text}a noble of Harad" />
+    <string
+        id="str_faction_official.aserai_f"
+        text="{=aom_str_faction_official.aserai_f_text}a lady of Harad" />
+    <string
+        id="str_faction_ruler.aserai"
+        text="{=aom_str_faction_ruler.aserai_text}Chieftain" />
+    <string
+        id="str_faction_ruler.aserai_f"
+        text="{=aom_str_faction_ruler.aserai_f_text}Chieftess" />
+    <string
+        id="str_faction_ruler_term_in_speech.aserai"
+        text="{=aom_str_faction_ruler_term_in_speech.aserai_text}the Chieftain, {RULER.NAME}" />
+    <string
+        id="str_faction_ruler_name_with_title.aserai"
+        text="{=aom_str_faction_ruler_name_with_title.aserai_text}Chieftain {RULER.NAME}" />
+    <string
+        id="str_faction_noble_name_with_title.aserai"
+        text="{=aom_str_faction_noble_name_with_title.aserai_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.aserai"
+        text="{=aom_str_adjective_for_faction.aserai_text}Haradrim" />
+    <string
+        id="str_short_term_for_faction.aserai"
+        text="{=aom_str_short_term_for_faction.aserai_text}Harad" />
+    <string
+        id="str_faction_formal_name_for_culture.aserai"
+        text="{=aom_str_faction_formal_name_for_culture.aserai_text}The Kingdom of Harad" />
+    <string
+        id="str_faction_informal_name_for_culture.aserai"
+        text="{=aom_str_faction_informal_name_for_culture.aserai_text}Harad" />
+    <string
+        id="str_neutral_term_for_culture.aserai"
+        text="{=aom_str_neutral_term_for_culture.aserai_text}Haradrim" />
+    <!--Rohan-->
+    <string
+        id="str_faction_official.vlandia"
+        text="{=aom_str_faction_official.vlandia_text}a noble of Rohan" />
+    <string
+        id="str_faction_official.vlandia_f"
+        text="{=aom_str_faction_official.vlandia_f_text}a lady of Rohan" />
+    <string
+        id="str_faction_ruler.vlandia"
+        text="{=aom_str_faction_ruler.vlandia_text}King" />
+    <string
+        id="str_faction_ruler.vlandia_f"
+        text="{=aom_str_faction_ruler.vlandia_f_text}Queen" />
+    <string
+        id="str_faction_ruler_term_in_speech.vlandia"
+        text="{=aom_str_faction_ruler_term_in_speech.vlandia_text}the King, {RULER.NAME}" />
+    <string
+        id="str_faction_ruler_name_with_title.vlandia"
+        text="{=aom_str_faction_ruler_name_with_title.vlandia_text}King {RULER.NAME}" />
+    <string
+        id="str_faction_noble_name_with_title.vlandia"
+        text="{=aom_str_faction_noble_name_with_title.vlandia_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.vlandia"
+        text="{=aom_str_adjective_for_faction.vlandia_text}Rohirric" />
+    <string
+        id="str_short_term_for_faction.vlandia"
+        text="{=aom_str_short_term_for_faction.vlandia_text}Rider" />
+    <string
+        id="str_faction_formal_name_for_culture.vlandia"
+        text="{=aom_str_faction_formal_name_for_culture.vlandia_text}The Riddermark" />
+    <string
+        id="str_faction_informal_name_for_culture.vlandia"
+        text="{=aom_str_faction_informal_name_for_culture.vlandia_text}Rohan" />
+    <string
+        id="str_neutral_term_for_culture.vlandia"
+        text="{=aom_str_neutral_term_for_culture.vlandia_text}Rohirrim" />
+    <!--Gondor-->
+    <string
+        id="str_faction_official.gondor"
+        text="{=aom_str_faction_official.gondor_text}a noble lord" />
+    <string
+        id="str_faction_official.gondor_f"
+        text="{=aom_str_faction_official.gondor_f_text}a noble lady" />
+    <string
+        id="str_faction_ruler.gondor"
+        text="{=aom_str_faction_ruler.gondor_text}Steward" />
+    <string
+        id="str_faction_ruler.gondor_f"
+        text="{=aom_str_faction_ruler.gondor_f_text}Lady Steward" />
+    <string
+        id="str_faction_ruler_term_in_speech.gondor"
+        text="{=aom_str_faction_ruler_term_in_speech.gondor_text}{?RULER.GENDER}the Lady Steward{?}the Steward{\?} {RULER.NAME}" />
+    <string
+        id="str_faction_ruler_name_with_title.gondor"
+        text="{=aom_str_faction_ruler_name_with_title.gondor_text}{?RULER.GENDER}Lady Steward{?}Steward{\?} {RULER.NAME}" />
+    <string
+        id="str_faction_noble_name_with_title.gondor"
+        text="{=aom_str_faction_noble_name_with_title.gondor_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.gondor"
+        text="{=aom_str_adjective_for_faction.gondor_text}Gondorian" />
+    <string
+        id="str_short_term_for_faction.gondor"
+        text="{=aom_str_short_term_for_faction.gondor_text}Gondorian" />
+    <string
+        id="str_faction_formal_name_for_culture.gondor"
+        text="{=aom_str_faction_formal_name_for_culture.gondor_text}Gondorian" />
+    <string
+        id="str_faction_informal_name_for_culture.gondor"
+        text="{=aom_str_faction_informal_name_for_culture.gondor_text}the Gondorians" />
+    <string
+        id="str_neutral_term_for_culture.gondor"
+        text="{=aom_str_neutral_term_for_culture.gondor_text}Gondorians" />
+    <!--Mordor-->
+    <string
+        id="str_faction_official.mordor"
+        text="{=aom_str_faction_official.mordor_text}a captain of Sauron" />
+    <string
+        id="str_faction_official.mordor_f"
+        text="{=aom_str_faction_official.mordor_f_text}a servant of the Dark Lord" />
+    <string
+        id="str_faction_ruler.mordor"
+        text="{=aom_str_faction_ruler.mordor_text}the Dark Lord" />
+    <string
+        id="str_faction_ruler.mordor_f"
+        text="{=aom_str_faction_ruler.mordor_f_text}the Dark Lady" />
+    <string
+        id="str_faction_ruler_term_in_speech.mordor"
+        text="{=aom_str_faction_ruler_term_in_speech.mordor_text}the {RULER.NAME}, {RULER.TITLE}" />
+    <string
+        id="str_faction_ruler_name_with_title.mordor"
+        text="{=aom_str_faction_ruler_name_with_title.mordor_text}{?RULER.GENDER}Dark Lady{?}Dark Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_faction_noble_name_with_title.mordor"
+        text="{=aom_str_faction_noble_name_with_title.mordor_text}{?RULER.GENDER}Warden{?}Overseer{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.mordor"
+        text="{=aom_str_adjective_for_faction.mordor_text}Mordor" />
+    <string
+        id="str_short_term_for_faction.mordor"
+        text="{=aom_str_short_term_for_faction.mordor_text}Mordor" />
+    <string
+        id="str_faction_formal_name_for_culture.mordor"
+        text="{=aom_str_faction_formal_name_for_culture.mordor_text}Mordor" />
+    <string
+        id="str_faction_informal_name_for_culture.mordor"
+        text="{=aom_str_faction_informal_name_for_culture.mordor_text}the servants of Sauron" />
+    <string
+        id="str_neutral_term_for_culture.mordor"
+        text="{=aom_str_neutral_term_for_culture.mordor_text}Mordor" />
+    <!--Mirkwood-->
+    <string
+        id="str_faction_official.mirkwood"
+        text="{=aom_str_faction_official.mirkwood_text}a woodland protector" />
+    <string
+        id="str_faction_official.mirkwood_f"
+        text="{=aom_str_faction_official.mirkwood_f_text}a forest warden" />
+    <string
+        id="str_faction_ruler.mirkwood"
+        text="{=aom_str_faction_ruler.mirkwood_text}King" />
+    <string
+        id="str_faction_ruler.mirkwood_f"
+        text="{=aom_str_faction_ruler.mirkwood_f_text}Queen" />
+    <string
+        id="str_faction_ruler_term_in_speech.mirkwood"
+        text="{=aom_str_faction_ruler_term_in_speech.mirkwood_text}the {RULER.TITLE}, {RULER.NAME}" />
+    <string
+        id="str_faction_ruler_name_with_title.mirkwood"
+        text="{=aom_str_faction_ruler_name_with_title.mirkwood_text}{?RULER.GENDER}Queen{?}King{\?} {RULER.NAME}" />
+    <string
+        id="str_faction_noble_name_with_title.mirkwood"
+        text="{=aom_str_faction_noble_name_with_title.mirkwood_text}{?RULER.GENDER}Warden{?}Guardian{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.mirkwood"
+        text="{=aom_str_adjective_for_faction.mirkwood_text}Wood-Elven" />
+    <string
+        id="str_short_term_for_faction.mirkwood"
+        text="{=aom_str_short_term_for_faction.mirkwood_text}Wood-Elf" />
+    <string
+        id="str_faction_formal_name_for_culture.mirkwood"
+        text="{=aom_str_faction_formal_name_for_culture.mirkwood_text}Realm of Mirkwood" />
+    <string
+        id="str_faction_informal_name_for_culture.mirkwood"
+        text="{=aom_str_faction_informal_name_for_culture.mirkwood_text}the Woodland Realm" />
+    <string
+        id="str_neutral_term_for_culture.mirkwood"
+        text="{=aom_str_neutral_term_for_culture.mirkwood_text}Wood-Elves" />
+    <!--Lothlórien-->
+    <string
+        id="str_faction_official.lothlorien"
+        text="{=aom_str_faction_official.lothlorien_text}a guardian of Lothlórien" />
+    <string
+        id="str_faction_official.lothlorien_f"
+        text="{=aom_str_faction_official.lothlorien_f_text}a warden of Lothlórien" />
+    <string
+        id="str_faction_ruler.lothlorien"
+        text="{=aom_str_faction_ruler.lothlorien_text}Lord" />
+    <string
+        id="str_faction_ruler.lothlorien_f"
+        text="{=aom_str_faction_ruler.lothlorien_f_text}Lady" />
+    <string
+        id="str_faction_ruler_term_in_speech.lothlorien"
+        text="{=aom_str_faction_ruler_term_in_speech.lothlorien_text}{?RULER.GENDER}the Lady{?}the Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_faction_ruler_name_with_title.lothlorien"
+        text="{=aom_str_faction_ruler_name_with_title.lothlorien_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_faction_noble_name_with_title.lothlorien"
+        text="{=aom_str_faction_noble_name_with_title.lothlorien_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.lothlorien"
+        text="{=aom_str_adjective_for_faction.lothlorien_text}Galadhrim" />
+    <string
+        id="str_short_term_for_faction.lothlorien"
+        text="{=aom_str_short_term_for_faction.lothlorien_text}Elf" />
+    <string
+        id="str_faction_formal_name_for_culture.lothlorien"
+        text="{=aom_str_faction_formal_name_for_culture.lothlorien_text}The Golden Wood" />
+    <string
+        id="str_faction_informal_name_for_culture.lothlorien"
+        text="{=aom_str_faction_informal_name_for_culture.lothlorien_text}Lothlórien" />
+    <string
+        id="str_neutral_term_for_culture.lothlorien"
+        text="{=aom_str_neutral_term_for_culture.lothlorien_text}Elves of the Golden Wood" />
+    <!--Rivendell-->
+    <string
+        id="str_faction_official.rivendell"
+        text="{=aom_str_faction_official.rivendell_text}a loremaster of Rivendell" />
+    <string
+        id="str_faction_official.rivendell_f"
+        text="{=aom_str_faction_official.rivendell_f_text}a healer of Rivendell" />
+    <string
+        id="str_faction_ruler.rivendell"
+        text="{=aom_str_faction_ruler.rivendell_text}Lord" />
+    <string
+        id="str_faction_ruler.rivendell_f"
+        text="{=aom_str_faction_ruler.rivendell_f_text}Lady" />
+    <string
+        id="str_faction_ruler_term_in_speech.rivendell"
+        text="{=aom_str_faction_ruler_term_in_speech.rivendell_text}{?RULER.GENDER}the Lady{?}the Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_faction_ruler_name_with_title.rivendell"
+        text="{=aom_str_faction_ruler_name_with_title.rivendell_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_faction_noble_name_with_title.rivendell"
+        text="{=aom_str_faction_noble_name_with_title.rivendell_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.rivendell"
+        text="{=aom_str_adjective_for_faction.rivendell_text}Rivendellian" />
+    <string
+        id="str_short_term_for_faction.rivendell"
+        text="{=aom_str_short_term_for_faction.rivendell_text}Elf" />
+    <string
+        id="str_faction_formal_name_for_culture.rivendell"
+        text="{=aom_str_faction_formal_name_for_culture.rivendell_text}The Last Homely House" />
+    <string
+        id="str_faction_informal_name_for_culture.rivendell"
+        text="{=aom_str_faction_informal_name_for_culture.rivendell_text}Rivendell" />
+    <string
+        id="str_neutral_term_for_culture.rivendell"
+        text="{=aom_str_neutral_term_for_culture.rivendell_text}Elves of Rivendell" />
+    <!--Erebor-->
+    <string
+        id="str_faction_official.erebor"
+        text="{=aom_str_faction_official.erebor_text}a noble dwarf" />
+    <string
+        id="str_faction_official.erebor_f"
+        text="{=aom_str_faction_official.erebor_f_text}a lady dwarf" />
+    <string
+        id="str_faction_ruler.erebor"
+        text="{=aom_str_faction_ruler.erebor_text}King Under the Mountain" />
+    <string
+        id="str_faction_ruler.erebor_f"
+        text="{=aom_str_faction_ruler.erebor_f_text}Queen Under the Mountain" />
+    <string
+        id="str_faction_ruler_term_in_speech.erebor"
+        text="{=aom_str_faction_ruler_term_in_speech.erebor_text}the {RULER.TITLE}, {RULER.NAME}" />
+    <string
+        id="str_faction_ruler_name_with_title.erebor"
+        text="{=aom_str_faction_ruler_name_with_title.erebor_text}{RULER.TITLE} {RULER.NAME}" />
+    <string
+        id="str_faction_noble_name_with_title.erebor"
+        text="{=aom_str_faction_noble_name_with_title.erebor_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.erebor"
+        text="{=aom_str_adjective_for_faction.erebor_text}Ereborian" />
+    <string
+        id="str_short_term_for_faction.erebor"
+        text="{=aom_str_short_term_for_faction.erebor_text}Dwarf" />
+    <string
+        id="str_faction_formal_name_for_culture.erebor"
+        text="{=aom_str_faction_formal_name_for_culture.erebor_text}The Kingdom Under the Mountain" />
+    <string
+        id="str_faction_informal_name_for_culture.erebor"
+        text="{=aom_str_faction_informal_name_for_culture.erebor_text}Erebor" />
+    <string
+        id="str_neutral_term_for_culture.erebor"
+        text="{=aom_str_neutral_term_for_culture.erebor_text}Dwarves of Erebor" />
+    <!--Dale-->
+    <string
+        id="str_faction_official.dale"
+        text="{=aom_str_faction_official.dale_text}a noble of Dale" />
+    <string
+        id="str_faction_official.dale_f"
+        text="{=aom_str_faction_official.dale_f_text}a lady of Dale" />
+    <string
+        id="str_faction_ruler.dale"
+        text="{=aom_str_faction_ruler.dale_text}King" />
+    <string
+        id="str_faction_ruler.dale_f"
+        text="{=aom_str_faction_ruler.dale_f_text}Queen" />
+    <string
+        id="str_faction_ruler_term_in_speech.dale"
+        text="{=aom_str_faction_ruler_term_in_speech.dale_text}the King, {RULER.NAME}" />
+    <string
+        id="str_faction_ruler_name_with_title.dale"
+        text="{=aom_str_faction_ruler_name_with_title.dale_text}King {RULER.NAME}" />
+    <string
+        id="str_faction_noble_name_with_title.dale"
+        text="{=aom_str_faction_noble_name_with_title.dale_text}{?RULER.GENDER}Lady{?}Lord{\?} {RULER.NAME}" />
+    <string
+        id="str_adjective_for_faction.dale"
+        text="{=aom_str_adjective_for_faction.dale_text}Barding" />
+    <string
+        id="str_short_term_for_faction.dale"
+        text="{=aom_str_short_term_for_faction.dale_text}Dale" />
+    <string
+        id="str_faction_formal_name_for_culture.dale"
+        text="{=aom_str_faction_formal_name_for_culture.dale_text}Kingdom of Dale" />
+    <string
+        id="str_faction_informal_name_for_culture.dale"
+        text="{=aom_str_faction_informal_name_for_culture.dale_text}Dale" />
+    <string
+        id="str_neutral_term_for_culture.dale"
+        text="{=aom_str_neutral_term_for_culture.dale_text}Bardings" />
+    <string
+        id="str_neutral_term_for_culture.sturgia"
+        text="{=aom_str_neutral_term_for_culture.sturgia_text}Dale" />
+    <string
+        id="str_player_father_name.erebor"
+        text="{=aom_str_player_father_name.erebor_text}Drúlin" />
+    <string
+        id="str_player_mother_name.erebor"
+        text="{=aom_str_player_mother_name.erebor_text}Orrina" />
+    <string
+        id="str_player_father_name.gundabad"
+        text="{=aom_str_player_father_name.gundabad_text}Narzuk" />
+    <string
+        id="str_player_mother_name.gundabad"
+        text="{=aom_str_player_mother_name.gundabad_text}Borlia" />
+    <!-- Dol Guldur -->
+    <string
+        id="str_player_father_name.dolguldur"
+        text="{=aom_str_player_father_name.dolguldur_text}Grishmak" />
+    <string
+        id="str_player_mother_name.dolguldur"
+        text="{=aom_str_player_mother_name.dolguldur_text}Durgash" />
+    <!-- Rivendell -->
+    <string
+        id="str_player_father_name.rivendell"
+        text="{=aom_str_player_father_name.rivendell_text}Celeforn" />
+    <string
+        id="str_player_mother_name.rivendell"
+        text="{=aom_str_player_mother_name.rivendell_text}Gilrien" />
+    <!-- Mirkwood -->
+    <string
+        id="str_player_father_name.mirkwood"
+        text="{=aom_str_player_father_name.mirkwood_text}Galion" />
+    <string
+        id="str_player_mother_name.mirkwood"
+        text="{=aom_str_player_mother_name.mirkwood_text}Lúthien" />
+    <!-- Lothlórien -->
+    <string
+        id="str_player_father_name.lothlorien"
+        text="{=aom_str_player_father_name.lothlorien_text}Irophin" />
+    <string
+        id="str_player_mother_name.lothlorien"
+        text="{=aom_str_player_mother_name.lothlorien_text}Oimrodel" />
+    <!-- Mordor -->
+    <string
+        id="str_player_father_name.mordor"
+        text="{=aom_str_player_father_name.mordor_text}Gorbag" />
+    <string
+        id="str_player_mother_name.mordor"
+        text="{=aom_str_player_mother_name.mordor_text}Zhelob" />
+    <!-- Gondor -->
+    <string
+        id="str_player_father_name.gondor"
+        text="{=aom_str_player_father_name.gondor_text}Coromir" />
+    <string
+        id="str_player_mother_name.gondor"
+        text="{=aom_str_player_mother_name.gondor_text}Finduilas" />
+    <string
+        id="str_adjective_for_culture.dolguldur"
+        text="{=aom_str_adjective_for_culture.dolguldur_text}Dol Guldur" />
+    <!-- EREBOR CULTURE STRINGS -->
+    <string
+        id="str_adjective_for_culture.erebor"
+        text="{=aom_str_adjective_for_culture.erebor_text}Dwarven" />
+    <!-- GONDOR CULTURE STRINGS -->
+    <string
+        id="str_adjective_for_culture.gondor"
+        text="{=aom_str_adjective_for_culture.gondor_text}Gondorian" />
+    <!-- GUNDABAD CULTURE STRINGS -->
+    <string
+        id="str_adjective_for_culture.gundabad"
+        text="{=aom_str_adjective_for_culture.gundabad_text}Gundabad" />
+    <!-- ISENGARD CULTURE STRINGS -->
+    <string
+        id="str_adjective_for_culture.isengard"
+        text="{=aom_str_adjective_for_culture.isengard_text}Isengarder" />
+    <string
+        id="str_player_father_name.isengard"
+        text="{=aom_str_player_father_name.isengard_text}Grima" />
+    <string
+        id="str_player_mother_name.isengard"
+        text="{=aom_str_player_mother_name.isengard_text}Lurka" />
+    <!-- LOTHLORIEN CULTURE STRINGS -->
+    <string
+        id="str_adjective_for_culture.lothlorien"
+        text="{=aom_str_adjective_for_culture.lothlorien_text}Lothlorien" />
+    <!-- MIRKWOOD CULTURE STRINGS -->
+    <string
+        id="str_adjective_for_culture.mirkwood"
+        text="{=aom_str_adjective_for_culture.mirkwood_text}Mirkwood" />
+    <!-- MORDOR CULTURE STRINGS -->
+    <string
+        id="str_adjective_for_culture.mordor"
+        text="{=aom_str_adjective_for_culture.mordor_text}Mordorian" />
+    <!-- RIVENDELL CULTURE STRINGS -->
+    <string
+        id="str_adjective_for_culture.rivendell"
+        text="{=aom_str_adjective_for_culture.rivendell_text}Rivendellian" />
+    <!-- UMBAR CULTURE STRINGS -->
+    <string
+        id="str_adjective_for_culture.umbar"
+        text="{=aom_str_adjective_for_culture.umbar_text}Umbarian" />
+    <string
+        id="str_player_father_name.umbar"
+        text="{=aom_str_player_father_name.umbar_text}Castamir" />
+    <string
+        id="str_player_mother_name.umbar"
+        text="{=aom_str_player_mother_name.umbar_text}Berúthiel" />
+    <!-- CULTURE FEATS -->
+    <!-- Shared Feats -->
+    <string
+        id="human_militia_production_desc"
+        text="{=aom_human_militia_production_desc_text}Towns owned by rulers have +1 militia production" />
+    <!-- Gondor Feats -->
+    <string
+        id="gondor_influence_army_desc"
+        text="{=aom_gondor_influence_army_desc_text}Being in army brings 25% more influence" />
+    <string
+        id="gondor_infantry_wage_desc"
+        text="{=aom_gondor_infantry_wage_desc_text}Infantry troop wages are 15% lower" />
+    <string
+        id="gondor_reduce_wages_in_garrison_desc"
+        text="{=aom_gondor_reduce_wages_in_garrison_desc_text}Garrison troop wages are 20% lower" />
+    <!-- Rohan Feats -->
+    <string
+        id="rohan_animal_production_desc"
+        text="{=aom_rohan_animal_production_desc_text}25% production bonus to horse, mule, cow and sheep in villages" />
+    <string
+        id="rohan_no_extra_wage_for_mounted_desc"
+        text="{=aom_rohan_no_extra_wage_for_mounted_desc_text}No extra wage for mounted units" />
+    <string
+        id="rohan_influence_bonus_desc"
+        text="{=aom_rohan_influence_bonus_desc_text}5% more influence from all sources" />
+    <string
+        id="rohan_slower_build_desc"
+        text="{=aom_rohan_slower_build_desc_text}10% slower build rate for town projects" />
+    <!-- Dale Feats -->
+    <string
+        id="dale_trade_income_desc"
+        text="{=aom_dale_trade_income_desc_text}20% more trade income" />
+    <string
+        id="dale_caravan_cost_desc"
+        text="{=aom_dale_caravan_cost_desc_text}Caravans are 15% cheaper to build" />
+    <string
+        id="dale_militia_production_desc"
+        text="{=aom_dale_militia_production_desc_text}10% less militia production" />
+    <!-- Dunland Feats -->
+    <string
+        id="dunland_infantry_recruitment_desc"
+        text="{=aom_dunland_infantry_recruitment_desc_text}Recruiting and upgrading infantry troops are 25% cheaper" />
+    <string
+        id="dunland_morale_bonus_desc"
+        text="{=aom_dunland_morale_bonus_desc_text}20% morale bonus in battles" />
+    <string
+        id="dunland_town_tax_desc"
+        text="{=aom_dunland_town_tax_desc_text}15% less tax income from towns" />
+    <!-- Rivendell Feats -->
+    <string
+        id="rivendell_healing_rate_desc"
+        text="{=aom_rivendell_healing_rate_desc_text}30% faster party healing rate" />
+    <string
+        id="rivendell_upgrade_cost_desc"
+        text="{=aom_rivendell_upgrade_cost_desc_text}Troop upgrades are 20% cheaper" />
+    <string
+        id="rivendell_hearth_production_desc"
+        text="{=aom_rivendell_hearth_production_desc_text}Village hearths increase 20% less" />
+    <!-- Lothlorien Feats -->
+    <string
+        id="lothlorien_forest_speed_desc"
+        text="{=aom_lothlorien_forest_speed_desc_text}50% less speed penalty in forests" />
+    <string
+        id="lothlorien_ranged_damage_desc"
+        text="{=aom_lothlorien_ranged_damage_desc_text}20% bonus to ranged damage" />
+    <string
+        id="lothlorien_battle_influence_desc"
+        text="{=aom_lothlorien_battle_influence_desc_text}25% less influence from battles" />
+    <!-- Mirkwood Feats -->
+    <string
+        id="mirkwood_forest_sight_desc"
+        text="{=aom_mirkwood_forest_sight_desc_text}25% bonus to sight range in forests" />
+    <string
+        id="mirkwood_ranged_wages_desc"
+        text="{=aom_mirkwood_ranged_wages_desc_text}Ranged troop wages are 20% lower" />
+    <string
+        id="mirkwood_prosperity_desc"
+        text="{=aom_mirkwood_prosperity_desc_text}10% slower prosperity growth" />
+    <!-- Erebor Feats -->
+    <string
+        id="erebor_workshop_income_desc"
+        text="{=aom_erebor_workshop_income_desc_text}30% more workshop income" />
+    <string
+        id="erebor_siege_cost_desc"
+        text="{=aom_erebor_siege_cost_desc_text}Siege equipment is 25% cheaper" />
+    <string
+        id="erebor_infantry_recruitment_desc"
+        text="{=aom_erebor_infantry_recruitment_desc_text}Recruiting and upgrading infantry troops are 15% cheaper" />
+    <string
+        id="erebor_mounted_wages_desc"
+        text="{=aom_erebor_mounted_wages_desc_text}Mounted troop wages are 20% higher" />
+    <!-- Mordor Feats -->
+    <string
+        id="mordor_wage_multiplier_desc"
+        text="{=aom_mordor_wage_multiplier_desc_text}20% lower troop wages" />
+    <string
+        id="mordor_recruitment_desc"
+        text="{=aom_mordor_recruitment_desc_text}20% lower recruitment cost" />
+    <string
+        id="mordor_party_size_desc"
+        text="{=aom_mordor_party_size_desc_text}30% bigger party size" />
+    <!-- Gundabad Feats -->
+    <string
+        id="gundabad_mounted_wages_desc"
+        text="{=aom_gundabad_mounted_wages_desc_text}Mounted troop wages are 30% lower" />
+    <string
+        id="gundabad_snow_mountain_speed_desc"
+        text="{=aom_gundabad_snow_mountain_speed_desc_text}25% faster party speed in snow and mountains" />
+    <string
+        id="gundabad_village_production_desc"
+        text="{=aom_gundabad_village_production_desc_text}20% less village production" />
+    <!-- Dol Guldur Feats -->
+    <string
+        id="dolguldur_garrison_wages_desc"
+        text="{=aom_dolguldur_garrison_wages_desc_text}Garrison troop wages are 25% lower" />
+    <string
+        id="dolguldur_recruitment_cost_desc"
+        text="{=aom_dolguldur_recruitment_cost_desc_text}Recruitment costs are 20% lower" />
+    <string
+        id="dolguldur_village_production_desc"
+        text="{=aom_dolguldur_village_production_desc_text}15% less village production" />
+    <!-- Isengard Feats -->
+    <string
+        id="isengard_construction_speed_desc"
+        text="{=aom_isengard_construction_speed_desc_text}30% faster construction speed" />
+    <string
+        id="isengard_siege_cost_desc"
+        text="{=aom_isengard_siege_cost_desc_text}Siege equipment is 20% cheaper" />
+    <string
+        id="isengard_troop_wages_desc"
+        text="{=aom_isengard_troop_wages_desc_text}Troop wages are 15% higher" />
+    <string
+        id="isengard_relationship_penalty_desc"
+        text="{=aom_isengard_relationship_penalty_desc_text}20% more relationship penalty with other cultures" />
+    <!-- Rhun Feats -->
+    <string
+        id="rhun_mounted_recruitment_desc"
+        text="{=aom_rhun_mounted_recruitment_desc_text}Recruiting and upgrading mounted troops are 20% cheaper" />
+    <string
+        id="rhun_animal_production_desc"
+        text="{=aom_rhun_animal_production_desc_text}25% production bonus to animals in villages" />
+    <string
+        id="rhun_town_tax_desc"
+        text="{=aom_rhun_town_tax_desc_text}15% less tax income from towns" />
+    <!-- Harad Feats -->
+    <string
+        id="harad_desert_speed_desc"
+        text="{=aom_harad_desert_speed_desc_text}No speed penalty on desert" />
+    <string
+        id="harad_caravan_income_desc"
+        text="{=aom_harad_caravan_income_desc_text}20% more caravan income" />
+    <string
+        id="harad_troop_wages_desc"
+        text="{=aom_harad_troop_wages_desc_text}Troop wages are 10% higher" />
+    <!-- Khand Feats -->
+    <string
+        id="khand_melee_damage_desc"
+        text="{=aom_khand_melee_damage_desc_text}20% bonus to melee damage" />
+    <string
+        id="khand_infantry_wages_desc"
+        text="{=aom_khand_infantry_wages_desc_text}Infantry troop wages are 15% lower" />
+    <string
+        id="khand_army_influence_desc"
+        text="{=aom_khand_army_influence_desc_text}10% less influence from armies" />
+    <!-- Umbar Feats -->
+    <string
+        id="umbar_raiding_income_desc"
+        text="{=aom_umbar_raiding_income_desc_text}30% more raiding income" />
+    <string
+        id="umbar_coastal_wages_desc"
+        text="{=aom_umbar_coastal_wages_desc_text}Troop wages are 20% lower in coastal settlements" />
+    <string
+        id="umbar_relationship_penalty_desc"
+        text="{=aom_umbar_relationship_penalty_desc_text}20% more relationship penalty with other cultures" />
+    <!-- Speed Feat UI Text -->
+    <string
+        id="lothlorien_forest_speed_feat"
+        text="{=aom_lothlorien_forest_speed_feat_text}Lothlorien Forest Speed" />
+    <string
+        id="gundabad_snow_mountain_speed_feat"
+        text="{=aom_gundabad_snow_mountain_speed_feat_text}Gundabad Snow/Mountain Speed" />
+    <string
+        id="harad_desert_speed_feat"
+        text="{=aom_harad_desert_speed_feat_text}Harad Desert Speed" />
+    <!-- Wage Feat UI Text -->
+    <string
+        id="dolguldur_garrison_wage"
+        text="{=aom_dolguldur_garrison_wage_text}Dol Guldur garrison wage reduction" />
+    <string
+        id="harad_troop_wage"
+        text="{=aom_harad_troop_wage_text}Harad increased wages" />
+    <string
+        id="dunland_infantry_recruit"
+        text="{=aom_dunland_infantry_recruit_text}Dunland infantry recruitment bonus" />
+    <string
+        id="erebor_infantry_recruit"
+        text="{=aom_erebor_infantry_recruit_text}Erebor infantry recruitment bonus" />
+    <string
+        id="rhun_mounted_recruit"
+        text="{=aom_rhun_mounted_recruit_text}Rhun mounted recruitment bonus" />
+    <string
+        id="str_clan_finance_current_gold"
+        text="{=aom_str_clan_finance_current_gold_text}Gold" />
+    <string
+        id="str_gold"
+        text="{=aom_str_gold_text}Gold" />
+</strings>
