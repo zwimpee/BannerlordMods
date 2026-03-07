@@ -2,7 +2,7 @@
 <Module>
   <Name value="Music of the Ainur"/>
   <Id value="LOTRStarterKit"/>
-  <Version value="v0.2.0"/>
+  <Version value="v0.2.1"/>
   <SingleplayerModule value="true"/>
   <MultiplayerModule value="false"/>
   <Official value="false"/>
@@ -25,7 +25,14 @@
 
   <Xmls>
 
-    <!-- ========== CULTURES: XSLT strip, then load replacement ========== -->
+    <!-- =====================================================================
+         PATTERN: Two entries per data type (LOTRAOM proven pattern)
+         1st entry: root path -> finds root XSLT -> strips vanilla
+         2nd entry: subdir path -> finds replacement XML -> adds LOTR data
+         This prevents XSLT from stripping our own replacements.
+         ===================================================================== -->
+
+    <!-- CULTURES: strip vanilla, then load Middle-earth -->
     <XmlNode>
       <XmlName id="SPCultures" path="spcultures"/>
       <IncludedGameTypes>
@@ -34,8 +41,16 @@
         <GameType value="CustomGame"/>
       </IncludedGameTypes>
     </XmlNode>
+    <XmlNode>
+      <XmlName id="SPCultures" path="spcultures/spcultures"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
 
-    <!-- ========== KINGDOMS: XSLT strip, then load replacement ========== -->
+    <!-- KINGDOMS: strip vanilla, then load Middle-earth -->
     <XmlNode>
       <XmlName id="Kingdoms" path="spkingdoms"/>
       <IncludedGameTypes>
@@ -44,8 +59,16 @@
         <GameType value="CustomGame"/>
       </IncludedGameTypes>
     </XmlNode>
+    <XmlNode>
+      <XmlName id="Kingdoms" path="spkingdoms/spkingdoms"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
 
-    <!-- ========== CLANS: XSLT strip, then load replacement ========== -->
+    <!-- CLANS: strip vanilla, then load Middle-earth -->
     <XmlNode>
       <XmlName id="Factions" path="spclans"/>
       <IncludedGameTypes>
@@ -54,8 +77,16 @@
         <GameType value="CustomGame"/>
       </IncludedGameTypes>
     </XmlNode>
+    <XmlNode>
+      <XmlName id="Factions" path="spclans/spclans"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
 
-    <!-- ========== NPC TEMPLATES: XSLT strip, then load replacement ========== -->
+    <!-- NPC TEMPLATES: strip vanilla, then load Middle-earth -->
     <XmlNode>
       <XmlName id="NPCCharacters" path="spnpccharactertemplates"/>
       <IncludedGameTypes>
@@ -64,8 +95,16 @@
         <GameType value="CustomGame"/>
       </IncludedGameTypes>
     </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="spnpccharactertemplates/spnpccharactertemplates"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
 
-    <!-- ========== VANILLA TROOPS: XSLT strip ========== -->
+    <!-- VANILLA TROOPS: strip vanilla combat troops -->
     <XmlNode>
       <XmlName id="NPCCharacters" path="spnpccharacters"/>
       <IncludedGameTypes>
@@ -75,7 +114,7 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- ========== CUSTOM TROOP TREES (per culture) ========== -->
+    <!-- REPLACEMENT TROOPS: base NPCs + per-culture troop trees -->
     <XmlNode>
       <XmlName id="NPCCharacters" path="trooptrees/spnpccharacters"/>
       <IncludedGameTypes>
@@ -189,32 +228,32 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- ========== EQUIPMENT SETS ========== -->
+    <!-- EQUIPMENT SETS -->
     <XmlNode>
-      <XmlName id="EquipmentRosters" path="sandbox_equipment_sets"/>
+      <XmlName id="EquipmentRosters" path="sandbox_equipment_sets/sandbox_equipment_sets"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CustomGame"/>
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="EquipmentRosters" path="sandbox_core_equipment_sets"/>
-      <IncludedGameTypes>
-        <GameType value="Campaign"/>
-        <GameType value="CustomGame"/>
-      </IncludedGameTypes>
-    </XmlNode>
-
-    <!-- ========== BODY PROPERTIES ========== -->
-    <XmlNode>
-      <XmlName id="BodyProperties" path="sandboxcore_bodyproperties"/>
+      <XmlName id="EquipmentRosters" path="sandbox_core_equipment_sets/sandbox_core_equipment_sets"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CustomGame"/>
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- ========== PARTY TEMPLATES: XSLT strip, then load ========== -->
+    <!-- BODY PROPERTIES -->
+    <XmlNode>
+      <XmlName id="BodyProperties" path="sandboxcore_bodyproperties/sandboxcore_bodyproperties"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+
+    <!-- PARTY TEMPLATES: strip vanilla, then load -->
     <XmlNode>
       <XmlName id="partyTemplates" path="partyTemplates"/>
       <IncludedGameTypes>
@@ -223,10 +262,8 @@
         <GameType value="CustomGame"/>
       </IncludedGameTypes>
     </XmlNode>
-
-    <!-- ========== LORDS: XSLT strip, then load ========== -->
     <XmlNode>
-      <XmlName id="NPCCharacters" path="lords_main"/>
+      <XmlName id="partyTemplates" path="partyTemplates/partyTemplates"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -234,7 +271,25 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- ========== HEROES: XSLT strip, then load ========== -->
+    <!-- LORDS: strip vanilla, then load LOTR lords -->
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="lords"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="lords_main/lords"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+
+    <!-- HEROES: strip vanilla, then load LOTR heroes -->
     <XmlNode>
       <XmlName id="Heroes" path="heroes"/>
       <IncludedGameTypes>
@@ -243,8 +298,16 @@
         <GameType value="CustomGame"/>
       </IncludedGameTypes>
     </XmlNode>
+    <XmlNode>
+      <XmlName id="Heroes" path="heroes/heroes"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
 
-    <!-- ========== SKILL SETS ========== -->
+    <!-- SKILL SETS -->
     <XmlNode>
       <XmlName id="SkillSets" path="LOTRAOM_skill_sets"/>
       <IncludedGameTypes>
@@ -254,9 +317,9 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- ========== SPECIAL CHARACTERS / WANDERERS ========== -->
+    <!-- SPECIAL CHARACTERS / WANDERERS -->
     <XmlNode>
-      <XmlName id="NPCCharacters" path="spspecialcharacters"/>
+      <XmlName id="NPCCharacters" path="spspecialcharacters/spspecialcharacters"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -264,7 +327,7 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- ========== STRINGS ========== -->
+    <!-- STRINGS -->
     <XmlNode>
       <XmlName id="GameText" path="module_strings"/>
       <IncludedGameTypes>
@@ -274,7 +337,15 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="GameText" path="wanderer_strings"/>
+      <XmlName id="GameText" path="module_strings/module_strings"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="GameText" path="wanderer_strings/wanderer_strings"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -289,8 +360,16 @@
         <GameType value="CustomGame"/>
       </IncludedGameTypes>
     </XmlNode>
+    <XmlNode>
+      <XmlName id="GameText" path="comment_strings/comment_strings"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
 
-    <!-- ========== BANNER ICONS ========== -->
+    <!-- BANNER ICONS -->
     <XmlNode>
       <XmlName id="BannerIconData" path="banner_icons"/>
       <IncludedGameTypes>
@@ -300,9 +379,9 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- ========== EDUCATION ========== -->
+    <!-- EDUCATION -->
     <XmlNode>
-      <XmlName id="EquipmentRosters" path="education_equipment_templates"/>
+      <XmlName id="EquipmentRosters" path="education_equipment_templates/education_equipment_templates"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -310,7 +389,7 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="NPCCharacters" path="education_character_templates"/>
+      <XmlName id="NPCCharacters" path="education_character_templates/education_character_templates"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
@@ -318,7 +397,7 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- ========== SETTLEMENTS (after cultures/kingdoms/clans are loaded) ========== -->
+    <!-- SETTLEMENTS (loaded last -- references cultures, clans, lords) -->
     <XmlNode>
       <XmlName id="Settlements" path="settlements"/>
       <IncludedGameTypes>
@@ -327,7 +406,7 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- ========== BANDITS ========== -->
+    <!-- BANDITS -->
     <XmlNode>
       <XmlName id="NPCCharacters" path="bandits"/>
       <IncludedGameTypes>
@@ -336,9 +415,9 @@
       </IncludedGameTypes>
     </XmlNode>
 
-    <!-- ========== ITEMS ========== -->
+    <!-- ITEMS -->
     <XmlNode>
-      <XmlName id="Items" path="items"/>
+      <XmlName id="Items" path="items/items"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>
