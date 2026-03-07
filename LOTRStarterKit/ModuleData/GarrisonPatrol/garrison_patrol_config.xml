@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GarrisonPatrols>
+  <!-- Default configuration for all settlements -->
+  <DefaultConfig
+    patrol_radius="40"
+    max_parties="1"
+    garrison_split_pct="30"
+    patrol_hours="16"
+    enable_castles="true"
+    enable_towns="true"
+    min_garrison_size="70" />
+
+  <!-- Settlement-specific overrides (optional examples - uncomment to use) -->
+
+  <!-- Major cities - larger patrol radius (1 patrol recommended for compatibility) -->
+  <!-- <Settlement id="town_SWAN_GONDOR1" patrol_radius="80" /> -->
+  <!-- <Settlement id="town_SWAN_GONDOR2" patrol_radius="80" /> -->
+
+  <!-- Strategic fortresses - extended patrol radius -->
+  <!-- <Settlement id="castle_ES1" patrol_radius="100" /> -->
+  <!-- <Settlement id="castle_ES2" patrol_radius="100" /> -->
+
+  <!-- Border castles - enhanced patrol radius -->
+  <!-- <Settlement id="castle_EW4" patrol_radius="70" /> -->
+  <!-- <Settlement id="castle_EN7" patrol_radius="70" /> -->
+
+  <!-- Example: Disable patrols for specific settlement -->
+  <!-- <Settlement id="castle_EN1" enabled="false" /> -->
+
+  <!-- Note: Multiple patrols per settlement can be enabled by setting max_parties="2" or higher -->
+  <!-- WARNING: Multiple patrols may conflict with Improved Garrisons mod -->
+  <!-- Recommend 100+ garrison size if using max_parties > 1 -->
+</GarrisonPatrols>

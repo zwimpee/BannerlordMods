@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoResolveConfig>
+  <Enabled>true</Enabled>
+  <ActivePreset>Balanced</ActivePreset>
+
+  <SystemWeights>
+    <!-- Proportional weights: TroopCount(1.5) : TroopQuality(1.3) : Terrain(1) : Counter(1.3) : Culture(1) : Commander(1) -->
+    <!-- Total weight: ~7. Each weight represents its proportional impact on auto-resolve outcomes. -->
+    <!-- Note: Weights > 1.0 amplify deviations from base damage. Keep weights moderate to prevent extreme damage multipliers. -->
+    <TroopCount enabled="true" weight="1.5" description="Army size advantage - most important factor" />
+    <TroopQuality enabled="true" weight="1.3" description="Elite troop advantage based on tier" />
+    <TerrainEffects enabled="true" weight="1.0" description="Terrain bonuses for troop types" />
+    <SpecialUnits enabled="true" weight="1.3" description="Rock-paper-scissors counter bonuses" />
+    <CultureBonuses enabled="true" weight="1.0" description="Racial/cultural combat bonuses" />
+    <CommanderSkills enabled="true" weight="1.0" description="Commander tactics and leadership" />
+    <Morale enabled="true" weight="0.9" />
+    <CultureMatchups enabled="true" weight="1.1" />
+  </SystemWeights>
+
+  <AIBattleSettings>
+    <Enabled>true</Enabled>
+    <Multiplier>1.0</Multiplier>
+    <UseReducedEffect>false</UseReducedEffect>
+  </AIBattleSettings>
+</AutoResolveConfig>

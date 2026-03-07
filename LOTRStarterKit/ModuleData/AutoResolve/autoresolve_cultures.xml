@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Cultures>
+  <!-- Rohan: Elite cavalry-focused force, legendary defensive sieges (Helm's Deep) -->
+  <Culture id="Rohan">
+    <Description>Riders of Rohan excel in cavalry charges and open field battles</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="1.0" defense="1.0" />
+      <Cavalry attack="1.15" defense="1.1" />
+      <Archer attack="0.95" defense="0.9" />
+      <HorseArcher attack="0.9" defense="0.85" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>1.05</OpenFieldBonus>
+      <CavalryCharge>1.12</CavalryCharge>
+      <RouteResistance>1.05</RouteResistance>
+      <MoraleBonus>1.05</MoraleBonus>
+      <SiegeDefense>1.08</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+
+  <!-- Dunland: Fierce hill warriors with berserker fury, compensated for lower tier troops -->
+  <Culture id="Dunland">
+    <Description>Fierce hill warriors with berserker fury and guerrilla tactics</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="1.2" defense="1.15" />
+      <Cavalry attack="0.9" defense="0.9" />
+      <Archer attack="1.0" defense="0.95" />
+      <HorseArcher attack="0.85" defense="0.85" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>1.0</OpenFieldBonus>
+      <CavalryCharge>0.8</CavalryCharge>
+      <RouteResistance>1.2</RouteResistance>
+      <MoraleBonus>1.1</MoraleBonus>
+      <SiegeDefense>1.0</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+
+  <!-- Isengard: Disciplined Uruk-hai shock troops, balanced for competitive play -->
+  <Culture id="Isengard">
+    <Description>Uruk-hai: Disciplined shock troops bred for war</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="1.22" defense="1.17" />
+      <Cavalry attack="0.85" defense="0.85" />
+      <Archer attack="1.1" defense="1.0" />
+      <HorseArcher attack="0.8" defense="0.8" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>1.0</OpenFieldBonus>
+      <CavalryCharge>0.8</CavalryCharge>
+      <RouteResistance>1.25</RouteResistance>
+      <MoraleBonus>1.15</MoraleBonus>
+      <SiegeDefense>1.0</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+
+  <!-- Gondor: Balanced military with legendary fortifications (Minas Tirith) -->
+  <Culture id="Gondor">
+    <Description>Defenders of Minas Tirith with balanced military prowess</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="1.1" defense="1.15" />
+      <Cavalry attack="1.05" defense="1.05" />
+      <Archer attack="1.1" defense="1.05" />
+      <HorseArcher attack="0.95" defense="0.95" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>1.0</OpenFieldBonus>
+      <CavalryCharge>1.0</CavalryCharge>
+      <RouteResistance>1.15</RouteResistance>
+      <MoraleBonus>1.1</MoraleBonus>
+      <SiegeDefense>1.10</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+
+  <!-- Mordor: Overwhelming numbers, aggressive offense, balanced for competitive play -->
+  <Culture id="Mordor">
+    <Description>Armies of Mordor with overwhelming numbers and brutality</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="1.12" defense="1.0" />
+      <Cavalry attack="0.9" defense="0.9" />
+      <Archer attack="1.05" defense="0.95" />
+      <HorseArcher attack="0.85" defense="0.85" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>1.05</OpenFieldBonus>
+      <CavalryCharge>0.85</CavalryCharge>
+      <RouteResistance>1.0</RouteResistance>
+      <MoraleBonus>0.95</MoraleBonus>
+      <SiegeDefense>1.0</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+
+  <!-- Elves: Elite archers and disciplined warriors -->
+  <Culture id="Rivendell">
+    <Description>Ancient and skilled warriors with unmatched archery</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="1.1" defense="1.15" />
+      <Cavalry attack="1.05" defense="1.1" />
+      <Archer attack="1.3" defense="1.1" />
+      <HorseArcher attack="1.15" defense="1.05" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>1.1</OpenFieldBonus>
+      <CavalryCharge>1.05</CavalryCharge>
+      <RouteResistance>1.2</RouteResistance>
+      <MoraleBonus>1.15</MoraleBonus>
+      <SiegeDefense>1.0</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+
+  <!-- Dwarves: Defensive specialists with powerful infantry -->
+  <Culture id="Erebor">
+    <Description>Stalwart defenders with unbreakable formations</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="1.15" defense="1.3" />
+      <Cavalry attack="0.7" defense="0.7" />
+      <Archer attack="1.05" defense="1.1" />
+      <HorseArcher attack="0.6" defense="0.6" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>0.95</OpenFieldBonus>
+      <CavalryCharge>0.6</CavalryCharge>
+      <RouteResistance>1.35</RouteResistance>
+      <MoraleBonus>1.25</MoraleBonus>
+      <SiegeDefense>1.0</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+
+  <!-- Harad: Mobile forces with strong cavalry and horse archers -->
+  <Culture id="Harad">
+    <Description>Desert warriors with mobile cavalry and exotic beasts</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="1.0" defense="0.95" />
+      <Cavalry attack="1.15" defense="1.1" />
+      <Archer attack="1.05" defense="0.95" />
+      <HorseArcher attack="1.2" defense="1.05" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>1.15</OpenFieldBonus>
+      <CavalryCharge>1.15</CavalryCharge>
+      <RouteResistance>1.05</RouteResistance>
+      <MoraleBonus>1.05</MoraleBonus>
+      <SiegeDefense>1.0</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+
+  <!-- Rhun: Horse archer specialists -->
+  <Culture id="Rhun">
+    <Description>Eastern warriors specializing in mounted archery</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="0.95" defense="0.95" />
+      <Cavalry attack="1.1" defense="1.05" />
+      <Archer attack="1.0" defense="0.95" />
+      <HorseArcher attack="1.25" defense="1.15" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>1.2</OpenFieldBonus>
+      <CavalryCharge>1.1</CavalryCharge>
+      <RouteResistance>1.0</RouteResistance>
+      <MoraleBonus>1.0</MoraleBonus>
+      <SiegeDefense>1.0</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+
+  <!-- Mirkwood: Wood-elves, guerrilla warfare and archery in forests -->
+  <Culture id="Mirkwood">
+    <Description>Wood-elves specializing in forest combat and archery</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="1.05" defense="1.1" />
+      <Cavalry attack="1.0" defense="1.0" />
+      <Archer attack="1.25" defense="1.05" />
+      <HorseArcher attack="1.05" defense="1.0" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>1.05</OpenFieldBonus>
+      <CavalryCharge>0.95</CavalryCharge>
+      <RouteResistance>1.15</RouteResistance>
+      <MoraleBonus>1.1</MoraleBonus>
+      <SiegeDefense>1.0</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+
+  <!-- Lothlorien: High elves, elite archers and disciplined warriors -->
+  <Culture id="Lothlorien">
+    <Description>High elves with legendary archery and ancient discipline</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="1.15" defense="1.2" />
+      <Cavalry attack="1.1" defense="1.15" />
+      <Archer attack="1.35" defense="1.15" />
+      <HorseArcher attack="1.2" defense="1.1" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>1.15</OpenFieldBonus>
+      <CavalryCharge>1.1</CavalryCharge>
+      <RouteResistance>1.25</RouteResistance>
+      <MoraleBonus>1.2</MoraleBonus>
+      <SiegeDefense>1.0</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+
+  <!-- DolGuldur: Necromancer's forces, undead and orcish hordes -->
+  <Culture id="DolGuldur">
+    <Description>Dark forces of Dol Guldur with necromantic might</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="1.1" defense="0.95" />
+      <Cavalry attack="0.85" defense="0.85" />
+      <Archer attack="1.0" defense="0.9" />
+      <HorseArcher attack="0.8" defense="0.8" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>1.0</OpenFieldBonus>
+      <CavalryCharge>0.8</CavalryCharge>
+      <RouteResistance>1.0</RouteResistance>
+      <MoraleBonus>0.95</MoraleBonus>
+      <SiegeDefense>1.0</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+
+  <!-- Gundabad: Northern orcs, brutal and savage mountain fighters who excel in open battle -->
+  <Culture id="Gundabad">
+    <Description>Northern orcs and mountain trolls with savage ferocity</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="1.2" defense="1.05" />
+      <Cavalry attack="0.8" defense="0.8" />
+      <Archer attack="0.95" defense="0.9" />
+      <HorseArcher attack="0.75" defense="0.75" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>1.2</OpenFieldBonus>
+      <CavalryCharge>0.75</CavalryCharge>
+      <RouteResistance>1.1</RouteResistance>
+      <MoraleBonus>0.95</MoraleBonus>
+      <SiegeDefense>1.0</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+
+  <!-- Dale: Northern men, balanced warriors with good infantry -->
+  <Culture id="Dale">
+    <Description>Men of Dale with balanced military and northern resilience</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="1.05" defense="1.1" />
+      <Cavalry attack="1.0" defense="1.0" />
+      <Archer attack="1.1" defense="1.05" />
+      <HorseArcher attack="0.9" defense="0.9" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>1.0</OpenFieldBonus>
+      <CavalryCharge>0.95</CavalryCharge>
+      <RouteResistance>1.1</RouteResistance>
+      <MoraleBonus>1.05</MoraleBonus>
+      <SiegeDefense>1.0</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+
+  <!-- Umbar: Corsairs, naval raiders with mobile forces -->
+  <Culture id="Umbar">
+    <Description>Corsairs of Umbar with raiding tactics and mobile warfare</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="1.05" defense="0.95" />
+      <Cavalry attack="1.05" defense="1.0" />
+      <Archer attack="1.05" defense="0.95" />
+      <HorseArcher attack="1.0" defense="0.95" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>1.05</OpenFieldBonus>
+      <CavalryCharge>1.05</CavalryCharge>
+      <RouteResistance>1.05</RouteResistance>
+      <MoraleBonus>1.0</MoraleBonus>
+      <SiegeDefense>1.0</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+
+  <!-- Khand: Variag mercenaries, balanced fighters with diverse tactics -->
+  <Culture id="Khand">
+    <Description>Variag mercenaries with adaptable combat tactics</Description>
+    <TroopTypeBonuses>
+      <Infantry attack="1.0" defense="1.0" />
+      <Cavalry attack="1.05" defense="1.0" />
+      <Archer attack="1.0" defense="0.95" />
+      <HorseArcher attack="1.1" defense="1.0" />
+    </TroopTypeBonuses>
+    <SpecialBonuses>
+      <OpenFieldBonus>1.05</OpenFieldBonus>
+      <CavalryCharge>1.0</CavalryCharge>
+      <RouteResistance>1.0</RouteResistance>
+      <MoraleBonus>0.95</MoraleBonus>
+      <SiegeDefense>1.0</SiegeDefense>
+      <SiegeAttack>1.0</SiegeAttack>
+    </SpecialBonuses>
+  </Culture>
+</Cultures>

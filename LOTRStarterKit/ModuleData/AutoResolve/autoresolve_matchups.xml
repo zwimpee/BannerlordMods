@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CultureMatchups>
+  <!-- Dunland vs Rohan: Historical enemies, Dunland's hatred of the Horse-lords -->
+  <Matchup attacker="Dunland" defender="Rohan"
+           attackBonus="1.15" defenseBonus="1.1"
+           moraleEffect="0.05"
+           description="Dunland's ancient hatred of Rohan drives them to fight harder" />
+
+  <!-- Rohan vs Dunland: Cavalry less effective against hill guerrilla tactics -->
+  <Matchup attacker="Rohan" defender="Dunland"
+           attackBonus="0.9" defenseBonus="0.95"
+           moraleEffect="-0.05"
+           description="Rohan's cavalry struggles against Dunland's guerrilla hill tactics" />
+
+  <!-- Isengard vs Rohan: Uruk-hai specifically bred to counter Rohirrim (balanced 2025-11-26) -->
+  <Matchup attacker="Isengard" defender="Rohan"
+           attackBonus="1.15" defenseBonus="1.08"
+           moraleEffect="0.1"
+           description="Uruk-hai were bred by Saruman specifically to counter the Rohirrim" />
+
+  <!-- Rohan vs Isengard: Outnumbered by Saruman's industrial war machine -->
+  <Matchup attacker="Rohan" defender="Isengard"
+           attackBonus="0.95" defenseBonus="0.9"
+           moraleEffect="-0.05"
+           description="Rohan faces overwhelming numbers from Isengard's war machine" />
+
+  <!-- Gondor vs Mordor: Ancient enemies, defenders of the West -->
+  <Matchup attacker="Gondor" defender="Mordor"
+           attackBonus="1.1" defenseBonus="1.15"
+           moraleEffect="0.1"
+           description="Gondor's ancient duty to defend against Mordor strengthens their resolve" />
+
+  <!-- Mordor vs Gondor: Overwhelming assault on Minas Tirith (balanced 2025-11-26) -->
+  <Matchup attacker="Mordor" defender="Gondor"
+           attackBonus="1.10" defenseBonus="0.98"
+           moraleEffect="0.05"
+           description="Mordor's overwhelming forces seek to crush the last stronghold of Men" />
+
+  <!-- Elves vs Mordor: Ancient foes, elven skill against darkness -->
+  <Matchup attacker="Rivendell" defender="Mordor"
+           attackBonus="1.2" defenseBonus="1.15"
+           moraleEffect="0.15"
+           description="Elven martial prowess shines brightest against the forces of darkness" />
+
+  <!-- Mordor vs Elves: Fear of ancient power -->
+  <Matchup attacker="Mordor" defender="Rivendell"
+           attackBonus="0.85" defenseBonus="0.9"
+           moraleEffect="-0.1"
+           description="Mordor's forces fear the ancient power of the Eldar" />
+
+  <!-- Dwarves vs Mordor: Ancient grudge, stalwart defenders -->
+  <Matchup attacker="Erebor" defender="Mordor"
+           attackBonus="1.15" defenseBonus="1.2"
+           moraleEffect="0.1"
+           description="Dwarven stubbornness and hatred of evil drives them forward" />
+
+  <!-- Mordor vs Dwarves: Difficult to break dwarven resolve -->
+  <Matchup attacker="Mordor" defender="Erebor"
+           attackBonus="0.95" defenseBonus="0.85"
+           moraleEffect="-0.05"
+           description="Dwarven defensive formations are notoriously difficult to break" />
+
+  <!-- Isengard vs Gondor: Saruman's treachery -->
+  <Matchup attacker="Isengard" defender="Gondor"
+           attackBonus="1.1" defenseBonus="1.0"
+           moraleEffect="0.0"
+           description="Saruman's betrayal catches Gondor unprepared" />
+
+  <!-- Gondor vs Isengard: Fighting a former ally -->
+  <Matchup attacker="Gondor" defender="Isengard"
+           attackBonus="1.05" defenseBonus="1.05"
+           moraleEffect="0.0"
+           description="Gondor fights with righteous anger against Saruman's betrayal" />
+
+  <!-- Rohan vs Mordor: Desperate defense of homeland -->
+  <Matchup attacker="Rohan" defender="Mordor"
+           attackBonus="1.1" defenseBonus="1.05"
+           moraleEffect="0.05"
+           description="Rohirrim fight desperately to defend their lands from darkness" />
+
+  <!-- Mordor vs Rohan: Overwhelming numbers -->
+  <Matchup attacker="Mordor" defender="Rohan"
+           attackBonus="1.1" defenseBonus="0.95"
+           moraleEffect="0.05"
+           description="Mordor's vast armies seek to overwhelm the Horse-lords" />
+
+  <!-- Dunland vs Isengard: Uneasy alliance -->
+  <Matchup attacker="Dunland" defender="Isengard"
+           attackBonus="0.95" defenseBonus="0.95"
+           moraleEffect="-0.05"
+           description="Dunland's alliance with Isengard is one of convenience, not loyalty" />
+
+  <!-- Isengard vs Dunland: Saruman's control over Dunland -->
+  <Matchup attacker="Isengard" defender="Dunland"
+           attackBonus="1.05" defenseBonus="1.05"
+           moraleEffect="0.0"
+           description="Saruman maintains control over the Dunlendings through fear and promises" />
+
+  <!-- Harad vs Gondor: Southern invasions -->
+  <Matchup attacker="Harad" defender="Gondor"
+           attackBonus="1.1" defenseBonus="1.0"
+           moraleEffect="0.0"
+           description="Haradrim raiders strike at Gondor's southern borders" />
+
+  <!-- Gondor vs Harad: Defending against southern threats -->
+  <Matchup attacker="Gondor" defender="Harad"
+           attackBonus="1.05" defenseBonus="1.05"
+           moraleEffect="0.0"
+           description="Gondor's rangers are experienced in fighting Haradrim" />
+
+  <!-- Rhun vs Gondor: Eastern invasions -->
+  <Matchup attacker="Rhun" defender="Gondor"
+           attackBonus="1.1" defenseBonus="1.0"
+           moraleEffect="0.0"
+           description="Easterlings press against Gondor's eastern defenses" />
+
+  <!-- Gondor vs Rhun: Holding the eastern borders -->
+  <Matchup attacker="Gondor" defender="Rhun"
+           attackBonus="1.0" defenseBonus="1.05"
+           moraleEffect="0.0"
+           description="Gondor's fortifications hold strong against eastern invasions" />
+
+  <!-- Dwarves vs Isengard: Anger at Saruman's betrayal of Middle-earth -->
+  <Matchup attacker="Erebor" defender="Isengard"
+           attackBonus="1.1" defenseBonus="1.1"
+           moraleEffect="0.05"
+           description="Dwarves are enraged by Saruman's corruption and betrayal" />
+
+  <!-- Isengard vs Dwarves: Industrial power vs ancient craft -->
+  <Matchup attacker="Isengard" defender="Erebor"
+           attackBonus="1.05" defenseBonus="0.9"
+           moraleEffect="0.0"
+           description="Isengard's industrial might clashes with dwarven craftsmanship" />
+
+  <!-- Elves vs Isengard: Elven fury at the destruction of nature -->
+  <Matchup attacker="Rivendell" defender="Isengard"
+           attackBonus="1.15" defenseBonus="1.1"
+           moraleEffect="0.1"
+           description="Elves are enraged by Saruman's desecration of Fangorn" />
+
+  <!-- Isengard vs Elves: Saruman's knowledge of elven weaknesses -->
+  <Matchup attacker="Isengard" defender="Rivendell"
+           attackBonus="0.95" defenseBonus="0.95"
+           moraleEffect="0.0"
+           description="Saruman's ancient knowledge helps counter elven tactics" />
+
+  <!-- Rohan vs Harad: Cavalry vs cavalry -->
+  <Matchup attacker="Rohan" defender="Harad"
+           attackBonus="1.05" defenseBonus="1.0"
+           moraleEffect="0.0"
+           description="Rohirrim heavy cavalry clashes with Haradrim mobile forces" />
+
+  <!-- Harad vs Rohan: Mobile warfare -->
+  <Matchup attacker="Harad" defender="Rohan"
+           attackBonus="1.0" defenseBonus="1.0"
+           moraleEffect="0.0"
+           description="Haradrim mobility matches Rohan's cavalry prowess" />
+
+  <!-- Mordor vs Isengard: Competition for dominance among evil -->
+  <Matchup attacker="Mordor" defender="Isengard"
+           attackBonus="1.1" defenseBonus="1.0"
+           moraleEffect="0.0"
+           description="Sauron's forces assert dominance over Saruman's ambitions" />
+
+  <!-- Isengard vs Mordor: Saruman's treacherous ambition -->
+  <Matchup attacker="Isengard" defender="Mordor"
+           attackBonus="0.9" defenseBonus="0.9"
+           moraleEffect="-0.05"
+           description="Saruman's forces waver when facing their supposed master" />
+</CultureMatchups>

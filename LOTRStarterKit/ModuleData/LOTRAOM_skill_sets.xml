@@ -1,0 +1,1534 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<SkillSets>
+	<!-- Bonechewer: Orc shaman, exiled for weakness - Focus on medicine and engineering, lower combat -->
+	<SkillSet
+	id="spc_wanderer_gundabad_0_skills">
+		<skill id="OneHanded" value="150"/>
+		<skill id="TwoHanded" value="150"/>
+		<skill id="Polearm" value="150"/>
+		<skill id="Bow" value="90"/>
+		<skill id="Crossbow" value="60"/>
+		<skill id="Roguery" value ="60"/>
+		<skill id="Throwing" value="90"/>
+		<skill id="Riding" value="120"/>
+		<skill id="Athletics" value="180"/>
+		<skill id="Crafting" value="180"/>
+		<skill id="Scouting" value="200"/>
+		<skill id="Tactics" value="200"/>
+		<skill id="Charm" value="20"/>
+		<skill id="Leadership" value="150"/>
+		<skill id="Trade" value="20"/>
+		<skill id="Steward" value="150"/>
+		<skill id="Medicine" value="300"/>
+		<skill id="Engineering" value="240"/>
+	</SkillSet>
+
+	<!-- Skullsplitter: Boastful orc warrior - High melee combat, low calculating skills -->
+	<SkillSet
+	id="spc_wanderer_gundabad_1_skills">
+		<skill id="OneHanded" value="300"/>
+		<skill id="TwoHanded" value="300"/>
+		<skill id="Polearm" value="300"/>
+		<skill id="Bow" value="120"/>
+		<skill id="Crossbow" value="60"/>
+		<skill id="Throwing" value="120"/>
+		<skill id="Roguery" value ="60"/>
+		<skill id="Riding" value="180"/>
+		<skill id="Athletics" value="300"/>
+		<skill id="Crafting" value="120"/>
+		<skill id="Scouting" value="120"/>
+		<skill id="Tactics" value="120"/>
+		<skill id="Charm" value="20"/>
+		<skill id="Leadership" value="180"/>
+		<skill id="Trade" value="20"/>
+		<skill id="Steward" value="180"/>
+		<skill id="Medicine" value="120"/>
+		<skill id="Engineering" value="120"/>
+	</SkillSet>
+
+	<!-- Bloodfang: Ambitious young orc raider - Balanced combat, higher leadership -->
+	<SkillSet
+	id="spc_wanderer_gundabad_2_skills">
+		<skill id="OneHanded" value="240"/>
+		<skill id="TwoHanded" value="240"/>
+		<skill id="Polearm" value="240"/>
+		<skill id="Bow" value="120"/>
+		<skill id="Crossbow" value="60"/>
+		<skill id="Throwing" value="120"/>
+		<skill id="Riding" value="300"/>
+		<skill id="Roguery" value ="60"/>
+		<skill id="Athletics" value="240"/>
+		<skill id="Crafting" value="120"/>
+		<skill id="Scouting" value="240"/>
+		<skill id="Tactics" value="240"/>
+		<skill id="Charm" value="40"/>
+		<skill id="Leadership" value="300"/>
+		<skill id="Trade" value="40"/>
+		<skill id="Steward" value="240"/>
+		<skill id="Medicine" value="120"/>
+		<skill id="Engineering" value="180"/>
+	</SkillSet>
+
+	<!-- Ironscar: Bitter orc veteran - High tactics and combat, low mercy-related -->
+	<SkillSet
+	id="spc_wanderer_gundabad_3_skills">
+		<skill id="OneHanded" value="280"/>
+		<skill id="TwoHanded" value="280"/>
+		<skill id="Polearm" value="280"/>
+		<skill id="Bow" value="150"/>
+		<skill id="Crossbow" value="90"/>
+		<skill id="Throwing" value="150"/>
+		<skill id="Riding" value="180"/>
+		<skill id="Athletics" value="280"/>
+		<skill id="Roguery" value ="60"/>
+		<skill id="Crafting" value="180"/>
+		<skill id="Scouting" value="180"/>
+		<skill id="Tactics" value="300"/>
+		<skill id="Charm" value="20"/>
+		<skill id="Leadership" value="240"/>
+		<skill id="Trade" value="20"/>
+		<skill id="Steward" value="240"/>
+		<skill id="Medicine" value="120"/>
+		<skill id="Engineering" value="180"/>
+	</SkillSet>
+
+	<!-- Rageclaw: Outlaw orc, quick to anger - High scouting and throwing, rogue-like -->
+	<SkillSet
+	id="spc_wanderer_gundabad_4_skills">
+		<skill id="OneHanded" value="200"/>
+		<skill id="TwoHanded" value="200"/>
+		<skill id="Polearm" value="200"/>
+		<skill id="Bow" value="180"/>
+		<skill id="Crossbow" value="120"/>
+		<skill id="Throwing" value="240"/>
+		<skill id="Riding" value="240"/>
+		<skill id="Athletics" value="200"/>
+		<skill id="Crafting" value="120"/>
+		<skill id="Scouting" value="300"/>
+		<skill id="Roguery" value ="60"/>
+		<skill id="Tactics" value="180"/>
+		<skill id="Charm" value="20"/>
+		<skill id="Leadership" value="120"/>
+		<skill id="Trade" value="20"/>
+		<skill id="Steward" value="120"/>
+		<skill id="Medicine" value="90"/>
+		<skill id="Engineering" value="120"/>
+	</SkillSet>
+
+	<!-- Fleshripper: Lazy orc warrior - High crafting and melee, lower agility -->
+	<SkillSet
+	id="spc_wanderer_gundabad_5_skills">
+		<skill id="OneHanded" value="300"/>
+		<skill id="TwoHanded" value="300"/>
+		<skill id="Polearm" value="300"/>
+		<skill id="Bow" value="120"/>
+		<skill id="Crossbow" value="60"/>
+		<skill id="Throwing" value="120"/>
+		<skill id="Riding" value="180"/>
+		<skill id="Athletics" value="240"/>
+		<skill id="Crafting" value="300"/>
+		<skill id="Scouting" value="120"/>
+		<skill id="Roguery" value ="60"/>
+		<skill id="Tactics" value="120"/>
+		<skill id="Charm" value="20"/>
+		<skill id="Leadership" value="180"/>
+		<skill id="Trade" value="20"/>
+		<skill id="Steward" value="180"/>
+		<skill id="Medicine" value="120"/>
+		<skill id="Engineering" value="180"/>
+	</SkillSet>
+
+	<!-- Shadowlurker: Misanthropic orc hermit - High scouting and bow -->
+	<SkillSet
+	id="spc_wanderer_gundabad_6_skills">
+		<skill id="OneHanded" value="180"/>
+		<skill id="TwoHanded" value="180"/>
+		<skill id="Polearm" value="180"/>
+		<skill id="Bow" value="240"/>
+		<skill id="Crossbow" value="120"/>
+		<skill id="Throwing" value="180"/>
+		<skill id="Riding" value="240"/>
+		<skill id="Athletics" value="200"/>
+		<skill id="Roguery" value ="60"/>
+		<skill id="Crafting" value="120"/>
+		<skill id="Scouting" value="300"/>
+		<skill id="Tactics" value="180"/>
+		<skill id="Charm" value="20"/>
+		<skill id="Leadership" value="120"/>
+		<skill id="Trade" value="20"/>
+		<skill id="Steward" value="120"/>
+		<skill id="Medicine" value="90"/>
+		<skill id="Engineering" value="120"/>
+	</SkillSet>
+
+	<!-- Doommarked: Cursed orc - Balanced with engineering focus -->
+	<SkillSet
+	id="spc_wanderer_gundabad_7_skills">
+		<skill id="OneHanded" value="200"/>
+		<skill id="TwoHanded" value="200"/>
+		<skill id="Polearm" value="200"/>
+		<skill id="Bow" value="180"/>
+		<skill id="Crossbow" value="120"/>
+		<skill id="Throwing" value="150"/>
+		<skill id="Riding" value="180"/>
+		<skill id="Roguery" value ="60"/>
+		<skill id="Athletics" value="200"/>
+		<skill id="Crafting" value="180"/>
+		<skill id="Scouting" value="240"/>
+		<skill id="Tactics" value="240"/>
+		<skill id="Charm" value="40"/>
+		<skill id="Leadership" value="180"/>
+		<skill id="Trade" value="40"/>
+		<skill id="Steward" value="180"/>
+		<skill id="Medicine" value="120"/>
+		<skill id="Engineering" value="300"/>
+	</SkillSet>
+
+	<!-- Goremaiden: Fierce orc warrior maiden - High melee and valor-related -->
+	<SkillSet
+	id="spc_wanderer_gundabad_8_skills">
+		<skill id="OneHanded" value="300"/>
+		<skill id="TwoHanded" value="300"/>
+		<skill id="Polearm" value="300"/>
+		<skill id="Bow" value="150"/>
+		<skill id="Crossbow" value="90"/>
+		<skill id="Throwing" value="150"/>
+		<skill id="Riding" value="240"/>
+		<skill id="Roguery" value ="60"/>
+		<skill id="Athletics" value="300"/>
+		<skill id="Crafting" value="120"/>
+		<skill id="Scouting" value="180"/>
+		<skill id="Tactics" value="180"/>
+		<skill id="Charm" value="20"/>
+		<skill id="Leadership" value="240"/>
+		<skill id="Trade" value="20"/>
+		<skill id="Steward" value="240"/>
+		<skill id="Medicine" value="120"/>
+		<skill id="Engineering" value="180"/>
+	</SkillSet>
+
+	<!-- Cruelblade: Ruthless orc hireling - Rogue-like, high throwing and tactics -->
+	<SkillSet
+	id="spc_wanderer_gundabad_9_skills">
+		<skill id="OneHanded" value="280"/>
+		<skill id="TwoHanded" value="280"/>
+		<skill id="Polearm" value="280"/>
+		<skill id="Bow" value="150"/>
+		<skill id="Crossbow" value="90"/>
+		<skill id="Throwing" value="240"/>
+		<skill id="Riding" value="240"/>
+		<skill id="Athletics" value="240"/>
+		<skill id="Roguery" value ="60"/>
+		<skill id="Crafting" value="180"/>
+		<skill id="Scouting" value="240"/>
+		<skill id="Tactics" value="300"/>
+		<skill id="Charm" value="20"/>
+		<skill id="Leadership" value="180"/>
+		<skill id="Trade" value="20"/>
+		<skill id="Steward" value="180"/>
+		<skill id="Medicine" value="120"/>
+		<skill id="Engineering" value="180"/>
+	</SkillSet>
+		<!-- ISENGARD WANDERER SKILLS -->
+		<!-- Vrakhul: Calculating female Uruk-hai warrior -->
+		<SkillSet id="spc_wanderer_isengard_0_skills">
+			<skill id="OneHanded" value="240"/>
+			<skill id="TwoHanded" value="240"/>
+			<skill id="Polearm" value="240"/>
+			<skill id="Bow" value="90"/>
+			<skill id="Crossbow" value="180"/>
+			<skill id="Throwing" value="120"/>
+			<skill id="Riding" value="150"/>
+			<skill id="Athletics" value="240"/>
+			<skill id="Roguery" value="80"/>
+			<skill id="Crafting" value="240"/>
+			<skill id="Scouting" value="180"/>
+			<skill id="Tactics" value="280"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="60"/>
+			<skill id="Steward" value="240"/>
+			<skill id="Medicine" value="150"/>
+			<skill id="Engineering" value="280"/>
+		</SkillSet>
+
+		<!-- Argash: Berserker warrior, pure combat focus -->
+		<SkillSet id="spc_wanderer_isengard_1_skills">
+			<skill id="OneHanded" value="320"/>
+			<skill id="TwoHanded" value="320"/>
+			<skill id="Polearm" value="320"/>
+			<skill id="Bow" value="60"/>
+			<skill id="Crossbow" value="60"/>
+			<skill id="Throwing" value="180"/>
+			<skill id="Riding" value="120"/>
+			<skill id="Athletics" value="320"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="150"/>
+			<skill id="Scouting" value="120"/>
+			<skill id="Tactics" value="150"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="200"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="150"/>
+			<skill id="Medicine" value="90"/>
+			<skill id="Engineering" value="150"/>
+		</SkillSet>
+
+		<!-- Druzgak: Young ambitious Uruk-hai -->
+		<SkillSet id="spc_wanderer_isengard_2_skills">
+			<skill id="OneHanded" value="260"/>
+			<skill id="TwoHanded" value="260"/>
+			<skill id="Polearm" value="260"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="150"/>
+			<skill id="Throwing" value="150"/>
+			<skill id="Riding" value="180"/>
+			<skill id="Athletics" value="260"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="180"/>
+			<skill id="Scouting" value="200"/>
+			<skill id="Tactics" value="240"/>
+			<skill id="Charm" value="40"/>
+			<skill id="Leadership" value="280"/>
+			<skill id="Trade" value="40"/>
+			<skill id="Steward" value="200"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="200"/>
+		</SkillSet>
+
+		<!-- Grakhûrz: Calculating veteran -->
+		<SkillSet id="spc_wanderer_isengard_3_skills">
+			<skill id="OneHanded" value="280"/>
+			<skill id="TwoHanded" value="280"/>
+			<skill id="Polearm" value="280"/>
+			<skill id="Bow" value="150"/>
+			<skill id="Crossbow" value="150"/>
+			<skill id="Throwing" value="150"/>
+			<skill id="Riding" value="180"/>
+			<skill id="Athletics" value="260"/>
+			<skill id="Roguery" value="80"/>
+			<skill id="Crafting" value="200"/>
+			<skill id="Scouting" value="180"/>
+			<skill id="Tactics" value="300"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="240"/>
+			<skill id="Trade" value="40"/>
+			<skill id="Steward" value="240"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="240"/>
+		</SkillSet>
+
+		<!-- Thrûmag: Dishonorable berserker -->
+		<SkillSet id="spc_wanderer_isengard_4_skills">
+			<skill id="OneHanded" value="300"/>
+			<skill id="TwoHanded" value="300"/>
+			<skill id="Polearm" value="300"/>
+			<skill id="Bow" value="90"/>
+			<skill id="Crossbow" value="90"/>
+			<skill id="Throwing" value="240"/>
+			<skill id="Riding" value="150"/>
+			<skill id="Athletics" value="300"/>
+			<skill id="Roguery" value="180"/>
+			<skill id="Crafting" value="120"/>
+			<skill id="Scouting" value="240"/>
+			<skill id="Tactics" value="180"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="120"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="120"/>
+			<skill id="Medicine" value="90"/>
+			<skill id="Engineering" value="120"/>
+		</SkillSet>
+
+		<!-- Skarnûk: Brutal warrior -->
+		<SkillSet id="spc_wanderer_isengard_5_skills">
+			<skill id="OneHanded" value="320"/>
+			<skill id="TwoHanded" value="320"/>
+			<skill id="Polearm" value="320"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="120"/>
+			<skill id="Throwing" value="150"/>
+			<skill id="Riding" value="180"/>
+			<skill id="Athletics" value="280"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="240"/>
+			<skill id="Scouting" value="150"/>
+			<skill id="Tactics" value="150"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="180"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="200"/>
+		</SkillSet>
+
+		<!-- Brûzhak: Tactical warrior -->
+		<SkillSet id="spc_wanderer_isengard_6_skills">
+			<skill id="OneHanded" value="260"/>
+			<skill id="TwoHanded" value="260"/>
+			<skill id="Polearm" value="260"/>
+			<skill id="Bow" value="180"/>
+			<skill id="Crossbow" value="180"/>
+			<skill id="Throwing" value="180"/>
+			<skill id="Riding" value="200"/>
+			<skill id="Athletics" value="240"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="180"/>
+			<skill id="Scouting" value="240"/>
+			<skill id="Tactics" value="280"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="200"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="200"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="240"/>
+		</SkillSet>
+
+		<!-- Krûldash: Female warrior, dishonored -->
+		<SkillSet id="spc_wanderer_isengard_7_skills">
+			<skill id="OneHanded" value="280"/>
+			<skill id="TwoHanded" value="280"/>
+			<skill id="Polearm" value="280"/>
+			<skill id="Bow" value="150"/>
+			<skill id="Crossbow" value="150"/>
+			<skill id="Throwing" value="200"/>
+			<skill id="Riding" value="180"/>
+			<skill id="Athletics" value="260"/>
+			<skill id="Roguery" value="120"/>
+			<skill id="Crafting" value="150"/>
+			<skill id="Scouting" value="200"/>
+			<skill id="Tactics" value="240"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="180"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="200"/>
+		</SkillSet>
+
+		<!-- Urzmak: Female berserker warrior -->
+		<SkillSet id="spc_wanderer_isengard_8_skills">
+			<skill id="OneHanded" value="320"/>
+			<skill id="TwoHanded" value="320"/>
+			<skill id="Polearm" value="320"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="90"/>
+			<skill id="Throwing" value="180"/>
+			<skill id="Riding" value="200"/>
+			<skill id="Athletics" value="320"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="120"/>
+			<skill id="Scouting" value="180"/>
+			<skill id="Tactics" value="180"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="240"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="200"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="180"/>
+		</SkillSet>
+
+		<!-- Gorhûl: Calculating female warrior -->
+		<SkillSet id="spc_wanderer_isengard_9_skills">
+			<skill id="OneHanded" value="260"/>
+			<skill id="TwoHanded" value="260"/>
+			<skill id="Polearm" value="260"/>
+			<skill id="Bow" value="180"/>
+			<skill id="Crossbow" value="180"/>
+			<skill id="Throwing" value="200"/>
+			<skill id="Riding" value="200"/>
+			<skill id="Athletics" value="240"/>
+			<skill id="Roguery" value="100"/>
+			<skill id="Crafting" value="200"/>
+			<skill id="Scouting" value="240"/>
+			<skill id="Tactics" value="300"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="40"/>
+			<skill id="Steward" value="200"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="200"/>
+		</SkillSet>
+
+		<!-- MORDOR WANDERER SKILLS -->
+		<!-- Dûrzakh: Female Black Uruk, calculating -->
+		<SkillSet id="spc_wanderer_mordor_0_skills">
+			<skill id="OneHanded" value="240"/>
+			<skill id="TwoHanded" value="240"/>
+			<skill id="Polearm" value="240"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="120"/>
+			<skill id="Throwing" value="150"/>
+			<skill id="Riding" value="150"/>
+			<skill id="Athletics" value="240"/>
+			<skill id="Roguery" value="80"/>
+			<skill id="Crafting" value="200"/>
+			<skill id="Scouting" value="200"/>
+			<skill id="Tactics" value="280"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="40"/>
+			<skill id="Steward" value="240"/>
+			<skill id="Medicine" value="180"/>
+			<skill id="Engineering" value="240"/>
+		</SkillSet>
+
+		<!-- Morgûlkin: Orc warrior, valor-focused -->
+		<SkillSet id="spc_wanderer_mordor_1_skills">
+			<skill id="OneHanded" value="300"/>
+			<skill id="TwoHanded" value="300"/>
+			<skill id="Polearm" value="300"/>
+			<skill id="Bow" value="150"/>
+			<skill id="Crossbow" value="90"/>
+			<skill id="Throwing" value="150"/>
+			<skill id="Riding" value="180"/>
+			<skill id="Athletics" value="300"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="120"/>
+			<skill id="Scouting" value="150"/>
+			<skill id="Tactics" value="150"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="200"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="180"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="150"/>
+		</SkillSet>
+
+		<!-- Ashrakul: Young Black Uruk raider -->
+		<SkillSet id="spc_wanderer_mordor_2_skills">
+			<skill id="OneHanded" value="260"/>
+			<skill id="TwoHanded" value="260"/>
+			<skill id="Polearm" value="260"/>
+			<skill id="Bow" value="180"/>
+			<skill id="Crossbow" value="120"/>
+			<skill id="Throwing" value="180"/>
+			<skill id="Riding" value="280"/>
+			<skill id="Athletics" value="260"/>
+			<skill id="Roguery" value="100"/>
+			<skill id="Crafting" value="150"/>
+			<skill id="Scouting" value="240"/>
+			<skill id="Tactics" value="240"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="280"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="200"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="180"/>
+		</SkillSet>
+
+		<!-- Krûlmar: Orc veteran, calculating -->
+		<SkillSet id="spc_wanderer_mordor_3_skills">
+			<skill id="OneHanded" value="280"/>
+			<skill id="TwoHanded" value="280"/>
+			<skill id="Polearm" value="280"/>
+			<skill id="Bow" value="180"/>
+			<skill id="Crossbow" value="120"/>
+			<skill id="Throwing" value="180"/>
+			<skill id="Riding" value="180"/>
+			<skill id="Athletics" value="260"/>
+			<skill id="Roguery" value="120"/>
+			<skill id="Crafting" value="180"/>
+			<skill id="Scouting" value="200"/>
+			<skill id="Tactics" value="300"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="240"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="240"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="200"/>
+		</SkillSet>
+
+		<!-- Gorthak: Dishonorable Black Uruk -->
+		<SkillSet id="spc_wanderer_mordor_4_skills">
+			<skill id="OneHanded" value="280"/>
+			<skill id="TwoHanded" value="280"/>
+			<skill id="Polearm" value="280"/>
+			<skill id="Bow" value="150"/>
+			<skill id="Crossbow" value="150"/>
+			<skill id="Throwing" value="240"/>
+			<skill id="Riding" value="200"/>
+			<skill id="Athletics" value="260"/>
+			<skill id="Roguery" value="180"/>
+			<skill id="Crafting" value="150"/>
+			<skill id="Scouting" value="280"/>
+			<skill id="Tactics" value="200"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="120"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="120"/>
+			<skill id="Medicine" value="90"/>
+			<skill id="Engineering" value="150"/>
+		</SkillSet>
+
+		<!-- Shagrûk: Orc berserker -->
+		<SkillSet id="spc_wanderer_mordor_5_skills">
+			<skill id="OneHanded" value="320"/>
+			<skill id="TwoHanded" value="320"/>
+			<skill id="Polearm" value="320"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="60"/>
+			<skill id="Throwing" value="150"/>
+			<skill id="Riding" value="150"/>
+			<skill id="Athletics" value="320"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="120"/>
+			<skill id="Scouting" value="120"/>
+			<skill id="Tactics" value="120"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="150"/>
+			<skill id="Medicine" value="90"/>
+			<skill id="Engineering" value="120"/>
+		</SkillSet>
+
+		<!-- Uzgoth: Black Uruk warrior -->
+		<SkillSet id="spc_wanderer_mordor_6_skills">
+			<skill id="OneHanded" value="280"/>
+			<skill id="TwoHanded" value="280"/>
+			<skill id="Polearm" value="280"/>
+			<skill id="Bow" value="180"/>
+			<skill id="Crossbow" value="150"/>
+			<skill id="Throwing" value="200"/>
+			<skill id="Riding" value="200"/>
+			<skill id="Athletics" value="280"/>
+			<skill id="Roguery" value="80"/>
+			<skill id="Crafting" value="180"/>
+			<skill id="Scouting" value="200"/>
+			<skill id="Tactics" value="200"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="200"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="180"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="180"/>
+		</SkillSet>
+
+		<!-- Dûmphêl: Female Black Númenórean sorcerer -->
+		<SkillSet id="spc_wanderer_mordor_7_skills">
+			<skill id="OneHanded" value="200"/>
+			<skill id="TwoHanded" value="200"/>
+			<skill id="Polearm" value="200"/>
+			<skill id="Bow" value="150"/>
+			<skill id="Crossbow" value="120"/>
+			<skill id="Throwing" value="120"/>
+			<skill id="Riding" value="180"/>
+			<skill id="Athletics" value="180"/>
+			<skill id="Roguery" value="100"/>
+			<skill id="Crafting" value="180"/>
+			<skill id="Scouting" value="240"/>
+			<skill id="Tactics" value="280"/>
+			<skill id="Charm" value="60"/>
+			<skill id="Leadership" value="240"/>
+			<skill id="Trade" value="60"/>
+			<skill id="Steward" value="240"/>
+			<skill id="Medicine" value="240"/>
+			<skill id="Engineering" value="280"/>
+		</SkillSet>
+
+		<!-- Azaridêth: Female Black Númenórean warrior -->
+		<SkillSet id="spc_wanderer_mordor_8_skills">
+			<skill id="OneHanded" value="280"/>
+			<skill id="TwoHanded" value="280"/>
+			<skill id="Polearm" value="280"/>
+			<skill id="Bow" value="180"/>
+			<skill id="Crossbow" value="150"/>
+			<skill id="Throwing" value="150"/>
+			<skill id="Riding" value="240"/>
+			<skill id="Athletics" value="240"/>
+			<skill id="Roguery" value="80"/>
+			<skill id="Crafting" value="150"/>
+			<skill id="Scouting" value="200"/>
+			<skill id="Tactics" value="260"/>
+			<skill id="Charm" value="40"/>
+			<skill id="Leadership" value="260"/>
+			<skill id="Trade" value="40"/>
+			<skill id="Steward" value="240"/>
+			<skill id="Medicine" value="150"/>
+			<skill id="Engineering" value="200"/>
+		</SkillSet>
+
+		<!-- Nazgarth: Female Orc assassin -->
+		<SkillSet id="spc_wanderer_mordor_9_skills">
+			<skill id="OneHanded" value="260"/>
+			<skill id="TwoHanded" value="260"/>
+			<skill id="Polearm" value="260"/>
+			<skill id="Bow" value="200"/>
+			<skill id="Crossbow" value="150"/>
+			<skill id="Throwing" value="280"/>
+			<skill id="Riding" value="240"/>
+			<skill id="Athletics" value="260"/>
+			<skill id="Roguery" value="240"/>
+			<skill id="Crafting" value="150"/>
+			<skill id="Scouting" value="300"/>
+			<skill id="Tactics" value="240"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="150"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="150"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="180"/>
+		</SkillSet>
+
+		<!-- Rûkdar: Black Uruk captain -->
+		<SkillSet id="spc_wanderer_mordor_10_skills">
+			<skill id="OneHanded" value="300"/>
+			<skill id="TwoHanded" value="300"/>
+			<skill id="Polearm" value="300"/>
+			<skill id="Bow" value="150"/>
+			<skill id="Crossbow" value="120"/>
+			<skill id="Throwing" value="180"/>
+			<skill id="Riding" value="200"/>
+			<skill id="Athletics" value="280"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="180"/>
+			<skill id="Scouting" value="180"/>
+			<skill id="Tactics" value="280"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="300"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="240"/>
+			<skill id="Medicine" value="150"/>
+			<skill id="Engineering" value="200"/>
+		</SkillSet>
+
+		<!-- Mornûk: Orc scout -->
+		<SkillSet id="spc_wanderer_mordor_11_skills">
+			<skill id="OneHanded" value="220"/>
+			<skill id="TwoHanded" value="220"/>
+			<skill id="Polearm" value="220"/>
+			<skill id="Bow" value="240"/>
+			<skill id="Crossbow" value="180"/>
+			<skill id="Throwing" value="200"/>
+			<skill id="Riding" value="280"/>
+			<skill id="Athletics" value="240"/>
+			<skill id="Roguery" value="150"/>
+			<skill id="Crafting" value="120"/>
+			<skill id="Scouting" value="320"/>
+			<skill id="Tactics" value="200"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="150"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="150"/>
+			<skill id="Medicine" value="90"/>
+			<skill id="Engineering" value="150"/>
+		</SkillSet>
+
+		<!-- Skarnûl: Black Uruk enforcer -->
+		<SkillSet id="spc_wanderer_mordor_12_skills">
+			<skill id="OneHanded" value="320"/>
+			<skill id="TwoHanded" value="320"/>
+			<skill id="Polearm" value="320"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="90"/>
+			<skill id="Throwing" value="180"/>
+			<skill id="Riding" value="180"/>
+			<skill id="Athletics" value="300"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="200"/>
+			<skill id="Scouting" value="150"/>
+			<skill id="Tactics" value="180"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="240"/>
+			<skill id="Trade" value="20"/>
+			<skill id="Steward" value="200"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="180"/>
+		</SkillSet>
+
+		<!-- Zaghûl: Female Orc shaman -->
+		<SkillSet id="spc_wanderer_mordor_13_skills">
+			<skill id="OneHanded" value="180"/>
+			<skill id="TwoHanded" value="180"/>
+			<skill id="Polearm" value="180"/>
+			<skill id="Bow" value="150"/>
+			<skill id="Crossbow" value="120"/>
+			<skill id="Throwing" value="150"/>
+			<skill id="Riding" value="150"/>
+			<skill id="Athletics" value="180"/>
+			<skill id="Roguery" value="80"/>
+			<skill id="Crafting" value="240"/>
+			<skill id="Scouting" value="240"/>
+			<skill id="Tactics" value="240"/>
+			<skill id="Charm" value="40"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="40"/>
+			<skill id="Steward" value="200"/>
+			<skill id="Medicine" value="320"/>
+			<skill id="Engineering" value="240"/>
+		</SkillSet>
+
+		<!-- Dûmrad: Black Númenórean lord -->
+		<SkillSet id="spc_wanderer_mordor_14_skills">
+			<skill id="OneHanded" value="260"/>
+			<skill id="TwoHanded" value="260"/>
+			<skill id="Polearm" value="260"/>
+			<skill id="Bow" value="180"/>
+			<skill id="Crossbow" value="150"/>
+			<skill id="Throwing" value="150"/>
+			<skill id="Riding" value="280"/>
+			<skill id="Athletics" value="200"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="150"/>
+			<skill id="Scouting" value="200"/>
+			<skill id="Tactics" value="300"/>
+			<skill id="Charm" value="80"/>
+			<skill id="Leadership" value="320"/>
+			<skill id="Trade" value="80"/>
+			<skill id="Steward" value="300"/>
+			<skill id="Medicine" value="180"/>
+			<skill id="Engineering" value="240"/>
+		</SkillSet>
+
+		<!-- EREBOR WANDERER SKILLS -->
+		<!-- Bit Barukkhaz: Female dwarf healer -->
+		<SkillSet id="spc_wanderer_erebor_0_skills">
+			<skill id="OneHanded" value="200"/>
+			<skill id="TwoHanded" value="200"/>
+			<skill id="Polearm" value="200"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="180"/>
+			<skill id="Throwing" value="150"/>
+			<skill id="Riding" value="60"/>
+			<skill id="Athletics" value="180"/>
+			<skill id="Roguery" value="40"/>
+			<skill id="Crafting" value="240"/>
+			<skill id="Scouting" value="180"/>
+			<skill id="Tactics" value="240"/>
+			<skill id="Charm" value="60"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="80"/>
+			<skill id="Steward" value="200"/>
+			<skill id="Medicine" value="320"/>
+			<skill id="Engineering" value="280"/>
+		</SkillSet>
+
+		<!-- Bit Durakûn: Dwarf warrior -->
+		<SkillSet id="spc_wanderer_erebor_1_skills">
+			<skill id="OneHanded" value="320"/>
+			<skill id="TwoHanded" value="320"/>
+			<skill id="Polearm" value="320"/>
+			<skill id="Bow" value="90"/>
+			<skill id="Crossbow" value="150"/>
+			<skill id="Throwing" value="180"/>
+			<skill id="Riding" value="60"/>
+			<skill id="Athletics" value="280"/>
+			<skill id="Roguery" value="40"/>
+			<skill id="Crafting" value="200"/>
+			<skill id="Scouting" value="120"/>
+			<skill id="Tactics" value="180"/>
+			<skill id="Charm" value="40"/>
+			<skill id="Leadership" value="240"/>
+			<skill id="Trade" value="40"/>
+			<skill id="Steward" value="200"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="200"/>
+		</SkillSet>
+
+		<!-- Bit Gamilzar: Young dwarf adventurer -->
+		<SkillSet id="spc_wanderer_erebor_2_skills">
+			<skill id="OneHanded" value="260"/>
+			<skill id="TwoHanded" value="260"/>
+			<skill id="Polearm" value="260"/>
+			<skill id="Bow" value="150"/>
+			<skill id="Crossbow" value="200"/>
+			<skill id="Throwing" value="180"/>
+			<skill id="Riding" value="80"/>
+			<skill id="Athletics" value="240"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="180"/>
+			<skill id="Scouting" value="200"/>
+			<skill id="Tactics" value="240"/>
+			<skill id="Charm" value="80"/>
+			<skill id="Leadership" value="280"/>
+			<skill id="Trade" value="100"/>
+			<skill id="Steward" value="240"/>
+			<skill id="Medicine" value="150"/>
+			<skill id="Engineering" value="240"/>
+		</SkillSet>
+
+		<!-- Bit Buzrûn: Veteran dwarf warrior -->
+		<SkillSet id="spc_wanderer_erebor_3_skills">
+			<skill id="OneHanded" value="300"/>
+			<skill id="TwoHanded" value="300"/>
+			<skill id="Polearm" value="300"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="180"/>
+			<skill id="Throwing" value="200"/>
+			<skill id="Riding" value="60"/>
+			<skill id="Athletics" value="260"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="280"/>
+			<skill id="Scouting" value="150"/>
+			<skill id="Tactics" value="300"/>
+			<skill id="Charm" value="40"/>
+			<skill id="Leadership" value="260"/>
+			<skill id="Trade" value="60"/>
+			<skill id="Steward" value="240"/>
+			<skill id="Medicine" value="150"/>
+			<skill id="Engineering" value="260"/>
+		</SkillSet>
+
+		<!-- Bit Tharin: Dishonored dwarf -->
+		<SkillSet id="spc_wanderer_erebor_4_skills">
+			<skill id="OneHanded" value="240"/>
+			<skill id="TwoHanded" value="240"/>
+			<skill id="Polearm" value="240"/>
+			<skill id="Bow" value="180"/>
+			<skill id="Crossbow" value="240"/>
+			<skill id="Throwing" value="240"/>
+			<skill id="Riding" value="80"/>
+			<skill id="Athletics" value="220"/>
+			<skill id="Roguery" value="180"/>
+			<skill id="Crafting" value="150"/>
+			<skill id="Scouting" value="280"/>
+			<skill id="Tactics" value="200"/>
+			<skill id="Charm" value="20"/>
+			<skill id="Leadership" value="150"/>
+			<skill id="Trade" value="40"/>
+			<skill id="Steward" value="150"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="180"/>
+		</SkillSet>
+
+		<!-- Bit Barin: Master craftsman -->
+		<SkillSet id="spc_wanderer_erebor_5_skills">
+			<skill id="OneHanded" value="280"/>
+			<skill id="TwoHanded" value="280"/>
+			<skill id="Polearm" value="280"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="180"/>
+			<skill id="Throwing" value="180"/>
+			<skill id="Riding" value="60"/>
+			<skill id="Athletics" value="240"/>
+			<skill id="Roguery" value="40"/>
+			<skill id="Crafting" value="360"/>
+			<skill id="Scouting" value="120"/>
+			<skill id="Tactics" value="150"/>
+			<skill id="Charm" value="60"/>
+			<skill id="Leadership" value="200"/>
+			<skill id="Trade" value="120"/>
+			<skill id="Steward" value="240"/>
+			<skill id="Medicine" value="150"/>
+			<skill id="Engineering" value="320"/>
+		</SkillSet>
+
+		<!-- Bit Argan: Dwarf defender -->
+		<SkillSet id="spc_wanderer_erebor_6_skills">
+			<skill id="OneHanded" value="320"/>
+			<skill id="TwoHanded" value="320"/>
+			<skill id="Polearm" value="320"/>
+			<skill id="Bow" value="90"/>
+			<skill id="Crossbow" value="150"/>
+			<skill id="Throwing" value="150"/>
+			<skill id="Riding" value="60"/>
+			<skill id="Athletics" value="260"/>
+			<skill id="Roguery" value="40"/>
+			<skill id="Crafting" value="240"/>
+			<skill id="Scouting" value="120"/>
+			<skill id="Tactics" value="200"/>
+			<skill id="Charm" value="40"/>
+			<skill id="Leadership" value="240"/>
+			<skill id="Trade" value="60"/>
+			<skill id="Steward" value="220"/>
+			<skill id="Medicine" value="150"/>
+			<skill id="Engineering" value="240"/>
+		</SkillSet>
+
+		<!-- Bit Gór: Female dwarf ranger -->
+		<SkillSet id="spc_wanderer_erebor_7_skills">
+			<skill id="OneHanded" value="240"/>
+			<skill id="TwoHanded" value="240"/>
+			<skill id="Polearm" value="240"/>
+			<skill id="Bow" value="200"/>
+			<skill id="Crossbow" value="280"/>
+			<skill id="Throwing" value="200"/>
+			<skill id="Riding" value="80"/>
+			<skill id="Athletics" value="220"/>
+			<skill id="Roguery" value="100"/>
+			<skill id="Crafting" value="180"/>
+			<skill id="Scouting" value="300"/>
+			<skill id="Tactics" value="240"/>
+			<skill id="Charm" value="40"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="60"/>
+			<skill id="Steward" value="180"/>
+			<skill id="Medicine" value="150"/>
+			<skill id="Engineering" value="200"/>
+		</SkillSet>
+
+		<!-- Bit Lóin: Female dwarf warrior -->
+		<SkillSet id="spc_wanderer_erebor_8_skills">
+			<skill id="OneHanded" value="300"/>
+			<skill id="TwoHanded" value="300"/>
+			<skill id="Polearm" value="300"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="200"/>
+			<skill id="Throwing" value="180"/>
+			<skill id="Riding" value="60"/>
+			<skill id="Athletics" value="280"/>
+			<skill id="Roguery" value="40"/>
+			<skill id="Crafting" value="200"/>
+			<skill id="Scouting" value="150"/>
+			<skill id="Tactics" value="240"/>
+			<skill id="Charm" value="60"/>
+			<skill id="Leadership" value="280"/>
+			<skill id="Trade" value="80"/>
+			<skill id="Steward" value="240"/>
+			<skill id="Medicine" value="180"/>
+			<skill id="Engineering" value="240"/>
+		</SkillSet>
+
+		<!-- Bit Garin: Female dwarf merchant-warrior -->
+		<SkillSet id="spc_wanderer_erebor_9_skills">
+			<skill id="OneHanded" value="240"/>
+			<skill id="TwoHanded" value="240"/>
+			<skill id="Polearm" value="240"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="200"/>
+			<skill id="Throwing" value="180"/>
+			<skill id="Riding" value="60"/>
+			<skill id="Athletics" value="200"/>
+			<skill id="Roguery" value="80"/>
+			<skill id="Crafting" value="280"/>
+			<skill id="Scouting" value="180"/>
+			<skill id="Tactics" value="280"/>
+			<skill id="Charm" value="100"/>
+			<skill id="Leadership" value="200"/>
+			<skill id="Trade" value="280"/>
+			<skill id="Steward" value="280"/>
+			<skill id="Medicine" value="150"/>
+			<skill id="Engineering" value="240"/>
+		</SkillSet>
+
+		<!-- Bit Norin: Honorable dwarf captain -->
+		<SkillSet id="spc_wanderer_erebor_10_skills">
+			<skill id="OneHanded" value="280"/>
+			<skill id="TwoHanded" value="280"/>
+			<skill id="Polearm" value="280"/>
+			<skill id="Bow" value="150"/>
+			<skill id="Crossbow" value="220"/>
+			<skill id="Throwing" value="200"/>
+			<skill id="Riding" value="80"/>
+			<skill id="Athletics" value="260"/>
+			<skill id="Roguery" value="20"/>
+			<skill id="Crafting" value="220"/>
+			<skill id="Scouting" value="180"/>
+			<skill id="Tactics" value="300"/>
+			<skill id="Charm" value="80"/>
+			<skill id="Leadership" value="320"/>
+			<skill id="Trade" value="100"/>
+			<skill id="Steward" value="280"/>
+			<skill id="Medicine" value="180"/>
+			<skill id="Engineering" value="260"/>
+		</SkillSet>
+
+		<!-- Bit Kár: Female dwarf engineer -->
+		<SkillSet id="spc_wanderer_erebor_11_skills">
+			<skill id="OneHanded" value="220"/>
+			<skill id="TwoHanded" value="220"/>
+			<skill id="Polearm" value="220"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="240"/>
+			<skill id="Throwing" value="180"/>
+			<skill id="Riding" value="60"/>
+			<skill id="Athletics" value="200"/>
+			<skill id="Roguery" value="40"/>
+			<skill id="Crafting" value="320"/>
+			<skill id="Scouting" value="200"/>
+			<skill id="Tactics" value="260"/>
+			<skill id="Charm" value="80"/>
+			<skill id="Leadership" value="220"/>
+			<skill id="Trade" value="120"/>
+			<skill id="Steward" value="260"/>
+			<skill id="Medicine" value="200"/>
+			<skill id="Engineering" value="360"/>
+		</SkillSet>
+	<!--Gondor-->
+		<!-- GONDOR WANDERER SKILLS -->
+		<!-- Calendorionath: Gondorian scholar-warrior, calculating -->
+		<SkillSet id="spc_wanderer_gondor_0_skills">
+			<skill id="OneHanded" value="180"/>
+			<skill id="TwoHanded" value="160"/>
+			<skill id="Polearm" value="200"/>
+			<skill id="Bow" value="140"/>
+			<skill id="Crossbow" value="100"/>
+			<skill id="Throwing" value="80"/>
+			<skill id="Riding" value="120"/>
+			<skill id="Athletics" value="160"/>
+			<skill id="Roguery" value="40"/>
+			<skill id="Crafting" value="140"/>
+			<skill id="Scouting" value="180"/>
+			<skill id="Tactics" value="220"/>
+			<skill id="Charm" value="100"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="120"/>
+			<skill id="Steward" value="200"/>
+			<skill id="Medicine" value="180"/>
+			<skill id="Engineering" value="200"/>
+		</SkillSet>
+
+		<!-- Minastirionath: Tower guard veteran, high combat -->
+		<SkillSet id="spc_wanderer_gondor_1_skills">
+			<skill id="OneHanded" value="220"/>
+			<skill id="TwoHanded" value="200"/>
+			<skill id="Polearm" value="220"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="80"/>
+			<skill id="Throwing" value="100"/>
+			<skill id="Riding" value="100"/>
+			<skill id="Athletics" value="200"/>
+			<skill id="Roguery" value="20"/>
+			<skill id="Crafting" value="100"/>
+			<skill id="Scouting" value="140"/>
+			<skill id="Tactics" value="180"/>
+			<skill id="Charm" value="60"/>
+			<skill id="Leadership" value="200"/>
+			<skill id="Trade" value="40"/>
+			<skill id="Steward" value="160"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="140"/>
+		</SkillSet>
+
+		<!-- Erelionath: Female ranger of Ithilien -->
+		<SkillSet id="spc_wanderer_gondor_2_skills">
+			<skill id="OneHanded" value="160"/>
+			<skill id="TwoHanded" value="140"/>
+			<skill id="Polearm" value="160"/>
+			<skill id="Bow" value="220"/>
+			<skill id="Crossbow" value="100"/>
+			<skill id="Throwing" value="120"/>
+			<skill id="Riding" value="140"/>
+			<skill id="Athletics" value="180"/>
+			<skill id="Roguery" value="80"/>
+			<skill id="Crafting" value="120"/>
+			<skill id="Scouting" value="220"/>
+			<skill id="Tactics" value="180"/>
+			<skill id="Charm" value="80"/>
+			<skill id="Leadership" value="160"/>
+			<skill id="Trade" value="60"/>
+			<skill id="Steward" value="140"/>
+			<skill id="Medicine" value="160"/>
+			<skill id="Engineering" value="120"/>
+		</SkillSet>
+
+		<!-- Morthalionath: Dishonored noble, calculating -->
+		<SkillSet id="spc_wanderer_gondor_3_skills">
+			<skill id="OneHanded" value="180"/>
+			<skill id="TwoHanded" value="160"/>
+			<skill id="Polearm" value="180"/>
+			<skill id="Bow" value="100"/>
+			<skill id="Crossbow" value="80"/>
+			<skill id="Throwing" value="80"/>
+			<skill id="Riding" value="160"/>
+			<skill id="Athletics" value="140"/>
+			<skill id="Roguery" value="120"/>
+			<skill id="Crafting" value="100"/>
+			<skill id="Scouting" value="160"/>
+			<skill id="Tactics" value="200"/>
+			<skill id="Charm" value="140"/>
+			<skill id="Leadership" value="140"/>
+			<skill id="Trade" value="160"/>
+			<skill id="Steward" value="180"/>
+			<skill id="Medicine" value="100"/>
+			<skill id="Engineering" value="140"/>
+		</SkillSet>
+
+		<!-- Dolmarionath: Dol Amroth marine -->
+		<SkillSet id="spc_wanderer_gondor_4_skills">
+			<skill id="OneHanded" value="200"/>
+			<skill id="TwoHanded" value="180"/>
+			<skill id="Polearm" value="200"/>
+			<skill id="Bow" value="140"/>
+			<skill id="Crossbow" value="100"/>
+			<skill id="Throwing" value="120"/>
+			<skill id="Riding" value="100"/>
+			<skill id="Athletics" value="200"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="120"/>
+			<skill id="Scouting" value="180"/>
+			<skill id="Tactics" value="160"/>
+			<skill id="Charm" value="80"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="100"/>
+			<skill id="Steward" value="140"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="160"/>
+		</SkillSet>
+
+		<!-- Tarcilionath: Elite captain -->
+		<SkillSet id="spc_wanderer_gondor_5_skills">
+			<skill id="OneHanded" value="200"/>
+			<skill id="TwoHanded" value="180"/>
+			<skill id="Polearm" value="200"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="80"/>
+			<skill id="Throwing" value="100"/>
+			<skill id="Riding" value="140"/>
+			<skill id="Athletics" value="180"/>
+			<skill id="Roguery" value="40"/>
+			<skill id="Crafting" value="100"/>
+			<skill id="Scouting" value="160"/>
+			<skill id="Tactics" value="220"/>
+			<skill id="Charm" value="100"/>
+			<skill id="Leadership" value="220"/>
+			<skill id="Trade" value="80"/>
+			<skill id="Steward" value="180"/>
+			<skill id="Medicine" value="140"/>
+			<skill id="Engineering" value="160"/>
+		</SkillSet>
+
+		<!-- Laurethionath: Female healer-warrior -->
+		<SkillSet id="spc_wanderer_gondor_6_skills">
+			<skill id="OneHanded" value="160"/>
+			<skill id="TwoHanded" value="140"/>
+			<skill id="Polearm" value="160"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="80"/>
+			<skill id="Throwing" value="80"/>
+			<skill id="Riding" value="100"/>
+			<skill id="Athletics" value="140"/>
+			<skill id="Roguery" value="40"/>
+			<skill id="Crafting" value="140"/>
+			<skill id="Scouting" value="140"/>
+			<skill id="Tactics" value="160"/>
+			<skill id="Charm" value="120"/>
+			<skill id="Leadership" value="160"/>
+			<skill id="Trade" value="100"/>
+			<skill id="Steward" value="160"/>
+			<skill id="Medicine" value="220"/>
+			<skill id="Engineering" value="120"/>
+		</SkillSet>
+
+		<!-- Pelargirionath: Naval commander -->
+		<SkillSet id="spc_wanderer_gondor_7_skills">
+			<skill id="OneHanded" value="180"/>
+			<skill id="TwoHanded" value="160"/>
+			<skill id="Polearm" value="180"/>
+			<skill id="Bow" value="140"/>
+			<skill id="Crossbow" value="120"/>
+			<skill id="Throwing" value="100"/>
+			<skill id="Riding" value="80"/>
+			<skill id="Athletics" value="160"/>
+			<skill id="Roguery" value="80"/>
+			<skill id="Crafting" value="120"/>
+			<skill id="Scouting" value="180"/>
+			<skill id="Tactics" value="200"/>
+			<skill id="Charm" value="100"/>
+			<skill id="Leadership" value="200"/>
+			<skill id="Trade" value="140"/>
+			<skill id="Steward" value="180"/>
+			<skill id="Medicine" value="100"/>
+			<skill id="Engineering" value="180"/>
+		</SkillSet>
+
+		<!-- Forostirionath: Northern ranger -->
+		<SkillSet id="spc_wanderer_gondor_8_skills">
+			<skill id="OneHanded" value="180"/>
+			<skill id="TwoHanded" value="160"/>
+			<skill id="Polearm" value="180"/>
+			<skill id="Bow" value="200"/>
+			<skill id="Crossbow" value="100"/>
+			<skill id="Throwing" value="140"/>
+			<skill id="Riding" value="160"/>
+			<skill id="Athletics" value="200"/>
+			<skill id="Roguery" value="100"/>
+			<skill id="Crafting" value="120"/>
+			<skill id="Scouting" value="220"/>
+			<skill id="Tactics" value="180"/>
+			<skill id="Charm" value="60"/>
+			<skill id="Leadership" value="160"/>
+			<skill id="Trade" value="60"/>
+			<skill id="Steward" value="140"/>
+			<skill id="Medicine" value="140"/>
+			<skill id="Engineering" value="120"/>
+		</SkillSet>
+
+		<!-- Valandilionath: Noble warrior -->
+		<SkillSet id="spc_wanderer_gondor_9_skills">
+			<skill id="OneHanded" value="200"/>
+			<skill id="TwoHanded" value="180"/>
+			<skill id="Polearm" value="200"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="80"/>
+			<skill id="Throwing" value="100"/>
+			<skill id="Riding" value="140"/>
+			<skill id="Athletics" value="180"/>
+			<skill id="Roguery" value="40"/>
+			<skill id="Crafting" value="100"/>
+			<skill id="Scouting" value="140"/>
+			<skill id="Tactics" value="180"/>
+			<skill id="Charm" value="140"/>
+			<skill id="Leadership" value="200"/>
+			<skill id="Trade" value="120"/>
+			<skill id="Steward" value="200"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="140"/>
+		</SkillSet>
+
+		<!-- Morvegilionath: Female shadow ranger -->
+		<SkillSet id="spc_wanderer_gondor_10_skills">
+			<skill id="OneHanded" value="160"/>
+			<skill id="TwoHanded" value="140"/>
+			<skill id="Polearm" value="160"/>
+			<skill id="Bow" value="200"/>
+			<skill id="Crossbow" value="120"/>
+			<skill id="Throwing" value="160"/>
+			<skill id="Riding" value="120"/>
+			<skill id="Athletics" value="180"/>
+			<skill id="Roguery" value="140"/>
+			<skill id="Crafting" value="100"/>
+			<skill id="Scouting" value="220"/>
+			<skill id="Tactics" value="180"/>
+			<skill id="Charm" value="80"/>
+			<skill id="Leadership" value="140"/>
+			<skill id="Trade" value="80"/>
+			<skill id="Steward" value="140"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="120"/>
+		</SkillSet>
+
+		<!-- Arandurionath: Veteran guard -->
+		<SkillSet id="spc_wanderer_gondor_11_skills">
+			<skill id="OneHanded" value="220"/>
+			<skill id="TwoHanded" value="200"/>
+			<skill id="Polearm" value="220"/>
+			<skill id="Bow" value="100"/>
+			<skill id="Crossbow" value="80"/>
+			<skill id="Throwing" value="80"/>
+			<skill id="Riding" value="100"/>
+			<skill id="Athletics" value="180"/>
+			<skill id="Roguery" value="20"/>
+			<skill id="Crafting" value="120"/>
+			<skill id="Scouting" value="140"/>
+			<skill id="Tactics" value="200"/>
+			<skill id="Charm" value="80"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="60"/>
+			<skill id="Steward" value="160"/>
+			<skill id="Medicine" value="140"/>
+			<skill id="Engineering" value="160"/>
+		</SkillSet>
+
+		<!-- Telemarionath: Female diplomat-warrior -->
+		<SkillSet id="spc_wanderer_gondor_12_skills">
+			<skill id="OneHanded" value="160"/>
+			<skill id="TwoHanded" value="140"/>
+			<skill id="Polearm" value="160"/>
+			<skill id="Bow" value="100"/>
+			<skill id="Crossbow" value="80"/>
+			<skill id="Throwing" value="80"/>
+			<skill id="Riding" value="120"/>
+			<skill id="Athletics" value="140"/>
+			<skill id="Roguery" value="40"/>
+			<skill id="Crafting" value="100"/>
+			<skill id="Scouting" value="140"/>
+			<skill id="Tactics" value="180"/>
+			<skill id="Charm" value="180"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="160"/>
+			<skill id="Steward" value="200"/>
+			<skill id="Medicine" value="140"/>
+			<skill id="Engineering" value="120"/>
+		</SkillSet>
+
+		<!-- ROHAN WANDERER SKILLS -->
+		<!-- Wulfgarig: Calculating horse lord -->
+		<SkillSet id="spc_wanderer_rohan_0_skills">
+			<skill id="OneHanded" value="180"/>
+			<skill id="TwoHanded" value="160"/>
+			<skill id="Polearm" value="200"/>
+			<skill id="Bow" value="140"/>
+			<skill id="Crossbow" value="40"/>
+			<skill id="Throwing" value="120"/>
+			<skill id="Riding" value="220"/>
+			<skill id="Athletics" value="160"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="100"/>
+			<skill id="Scouting" value="180"/>
+			<skill id="Tactics" value="200"/>
+			<skill id="Charm" value="80"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="120"/>
+			<skill id="Steward" value="160"/>
+			<skill id="Medicine" value="100"/>
+			<skill id="Engineering" value="80"/>
+		</SkillSet>
+
+		<!-- Osricdarn: Fierce rider -->
+		<SkillSet id="spc_wanderer_rohan_1_skills">
+			<skill id="OneHanded" value="200"/>
+			<skill id="TwoHanded" value="180"/>
+			<skill id="Polearm" value="220"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="20"/>
+			<skill id="Throwing" value="140"/>
+			<skill id="Riding" value="220"/>
+			<skill id="Athletics" value="180"/>
+			<skill id="Roguery" value="40"/>
+			<skill id="Crafting" value="80"/>
+			<skill id="Scouting" value="140"/>
+			<skill id="Tactics" value="160"/>
+			<skill id="Charm" value="60"/>
+			<skill id="Leadership" value="200"/>
+			<skill id="Trade" value="40"/>
+			<skill id="Steward" value="140"/>
+			<skill id="Medicine" value="80"/>
+			<skill id="Engineering" value="60"/>
+		</SkillSet>
+
+		<!-- Thanegrím: Young ambitious rider -->
+		<SkillSet id="spc_wanderer_rohan_2_skills">
+			<skill id="OneHanded" value="160"/>
+			<skill id="TwoHanded" value="140"/>
+			<skill id="Polearm" value="180"/>
+			<skill id="Bow" value="160"/>
+			<skill id="Crossbow" value="20"/>
+			<skill id="Throwing" value="120"/>
+			<skill id="Riding" value="200"/>
+			<skill id="Athletics" value="160"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="100"/>
+			<skill id="Scouting" value="180"/>
+			<skill id="Tactics" value="160"/>
+			<skill id="Charm" value="100"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="80"/>
+			<skill id="Steward" value="140"/>
+			<skill id="Medicine" value="100"/>
+			<skill id="Engineering" value="60"/>
+		</SkillSet>
+
+		<!-- Frithwineson: Dishonored thane -->
+		<SkillSet id="spc_wanderer_rohan_3_skills">
+			<skill id="OneHanded" value="180"/>
+			<skill id="TwoHanded" value="160"/>
+			<skill id="Polearm" value="200"/>
+			<skill id="Bow" value="140"/>
+			<skill id="Crossbow" value="20"/>
+			<skill id="Throwing" value="140"/>
+			<skill id="Riding" value="180"/>
+			<skill id="Athletics" value="160"/>
+			<skill id="Roguery" value="120"/>
+			<skill id="Crafting" value="80"/>
+			<skill id="Scouting" value="180"/>
+			<skill id="Tactics" value="180"/>
+			<skill id="Charm" value="40"/>
+			<skill id="Leadership" value="140"/>
+			<skill id="Trade" value="60"/>
+			<skill id="Steward" value="120"/>
+			<skill id="Medicine" value="80"/>
+			<skill id="Engineering" value="60"/>
+		</SkillSet>
+
+		<!-- Leofstaning: Female shield-maiden -->
+		<SkillSet id="spc_wanderer_rohan_4_skills">
+			<skill id="OneHanded" value="200"/>
+			<skill id="TwoHanded" value="180"/>
+			<skill id="Polearm" value="200"/>
+			<skill id="Bow" value="120"/>
+			<skill id="Crossbow" value="20"/>
+			<skill id="Throwing" value="140"/>
+			<skill id="Riding" value="200"/>
+			<skill id="Athletics" value="180"/>
+			<skill id="Roguery" value="40"/>
+			<skill id="Crafting" value="100"/>
+			<skill id="Scouting" value="160"/>
+			<skill id="Tactics" value="180"/>
+			<skill id="Charm" value="80"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="60"/>
+			<skill id="Steward" value="140"/>
+			<skill id="Medicine" value="120"/>
+			<skill id="Engineering" value="60"/>
+		</SkillSet>
+
+		<!-- Herebranding: Brutal horseman -->
+		<SkillSet id="spc_wanderer_rohan_5_skills">
+			<skill id="OneHanded" value="220"/>
+			<skill id="TwoHanded" value="200"/>
+			<skill id="Polearm" value="220"/>
+			<skill id="Bow" value="100"/>
+			<skill id="Crossbow" value="20"/>
+			<skill id="Throwing" value="160"/>
+			<skill id="Riding" value="220"/>
+			<skill id="Athletics" value="200"/>
+			<skill id="Roguery" value="60"/>
+			<skill id="Crafting" value="80"/>
+			<skill id="Scouting" value="140"/>
+			<skill id="Tactics" value="140"/>
+			<skill id="Charm" value="40"/>
+			<skill id="Leadership" value="180"/>
+			<skill id="Trade" value="40"/>
+			<skill id="Steward" value="120"/>
+			<skill id="Medicine" value="60"/>
+			<skill id="Engineering" value="40"/>
+		</SkillSet>
+
+		<!-- Godricsson: Horse archer -->
+		<SkillSet id="spc_wanderer_rohan_6_skills">
+			<skill id="OneHanded" value="160"/>
+			<skill id="TwoHanded" value="140"/>
+			<skill id="Polearm" value="180"/>
+			<skill id="Bow" value="220"/>
+			<skill id="Crossbow" value="20"/>
+			<skill id="Throwing" value="140"/>
+			<skill id="Riding" value="220"/>
+			<skill id="Athletics" value="160"/>
+			<skill id="Roguery" value="80"/>
+			<skill id="Crafting" value="80"/>
+			<skill id="Scouting" value="200"/>
+			<skill id="Tactics" value="160"/>
+			<skill id="Charm" value="60"/>
+			<skill id="Leadership" value="160"/>
+			<skill id="Trade" value="60"/>
+			<skill id="Steward" value="120"/>
+			<skill id="Medicine" value="80"/>
+			<skill id="Engineering" value="60"/>
+		</SkillSet>
+
+		<!-- Thelredwain: Female horse warrior -->
+		<SkillSet id="spc_wanderer_rohan_7_skills">
+			<skill id="OneHanded" value="180"/>
+			<skill id="TwoHanded" value="160"/>
+			<skill id="Polearm" value="200"/>
+			<skill id="Bow" value="160"/>
+			<skill id="Crossbow" value="20"/>
+			<skill id="Throwing" value="140"/>
+			<skill id="Riding" value="220"/>
+			<skill id="Athletics" value="180"/>
+			<skill id="Roguery" value="100"/>
+			<skill id="Crafting" value="80"/>
+			<skill id="Scouting" value="180"/>
+			<skill id="Tactics" value="180"/>
+			<skill id="Charm" value="80"/>
+			<skill id="Leadership" value="160"/>
+			<skill id="Trade" value="80"/>
+			<skill id="Steward" value="140"/>
+			<skill id="Medicine" value="100"/>
+			<skill id="Engineering" value="60"/>
+		</SkillSet>
+
+		<!-- Hardingar: Elite rider -->
+		<SkillSet id="spc_wanderer_rohan_8_skills">
+			<skill id="OneHanded" value="200"/>
+			<skill id="TwoHanded" value="180"/>
+			<skill id="Polearm" value="220"/>
+			<skill id="Bow" value="140"/>
+			<skill id="Crossbow" value="20"/>
+			<skill id="Throwing" value="160"/>
+			<skill id="Riding" value="220"/>
+			<skill id="Athletics" value="200"/>
+			<skill id="Roguery" value="40"/>
+			<skill id="Crafting" value="100"/>
+			<skill id="Scouting" value="160"/>
+			<skill id="Tactics" value="200"/>
+			<skill id="Charm" value="80"/>
+			<skill id="Leadership" value="200"/>
+			<skill id="Trade" value="80"/>
+			<skill id="Steward" value="160"/>
+			<skill id="Medicine" value="100"/>
+			<skill id="Engineering" value="80"/>
+		</SkillSet>
+</SkillSets>
