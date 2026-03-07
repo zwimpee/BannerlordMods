@@ -5,14 +5,5 @@
 			<xsl:apply-templates select="@*|node()"/>
 		</xsl:copy>
 	</xsl:template>
-
-
-	<xsl:template match="Kingdom[@id='khuzait']"/>
-	<xsl:template match="Kingdom[@id='vlandia']"/>
-	<xsl:template match="Kingdom[@id='empire']"/>
-	<xsl:template match="Kingdom[@id='aserai']"/>
-	<xsl:template match="Kingdom[@id='sturgia']"/>
-	<xsl:template match="Kingdom[@id='battania']"/>
-
-
+	<!-- Stripping disabled for first launch. Vanilla data preserved, LOTR overrides via last-write-wins. -->
 </xsl:stylesheet>
