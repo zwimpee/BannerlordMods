@@ -43,9 +43,12 @@
     </Reference>
   </ItemGroup>
   
-  <!-- Harmony for runtime patching -->
+  <!-- Harmony from installed Bannerlord Harmony module (enable Harmony in launcher!) -->
   <ItemGroup>
-    <PackageReference Include="Lib.Harmony" Version="2.3.3" />
+    <Reference Include="0Harmony">
+      <HintPath>$(GameFolder)\..\..\workshop\content\261550\2859188632\bin\Win64_Shipping_Client\0Harmony.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
   </ItemGroup>
 
   <!-- Copy DLL and data to game Modules folder after build -->
