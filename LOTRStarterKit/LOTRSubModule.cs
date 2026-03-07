@@ -13,7 +13,7 @@ namespace LOTRStarterKit
     /// </summary>
     public class LOTRSubModule : MBSubModuleBase
     {
-        private Harmony? _harmony;
+        private Harmony _harmony;
         
         public const string ModuleId = "LOTRStarterKit";
         public const string HarmonyId = "com.lotr.starterkit";
@@ -49,7 +49,7 @@ namespace LOTRStarterKit
         protected override void OnSubModuleUnloaded()
         {
             base.OnSubModuleUnloaded();
-            _harmony?.UnpatchAll(HarmonyId);
+            if (_harmony != null) _harmony.UnpatchAll(HarmonyId);
         }
 
         /// <summary>
